@@ -1,0 +1,44 @@
+{
+  "verified_satellite_files": 10,
+  "street_supplemental": 90,
+  "timed_notes": 32,
+  "files": 183,
+  "types": {
+    ".md": 64,
+    ".geojson": 19,
+    ".csv": 31,
+    ".py": 9,
+    ".ql": 1,
+    ".jpg": 35,
+    ".html": 1,
+    ".png": 3,
+    ".tif": 13,
+    ".txt": 1,
+    ".json": 4,
+    ".osm": 1,
+    "": 1
+  },
+  "issues": [
+    [
+      "references/map/coordinates.csv",
+      "inconsistent column count"
+    ],
+    [
+      "references/map/highway.geojson",
+      "89 features, 0 empty, 14 invalid"
+    ],
+    [
+      "references/map/index.csv",
+      "inconsistent column count"
+    ],
+    [
+      "references/map/water.geojson",
+      "3 features, 0 empty, 1 invalid"
+    ]
+  ],
+  "unique_bytesets": 183,
+  "buildings_in_frame": 314,
+  "roads": 32,
+  "park_area": 63726.482875477566,
+  "fudi_area": 29092.2767382221
+}

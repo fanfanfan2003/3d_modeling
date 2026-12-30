@@ -1,0 +1,8 @@
+# Preserve externally supplied line endings and the original bundled shaders.
+*.csv -text whitespace=cr-at-eol
+v2/viewer/viewer.js -whitespace
+*.blend binary
+*.glb binary
+*.jpg binary
+*.png binary
+*.tif binary

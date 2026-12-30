@@ -1,0 +1,26 @@
+{
+  "2017": {
+    "file": "v2/model/jiangyin-2017.glb",
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false,
+    "triangles": 2126919,
+    "materials": 4
+  },
+  "2025": {
+    "file": "v2/model/jiangyin-2025.glb",
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false,
+    "triangles": 2273345,
+    "materials": 6
+  }
+}

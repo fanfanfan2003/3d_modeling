@@ -1,0 +1,28 @@
+{
+  "scope": "仅检查步行街和澄江福地商业主体的二维矩形基底。未检查外挑构件、连廊、井院、园林、地铁、街具、周边体量或三维网格。",
+  "area_tolerance_m2": 1e-06,
+  "boulevard_count": 11,
+  "fudi_count": 18,
+  "road_count": 32,
+  "parcel_pairs_checked": 406,
+  "parcel_road_pairs_checked": 928,
+  "inside_frame_checks": 29,
+  "minimum_parcel_separation": {
+    "a": "暨阳大厦",
+    "b": "暨阳商城巷口",
+    "distance_m": 2.3462
+  },
+  "minimum_frame_clearance_m": 0.4797,
+  "conflict_count": 0,
+  "conflicts": [],
+  "fudi_reference": {
+    "overture_count_by_centroid": 37,
+    "reference_union_m2": 11947.95,
+    "model_union_m2": 11862.88,
+    "intersection_m2": 8308.14,
+    "iou": 0.535916,
+    "distance_to_pedestrian_axis_m": 19.039,
+    "outside_retail_district_m2": 0.0,
+    "note": "交并比仅比较模型平面与地块内自动提取的参考轮廓，不能据此推断实景还原率。"
+  }
+}
