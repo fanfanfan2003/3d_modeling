@@ -1,0 +1,2 @@
+﻿name,west_lon_wgs84,east_lon_wgs84,south_lat_wgs84,north_lat_wgs84,width_east_west_m,height_south_north_m,geodesic_area_m2,geodesic_area_km2,note
+江阴老城中心首期研究范围,120.26,120.276,31.904,31.915,1513.4,1219.7,1845918.3,1.846,矩形采样框（非行政/规划边界）；WGS84 经纬度直接定义，不是由屏幕量取。
