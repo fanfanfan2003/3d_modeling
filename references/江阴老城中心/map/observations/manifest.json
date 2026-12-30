@@ -1,0 +1,479 @@
+[
+  {
+    "file": "20260726_B04.tif",
+    "asset": "red",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/7/S2B_51STR_20260726_0_L2A/B04.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51STR_20260726_0_L2A",
+    "acquisition": "2026-07-26T02:48:54.875000Z",
+    "tile_cloud_pct": 14.257948,
+    "view_azimuth": 137.1432227125761,
+    "incidence_angle": 3.1995693946734214,
+    "sun_azimuth": 121.793469756872,
+    "sun_elevation": 68.8182019522786,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint16",
+    "sha256": "46b797a566047790e54bacb26c8cea5c5ea297b135f3eadf701bac604d8d0464",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20260726_B08.tif",
+    "asset": "nir",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/7/S2B_51STR_20260726_0_L2A/B08.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51STR_20260726_0_L2A",
+    "acquisition": "2026-07-26T02:48:54.875000Z",
+    "tile_cloud_pct": 14.257948,
+    "view_azimuth": 137.1432227125761,
+    "incidence_angle": 3.1995693946734214,
+    "sun_azimuth": 121.793469756872,
+    "sun_elevation": 68.8182019522786,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint16",
+    "sha256": "f6cde0aab109e6ea9d41dce18d557788089db40d1cf06e30364143d9a575a288",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20260726_SCL.tif",
+    "asset": "scl",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/7/S2B_51STR_20260726_0_L2A/SCL.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51STR_20260726_0_L2A",
+    "acquisition": "2026-07-26T02:48:54.875000Z",
+    "tile_cloud_pct": 14.257948,
+    "view_azimuth": 137.1432227125761,
+    "incidence_angle": 3.1995693946734214,
+    "sun_azimuth": 121.793469756872,
+    "sun_elevation": 68.8182019522786,
+    "window_col_row_width_height": [
+      2044,
+      3285,
+      79,
+      64
+    ],
+    "bounds_epsg32651": [
+      240860.0,
+      3533020.0,
+      242440.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25946929120353,
+        31.915071552932982
+      ],
+      "NE": [
+        120.2761623547501,
+        31.915430773518768
+      ],
+      "SE": [
+        120.2765024025489,
+        31.903895778364134
+      ],
+      "SW": [
+        120.25981141664815,
+        31.90353671804594
+      ]
+    },
+    "gsd_m": 20,
+    "dtype": "uint8",
+    "sha256": "f5a457b5673b1684d979d7836fcd2c48c2aab28b6b3cb8f0090c16a46c42d732",
+    "credit": "Contains modified Copernicus Sentinel data 2026",
+    "class_count": {
+      "2": 32,
+      "4": 492,
+      "5": 4532
+    }
+  },
+  {
+    "file": "20260726_TCI.tif",
+    "asset": "visual",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/7/S2B_51STR_20260726_0_L2A/TCI.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51STR_20260726_0_L2A",
+    "acquisition": "2026-07-26T02:48:54.875000Z",
+    "tile_cloud_pct": 14.257948,
+    "view_azimuth": 137.1432227125761,
+    "incidence_angle": 3.1995693946734214,
+    "sun_azimuth": 121.793469756872,
+    "sun_elevation": 68.8182019522786,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint8",
+    "sha256": "f5476d15c65a5caf1be87d35bab197fd2dcea79e90f85c8770d9530525de3367",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20261220_SCL.tif",
+    "asset": "scl",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2A_51STR_20261220_0_L2A/SCL.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_51STR_20261220_0_L2A",
+    "acquisition": "2026-12-20T02:48:53.227000Z",
+    "tile_cloud_pct": 1.232203,
+    "view_azimuth": 134.72269364904437,
+    "incidence_angle": 3.228201195758051,
+    "sun_azimuth": 161.805405891077,
+    "sun_elevation": 32.2999485387377,
+    "window_col_row_width_height": [
+      2044,
+      3285,
+      79,
+      64
+    ],
+    "bounds_epsg32651": [
+      240860.0,
+      3533020.0,
+      242440.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25946929120353,
+        31.915071552932982
+      ],
+      "NE": [
+        120.2761623547501,
+        31.915430773518768
+      ],
+      "SE": [
+        120.2765024025489,
+        31.903895778364134
+      ],
+      "SW": [
+        120.25981141664815,
+        31.90353671804594
+      ]
+    },
+    "gsd_m": 20,
+    "dtype": "uint8",
+    "sha256": "d97e0a6e4370c4f19db61c041e1a340b2f7e0b70051644125ba3cf05fffa9436",
+    "credit": "Contains modified Copernicus Sentinel data 2026",
+    "class_count": {
+      "4": 88,
+      "5": 4811,
+      "6": 65,
+      "10": 92
+    }
+  },
+  {
+    "file": "20261220_TCI.tif",
+    "asset": "visual",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2A_51STR_20261220_0_L2A/TCI.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_51STR_20261220_0_L2A",
+    "acquisition": "2026-12-20T02:48:53.227000Z",
+    "tile_cloud_pct": 1.232203,
+    "view_azimuth": 134.72269364904437,
+    "incidence_angle": 3.228201195758051,
+    "sun_azimuth": 161.805405891077,
+    "sun_elevation": 32.2999485387377,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint8",
+    "sha256": "2894da8fad90ae6296e297c8aa41b58903572b99f7f74c5863a5aa411d65928f",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20261228_B04.tif",
+    "asset": "red",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2C_51STR_20261228_0_L2A/B04.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_51STR_20261228_0_L2A",
+    "acquisition": "2026-12-28T02:48:55.569000Z",
+    "tile_cloud_pct": 1.505556,
+    "view_azimuth": 136.17752436367084,
+    "incidence_angle": 3.2122236713898094,
+    "sun_azimuth": 160.742220917383,
+    "sun_elevation": 32.1685099070191,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint16",
+    "sha256": "667df49b68a83ad1fc0cc05483d6b96a96d0f9212ad2273bb1ae08aea8ef4790",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20261228_B08.tif",
+    "asset": "nir",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2C_51STR_20261228_0_L2A/B08.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_51STR_20261228_0_L2A",
+    "acquisition": "2026-12-28T02:48:55.569000Z",
+    "tile_cloud_pct": 1.505556,
+    "view_azimuth": 136.17752436367084,
+    "incidence_angle": 3.2122236713898094,
+    "sun_azimuth": 160.742220917383,
+    "sun_elevation": 32.1685099070191,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint16",
+    "sha256": "5df30b4fae5657e163276140a00be2e11126cfcae2df3afd90f788244e153709",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  },
+  {
+    "file": "20261228_SCL.tif",
+    "asset": "scl",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2C_51STR_20261228_0_L2A/SCL.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_51STR_20261228_0_L2A",
+    "acquisition": "2026-12-28T02:48:55.569000Z",
+    "tile_cloud_pct": 1.505556,
+    "view_azimuth": 136.17752436367084,
+    "incidence_angle": 3.2122236713898094,
+    "sun_azimuth": 160.742220917383,
+    "sun_elevation": 32.1685099070191,
+    "window_col_row_width_height": [
+      2044,
+      3285,
+      79,
+      64
+    ],
+    "bounds_epsg32651": [
+      240860.0,
+      3533020.0,
+      242440.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25946929120353,
+        31.915071552932982
+      ],
+      "NE": [
+        120.2761623547501,
+        31.915430773518768
+      ],
+      "SE": [
+        120.2765024025489,
+        31.903895778364134
+      ],
+      "SW": [
+        120.25981141664815,
+        31.90353671804594
+      ]
+    },
+    "gsd_m": 20,
+    "dtype": "uint8",
+    "sha256": "47ce2d32abb2c9e4f79191450af1adc9fbd15d7bc584e7a0b13b2676497f250c",
+    "credit": "Contains modified Copernicus Sentinel data 2026",
+    "class_count": {
+      "4": 84,
+      "5": 4864,
+      "6": 63,
+      "10": 45
+    }
+  },
+  {
+    "file": "20261228_TCI.tif",
+    "asset": "visual",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/S/TR/2026/12/S2C_51STR_20261228_0_L2A/TCI.tif",
+    "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_51STR_20261228_0_L2A",
+    "acquisition": "2026-12-28T02:48:55.569000Z",
+    "tile_cloud_pct": 1.505556,
+    "view_azimuth": 136.17752436367084,
+    "incidence_angle": 3.2122236713898094,
+    "sun_azimuth": 160.742220917383,
+    "sun_elevation": 32.1685099070191,
+    "window_col_row_width_height": [
+      4089,
+      6570,
+      156,
+      127
+    ],
+    "bounds_epsg32651": [
+      240870.0,
+      3533030.0,
+      242430.0,
+      3534300.0
+    ],
+    "corner_wgs84": {
+      "NW": [
+        120.25957494256717,
+        31.91507383336593
+      ],
+      "NE": [
+        120.27605670151372,
+        31.91542850685584
+      ],
+      "SE": [
+        120.27639410649142,
+        31.90398362994807
+      ],
+      "SW": [
+        120.25991438286974,
+        31.903629113460962
+      ]
+    },
+    "gsd_m": 10,
+    "dtype": "uint8",
+    "sha256": "458f4612dbb49fe2ac98c13a8c2d4cc79569ffa9cf9fe88985252759499207a5",
+    "credit": "Contains modified Copernicus Sentinel data 2026"
+  }
+]
