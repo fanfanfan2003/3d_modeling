@@ -1,0 +1,7 @@
+numpy==2.3.5
+shapely==2.2.0
+mapbox-earcut==2.1.0
+fonttools==4.69.1
+# Optional render finishing on Linux x86-64
+Pillow==13.0.0
+oidn==0.2.1
