@@ -1,0 +1,5 @@
+-r ../v2/requirements.txt
+scipy==1.17.0
+mcp==1.29.0
+mcp-for-blender==2.7.1
+OpenEXR==3.5.5
