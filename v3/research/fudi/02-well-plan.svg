@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060"><g font-family="Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="1060" fill="#fffdf6" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="14" fill="#216b70" stroke="none" stroke-width="2"/>
+<text x="60" y="70" font-size="21" font-weight="700" text-anchor="start" fill="#216b70">江阴  /  澄江福地    ·    证据图解    F–02</text>
+<text x="60" y="132" font-size="46" font-weight="700" text-anchor="start" fill="#183537">广济古泉    /    井圈布局与石面磨损</text>
+<text x="1540" y="91" font-size="24" font-weight="700" text-anchor="end" fill="#a34126">建模推演    /    非施工图</text>
+<text x="1540" y="131" font-size="18" font-weight="400" text-anchor="end" fill="#64706a">单位 mm    ·    分图比例各异    ·    以文字尺寸为准</text>
+<line x1="60" y1="164" x2="1540" y2="164" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="205" font-size="21" font-weight="400" text-anchor="start" fill="#183537">Q03 从东向西，右侧为北。将四口近似放在同平面、等半径十字上，用同一张照片的四个中心消去透视。</text>
+<line x1="60" y1="969" x2="1540" y2="969" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="1008" font-size="18" font-weight="400" text-anchor="start" fill="#64706a">实拍参考    猫猫的日记本  /  Wikimedia Commons  /  CC BY-SA 4.0    ·    点位、尺寸假设与几何为本轮绘制，出处见 README.md 和 sources.csv。</text>
+<text x="60" y="1037" font-size="16" font-weight="400" text-anchor="start" fill="#64706a">https://creativecommons.org/licenses/by-sa/4.0/     ·    模型量纲需现场校准。图中灰绿为构件形态，土红为尺度假设或未见区域。</text>
+<text x="70" y="266" font-size="24" font-weight="700" text-anchor="start" fill="#216b70">01    平面假设</text>
+<polygon points="734.0,721.22 568.22,887.0 333.78,887.0 168.0,721.22 168.0,486.78 333.78,321.0 568.22,321.0 734.0,486.78" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<polygon points="668.0,693.88 540.88,821.0 361.12,821.0 234.0,693.88 234.0,514.12 361.12,387.0 540.88,387.0 668.0,514.12" fill="#fffdf6" stroke="#183537" stroke-width="2"/>
+<line x1="668.1116901401524" y1="693.9306066057961" x2="733.7071369484538" y2="721.1011303037175" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="540.9306066057961" y1="821.1116901401524" x2="568.1011303037175" y2="886.7071369484538" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="361.0693933942039" y1="821.1116901401524" x2="333.89886969628253" y2="886.7071369484538" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="233.88830985984762" y1="693.9306066057961" x2="168.29286305154625" y2="721.1011303037175" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="233.8883098598476" y1="514.0693933942039" x2="168.29286305154625" y2="486.89886969628253" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="361.06939339420376" y1="386.8883098598477" x2="333.89886969628236" y2="321.2928630515463" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="540.9306066057961" y1="386.88830985984765" x2="568.1011303037176" y2="321.2928630515463" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="668.1116901401523" y1="514.0693933942038" x2="733.7071369484537" y2="486.89886969628236" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="451" cy="604" r="170" fill="none" stroke="#a34126" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="451" y1="289" x2="451" y2="902" stroke="#216b70" stroke-width="1.5" stroke-dasharray="8 6"/>
+<line x1="148" y1="604" x2="763" y2="604" stroke="#216b70" stroke-width="1.5" stroke-dasharray="8 6"/>
+<polygon points="635.24,627.5 602.0,660.74 555.0,660.74 521.76,627.5 521.76,580.5 555.0,547.26 602.0,547.26 635.24,580.5" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<circle cx="578.5" cy="604.0" r="33.7875" fill="#183537" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="578.5" y="611.0" font-size="19" font-weight="400" text-anchor="middle" fill="#fffdf6">东</text>
+<polygon points="508.38,755.27 474.77,788.88 427.23,788.88 393.62,755.27 393.62,707.73 427.23,674.12 474.77,674.12 508.38,707.73" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<circle cx="451.0" cy="731.5" r="27.412499999999998" fill="#183537" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="451.0" y="738.5" font-size="19" font-weight="400" text-anchor="middle" fill="#fffdf6">南</text>
+<polygon points="377.05,626.18 345.68,657.55 301.32,657.55 269.95,626.18 269.95,581.82 301.32,550.45 345.68,550.45 377.05,581.82" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<circle cx="323.5" cy="604.0" r="30.599999999999998" fill="#183537" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="323.5" y="611.0" font-size="19" font-weight="400" text-anchor="middle" fill="#fffdf6">西</text>
+<polygon points="508.38,500.27 474.77,533.88 427.23,533.88 393.62,500.27 393.62,452.73 427.23,419.12 474.77,419.12 508.38,452.73" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<circle cx="451.0" cy="476.5" r="26.1375" fill="#183537" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="451.0" y="483.5" font-size="19" font-weight="400" text-anchor="middle" fill="#fffdf6">北</text>
+<line x1="131" y1="524" x2="163" y2="524" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="131" y1="684" x2="163" y2="684" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<rect x="104" y="514" width="28" height="180" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<text x="72" y="582" font-size="21" font-weight="400" text-anchor="start" fill="#216b70">碑</text>
+<text x="72" y="616" font-size="21" font-weight="400" text-anchor="start" fill="#216b70">面</text>
+<text x="72" y="650" font-size="21" font-weight="400" text-anchor="start" fill="#216b70">西</text>
+<line x1="451" y1="681" x2="578" y2="681" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="451" y1="669" x2="451" y2="693" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="445" y1="686" x2="457" y2="676" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="578" y1="669" x2="578" y2="693" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="572" y1="686" x2="584" y2="676" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="514.5" y="669" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">d ≈ 900</text>
+<text x="451" y="855" font-size="18" font-weight="400" text-anchor="middle" fill="#a34126">暗红虚线为 JYH16 井筒口径假设 2 400</text>
+<text x="740" y="338" font-size="20" font-weight="700" text-anchor="middle" fill="#216b70">北</text>
+<line x1="740" y1="361" x2="740" y2="412" stroke="#216b70" stroke-width="3" stroke-dasharray="none"/>
+<polygon points="740,352 732,379 748,379" fill="#216b70" stroke="#216b70" stroke-width="2"/>
+<text x="450" y="933" font-size="19" font-weight="400" text-anchor="middle" fill="#64706a">浅色折角井台外边线约 4 000，对边距离为估计。</text>
+<line x1="803" y1="240" x2="803" y2="939" stroke="#b6bdb3" stroke-width="2" stroke-dasharray="none"/>
+<text x="847" y="266" font-size="24" font-weight="700" text-anchor="start" fill="#216b70">02    图像测点与推算</text>
+<rect x="835" y="296" width="699" height="45" fill="#e1efea" stroke="none" stroke-width="2"/>
+<text x="868" y="327" font-size="20" font-weight="700" text-anchor="start" fill="#183537">井位</text>
+<text x="967" y="327" font-size="20" font-weight="700" text-anchor="start" fill="#183537">Q03 中心 px</text>
+<text x="1146" y="327" font-size="20" font-weight="700" text-anchor="start" fill="#183537">外缘 / d</text>
+<text x="1262" y="327" font-size="20" font-weight="700" text-anchor="start" fill="#183537">内口 / d</text>
+<text x="1388" y="327" font-size="20" font-weight="700" text-anchor="start" fill="#a34126">估计内口</text>
+<text x="868" y="376" font-size="20" font-weight="400" text-anchor="start" fill="#183537">西</text>
+<text x="967" y="376" font-size="20" font-weight="400" text-anchor="start" fill="#183537">471, 251</text>
+<text x="1146" y="376" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.84</text>
+<text x="1262" y="376" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.48</text>
+<text x="1388" y="376" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">430</text>
+<rect x="835" y="394" width="699" height="45" fill="#e1efea" stroke="none" stroke-width="2"/>
+<text x="868" y="425" font-size="20" font-weight="400" text-anchor="start" fill="#183537">北</text>
+<text x="967" y="425" font-size="20" font-weight="400" text-anchor="start" fill="#183537">588, 292</text>
+<text x="1146" y="425" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.90</text>
+<text x="1262" y="425" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.41</text>
+<text x="1388" y="425" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">370</text>
+<text x="868" y="474" font-size="20" font-weight="400" text-anchor="start" fill="#183537">东</text>
+<text x="967" y="474" font-size="20" font-weight="400" text-anchor="start" fill="#183537">473, 344</text>
+<text x="1146" y="474" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.89</text>
+<text x="1262" y="474" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.53</text>
+<text x="1388" y="474" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">480</text>
+<rect x="835" y="492" width="699" height="45" fill="#e1efea" stroke="none" stroke-width="2"/>
+<text x="868" y="523" font-size="20" font-weight="400" text-anchor="start" fill="#183537">南</text>
+<text x="967" y="523" font-size="20" font-weight="400" text-anchor="start" fill="#183537">355, 292</text>
+<text x="1146" y="523" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.90</text>
+<text x="1262" y="523" font-size="20" font-weight="400" text-anchor="start" fill="#183537">0.43</text>
+<text x="1388" y="523" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">390</text>
+<text x="847" y="583" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">d 为口心到井筒轴线的工作距离，绝对尺度待测。</text>
+<text x="847" y="624" font-size="19" font-weight="400" text-anchor="start" fill="#183537">外缘取上沿投影，内口取暗部边界。与实测净径有差异。</text>
+<text x="847" y="687" font-size="24" font-weight="700" text-anchor="start" fill="#216b70">03    Q06 西北俯视</text>
+<text x="847" y="738" font-size="20" font-weight="400" text-anchor="start" fill="#183537">近排左口缺损偏右，左后缘有一道较深斜裂。</text>
+<text x="847" y="780" font-size="20" font-weight="400" text-anchor="start" fill="#183537">近排右口口沿圆钝，外腹有横向裂纹和竖向水迹。</text>
+<text x="847" y="822" font-size="20" font-weight="400" text-anchor="start" fill="#183537">远排右口有两道收分。井台拼缝穿过四圈间隙。</text>
+<text x="847" y="864" font-size="20" font-weight="400" text-anchor="start" fill="#183537">提梁木桶靠一侧，另一侧有低盆，均为群像道具。</text>
+<text x="847" y="915" font-size="18" font-weight="400" text-anchor="start" fill="#64706a">磨损只按外观近似，禁止从表面照片推断贯通裂缝。</text>
+</g></svg>

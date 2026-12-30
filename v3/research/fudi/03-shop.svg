@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060"><g font-family="Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="1060" fill="#fffdf6" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="14" fill="#216b70" stroke="none" stroke-width="2"/>
+<text x="60" y="70" font-size="21" font-weight="700" text-anchor="start" fill="#216b70">江阴  /  澄江福地    ·    证据图解    F–03</text>
+<text x="60" y="132" font-size="46" font-weight="700" text-anchor="start" fill="#183537">门店    /    登记面积与玻璃立面构件</text>
+<text x="1540" y="91" font-size="24" font-weight="700" text-anchor="end" fill="#a34126">建模推演    /    非施工图</text>
+<text x="1540" y="131" font-size="18" font-weight="400" text-anchor="end" fill="#64706a">单位 mm    ·    分图比例各异    ·    以文字尺寸为准</text>
+<line x1="60" y1="164" x2="1540" y2="164" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="205" font-size="21" font-weight="400" text-anchor="start" fill="#183537">S40、S41 登记样本为钢筋混凝土，房屋共二层，样本均在首层。下图为同面积矩形与独立窗门大样假设，不能配成实有店铺图。</text>
+<line x1="60" y1="969" x2="1540" y2="969" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="1008" font-size="18" font-weight="400" text-anchor="start" fill="#64706a">实拍参考    猫猫的日记本  /  Wikimedia Commons  /  CC BY-SA 4.0    ·    点位、尺寸假设与几何为本轮绘制，出处见 README.md 和 sources.csv。</text>
+<text x="60" y="1037" font-size="16" font-weight="400" text-anchor="start" fill="#64706a">https://creativecommons.org/licenses/by-sa/4.0/     ·    模型量纲需现场校准。图中灰绿为构件形态，土红为尺度假设或未见区域。</text>
+<text x="64" y="265" font-size="25" font-weight="700" text-anchor="start" fill="#216b70">01    等面积矩形</text>
+<rect x="80" y="387.78" width="170.0" height="300.22" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<line x1="80" y1="335" x2="250.0" y2="335" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="80" y1="323" x2="80" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="74" y1="340" x2="86" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="250.0" y1="323" x2="250.0" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="244.0" y1="340" x2="256.0" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="165.0" y="323" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">5000</text>
+<text x="165.0" y="505" font-size="19" font-weight="700" text-anchor="middle" fill="#183537">5 幢 103</text>
+<text x="165.0" y="554" font-size="22" font-weight="400" text-anchor="middle" fill="#216b70">44.15 m²</text>
+<text x="165.0" y="605" font-size="20" font-weight="400" text-anchor="middle" fill="#a34126">深 8830</text>
+<rect x="317" y="372.82" width="170.0" height="315.18" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<line x1="317" y1="335" x2="487.0" y2="335" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="317" y1="323" x2="317" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="311" y1="340" x2="323" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="487.0" y1="323" x2="487.0" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="481.0" y1="340" x2="493.0" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="402.0" y="323" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">5000</text>
+<text x="402.0" y="505" font-size="19" font-weight="700" text-anchor="middle" fill="#183537">5 幢 133</text>
+<text x="402.0" y="554" font-size="22" font-weight="400" text-anchor="middle" fill="#216b70">46.35 m²</text>
+<text x="402.0" y="605" font-size="20" font-weight="400" text-anchor="middle" fill="#a34126">深 9270</text>
+<rect x="553" y="366.12199999999996" width="340.0" height="321.87800000000004" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<line x1="553" y1="335" x2="893.0" y2="335" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="553" y1="323" x2="553" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="547" y1="340" x2="559" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="893.0" y1="323" x2="893.0" y2="347" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="887.0" y1="340" x2="899.0" y2="330" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="723.0" y="323" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">10000</text>
+<text x="723.0" y="505" font-size="19" font-weight="700" text-anchor="middle" fill="#183537">12 幢 127 ＋ 128</text>
+<text x="723.0" y="554" font-size="22" font-weight="400" text-anchor="middle" fill="#216b70">94.67 m²</text>
+<text x="723.0" y="605" font-size="20" font-weight="400" text-anchor="middle" fill="#a34126">深 9467</text>
+<text x="70" y="744" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">假设每间开面 5 000，合列按 10 000 演算。深度取登记面积除以假设开面。</text>
+<text x="70" y="795" font-size="20" font-weight="400" text-anchor="start" fill="#183537">实际开间、墙厚、套内面积、分摊和出入口未知，不能拆分两个合列房号。</text>
+<text x="70" y="852" font-size="24" font-weight="700" text-anchor="start" fill="#216b70">02    结构与业态分开</text>
+<text x="70" y="898" font-size="20" font-weight="400" text-anchor="start" fill="#183537">4 号楼一层屈臣氏见 JYH10。S-T1 有相邻门脸，两者都未提供室内图。</text>
+<text x="70" y="937" font-size="20" font-weight="400" text-anchor="start" fill="#183537">2025–09 的京东奥莱与相邻 HLA 见 S-I8，不能借用以上面积。</text>
+<line x1="945" y1="239" x2="945" y2="939" stroke="#b6bdb3" stroke-width="2" stroke-dasharray="none"/>
+<text x="990" y="265" font-size="24" font-weight="700" text-anchor="start" fill="#216b70">03    井院对面店铺</text>
+<rect x="998" y="312" width="213" height="309" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="995" y="308" width="7" height="318" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="1102" y="308" width="7" height="318" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="1206" y="308" width="7" height="318" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="994" y="308" width="222" height="8" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="994" y="477" width="222" height="8" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="994" y="537" width="222" height="8" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="994" y="620" width="222" height="8" fill="#183537" stroke="#183537" stroke-width="2"/>
+<text x="1250" y="349" font-size="21" font-weight="700" text-anchor="start" fill="#216b70">上层窗洞</text>
+<text x="1250" y="393" font-size="20" font-weight="400" text-anchor="start" fill="#183537">宽约 266 px</text>
+<text x="1250" y="433" font-size="20" font-weight="400" text-anchor="start" fill="#183537">中梃约 14 px</text>
+<text x="1250" y="473" font-size="20" font-weight="400" text-anchor="start" fill="#183537">两横梃距离 75 px</text>
+<text x="1250" y="521" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">若洞宽 2 300</text>
+<text x="1250" y="562" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">中梃约 120</text>
+<text x="1250" y="604" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">两横梃距约 650</text>
+<rect x="1000" y="655" width="212" height="47" fill="#183537" stroke="#183537" stroke-width="2"/>
+<rect x="1000" y="702" width="106" height="201" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="1106" y="702" width="106" height="201" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="1099" y="750" width="3" height="106" fill="#64706a" stroke="#64706a" stroke-width="2"/>
+<rect x="1113" y="750" width="3" height="106" fill="#64706a" stroke="#64706a" stroke-width="2"/>
+<line x1="1095" y1="762" x2="1120" y2="762" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<line x1="1095" y1="842" x2="1120" y2="842" stroke="#64706a" stroke-width="2" stroke-dasharray="none"/>
+<text x="1250" y="681" font-size="21" font-weight="700" text-anchor="start" fill="#216b70">首层玻璃门</text>
+<text x="1250" y="732" font-size="19" font-weight="400" text-anchor="start" fill="#183537">可见门扇高约 296 px</text>
+<text x="1250" y="773" font-size="19" font-weight="400" text-anchor="start" fill="#183537">拉手长度约 156 px</text>
+<text x="1250" y="821" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">若门高 2 600</text>
+<text x="1250" y="862" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">拉手约 1 370</text>
+<text x="1250" y="903" font-size="19" font-weight="400" text-anchor="start" fill="#a34126">招牌高约 800</text>
+<text x="995" y="943" font-size="17" font-weight="400" text-anchor="start" fill="#64706a">上层窗下部有遮挡，窗高与门宽均为示意。</text>
+</g></svg>

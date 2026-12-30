@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060"><g font-family="Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="1060" fill="#fffdf6" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="14" fill="#216b70" stroke="none" stroke-width="2"/>
+<text x="60" y="70" font-size="21" font-weight="700" text-anchor="start" fill="#216b70">江阴  /  澄江福地    ·    证据图解    F–01</text>
+<text x="60" y="132" font-size="46" font-weight="700" text-anchor="start" fill="#183537">广济古泉    /    西向东立面与井筒剖意</text>
+<text x="1540" y="91" font-size="24" font-weight="700" text-anchor="end" fill="#a34126">建模推演    /    非施工图</text>
+<text x="1540" y="131" font-size="18" font-weight="400" text-anchor="end" fill="#64706a">单位 mm    ·    分图比例各异    ·    以文字尺寸为准</text>
+<line x1="60" y1="164" x2="1540" y2="164" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="205" font-size="21" font-weight="400" text-anchor="start" fill="#183537">2016–10–06    ·    IMG-2016-01 取竖向标尺，Q03、Q06 补足遮挡。廊架俯视为折线，图中展开后段以便检查透空椽距。</text>
+<line x1="60" y1="969" x2="1540" y2="969" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="1008" font-size="18" font-weight="400" text-anchor="start" fill="#64706a">实拍参考    猫猫的日记本  /  Wikimedia Commons  /  CC BY-SA 4.0    ·    点位、尺寸假设与几何为本轮绘制，出处见 README.md 和 sources.csv。</text>
+<text x="60" y="1037" font-size="16" font-weight="400" text-anchor="start" fill="#64706a">https://creativecommons.org/licenses/by-sa/4.0/     ·    模型量纲需现场校准。图中灰绿为构件形态，土红为尺度假设或未见区域。</text>
+<text x="64" y="267" font-size="25" font-weight="700" text-anchor="start" fill="#216b70">01    前柱与后段廊架</text>
+<line x1="1088" y1="240" x2="1088" y2="939" stroke="#b6bdb3" stroke-width="2" stroke-dasharray="none"/>
+<rect x="146" y="397" width="36" height="321" fill="#b9a47c" stroke="#183537" stroke-width="2"/>
+<line x1="152" y1="398" x2="152" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<line x1="164" y1="398" x2="164" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<line x1="176" y1="398" x2="176" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<polygon points="138,717 190,717 194,727 189,746 139,746 134,727" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="122" y="378" width="84" height="24" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="124" y="746" width="146" height="21" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="124" y="767" width="190" height="22" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="945" y="397" width="36" height="321" fill="#b9a47c" stroke="#183537" stroke-width="2"/>
+<line x1="951" y1="398" x2="951" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<line x1="963" y1="398" x2="963" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<line x1="975" y1="398" x2="975" y2="717" stroke="#a18a62" stroke-width="1" stroke-dasharray="none"/>
+<polygon points="937,717 989,717 993,727 988,746 938,746 933,727" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="921" y="378" width="84" height="24" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="857" y="746" width="146" height="21" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="813" y="767" width="190" height="22" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="322" y="413" width="26" height="311" fill="#e1efea" stroke="#216b70" stroke-width="2"/>
+<rect x="312" y="724" width="46" height="22" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="778" y="413" width="26" height="311" fill="#e1efea" stroke="#216b70" stroke-width="2"/>
+<rect x="768" y="724" width="46" height="22" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="296" y="350" width="536" height="17" fill="#bd8863" stroke="#183537" stroke-width="2"/>
+<rect x="296" y="402" width="536" height="23" fill="#a26c48" stroke="#183537" stroke-width="2"/>
+<rect x="352" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="359" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="386" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="393" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="420" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="427" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="454" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="461" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="488" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="495" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="522" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="529" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="556" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="563" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="590" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="597" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="624" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="631" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="658" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="665" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="692" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="699" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="726" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="733" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="760" y="368" width="14" height="42" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<circle cx="767" cy="410" r="7" fill="#8d583d" stroke="#183537" stroke-width="2" stroke-dasharray="none"/>
+<rect x="100" y="359" width="197" height="22" fill="#bb8159" stroke="#183537" stroke-width="2"/>
+<rect x="100" y="332" width="197" height="16" fill="#c5926e" stroke="#183537" stroke-width="2"/>
+<polygon points="109.42,349 123.42,349 134.42,361 120.42,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="142.25,349 156.25,349 167.25,361 153.25,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="175.08,349 189.08,349 200.08,361 186.08,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="207.92,349 221.92,349 232.92,361 218.92,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="240.75,349 254.75,349 265.75,361 251.75,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="273.58,349 287.58,349 298.58,361 284.58,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<rect x="832" y="359" width="188" height="22" fill="#bb8159" stroke="#183537" stroke-width="2"/>
+<rect x="832" y="332" width="188" height="16" fill="#c5926e" stroke="#183537" stroke-width="2"/>
+<polygon points="840.67,349 854.67,349 865.67,361 851.67,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="872.0,349 886.0,349 897.0,361 883.0,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="903.33,349 917.33,349 928.33,361 914.33,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="934.67,349 948.67,349 959.67,361 945.67,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="966.0,349 980.0,349 991.0,361 977.0,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<polygon points="997.33,349 1011.33,349 1022.33,361 1008.33,361" fill="#d5a375" stroke="#183537" stroke-width="2"/>
+<line x1="164" y1="310" x2="963" y2="310" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="164" y1="298" x2="164" y2="322" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="158" y1="315" x2="170" y2="305" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="963" y1="298" x2="963" y2="322" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="957" y1="315" x2="969" y2="305" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="563.5" y="298" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">前排柱心约 8 000    ·    直径约 280</text>
+<text x="565" y="462" font-size="20" font-weight="400" text-anchor="middle" fill="#a34126">后跨中部 13 枚可见椽头    ·    节距约 270</text>
+<line x1="64" y1="789" x2="1055" y2="789" stroke="#183537" stroke-width="3" stroke-dasharray="none"/>
+<line x1="74" y1="790" x2="62" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="92" y1="790" x2="80" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="110" y1="790" x2="98" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="128" y1="790" x2="116" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="146" y1="790" x2="134" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="164" y1="790" x2="152" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="182" y1="790" x2="170" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="200" y1="790" x2="188" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="218" y1="790" x2="206" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="236" y1="790" x2="224" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="254" y1="790" x2="242" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="272" y1="790" x2="260" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="290" y1="790" x2="278" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="308" y1="790" x2="296" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="326" y1="790" x2="314" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="344" y1="790" x2="332" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="362" y1="790" x2="350" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="380" y1="790" x2="368" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="398" y1="790" x2="386" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="416" y1="790" x2="404" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="434" y1="790" x2="422" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="452" y1="790" x2="440" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="470" y1="790" x2="458" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="488" y1="790" x2="476" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="506" y1="790" x2="494" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="524" y1="790" x2="512" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="542" y1="790" x2="530" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="560" y1="790" x2="548" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="578" y1="790" x2="566" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="596" y1="790" x2="584" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="614" y1="790" x2="602" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="632" y1="790" x2="620" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="650" y1="790" x2="638" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="668" y1="790" x2="656" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="686" y1="790" x2="674" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="704" y1="790" x2="692" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="722" y1="790" x2="710" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="740" y1="790" x2="728" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="758" y1="790" x2="746" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="776" y1="790" x2="764" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="794" y1="790" x2="782" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="812" y1="790" x2="800" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="830" y1="790" x2="818" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="848" y1="790" x2="836" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="866" y1="790" x2="854" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="884" y1="790" x2="872" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="902" y1="790" x2="890" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="920" y1="790" x2="908" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="938" y1="790" x2="926" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="956" y1="790" x2="944" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="974" y1="790" x2="962" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="992" y1="790" x2="980" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="1010" y1="790" x2="998" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="1028" y1="790" x2="1016" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<line x1="1046" y1="790" x2="1034" y2="804" stroke="#b6bdb3" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="413" y="535" width="300" height="199" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="387" y="734" width="353" height="13" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="405" y="747" width="317" height="29" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<rect x="377" y="776" width="374" height="13" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<text x="563" y="582" font-size="20" font-weight="400" text-anchor="middle" fill="#183537">江苏省文物保护单位</text>
+<text x="563" y="637" font-size="33" font-weight="700" text-anchor="middle" fill="#216b70">广 济 古 泉</text>
+<text x="563" y="669" font-size="15" font-weight="400" text-anchor="middle" fill="#183537">时代   宋代</text>
+<text x="563" y="698" font-size="12" font-weight="400" text-anchor="middle" fill="#183537">江苏省人民政府二〇一一年十二月公布</text>
+<text x="563" y="717" font-size="12" font-weight="400" text-anchor="middle" fill="#183537">江阴市人民政府二〇一三年三月立</text>
+<line x1="413" y1="516" x2="713" y2="516" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="413" y1="504" x2="413" y2="528" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="407" y1="521" x2="419" y2="511" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="713" y1="504" x2="713" y2="528" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="707" y1="521" x2="719" y2="511" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="563.0" y="504" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">碑面约 1 350 × 900</text>
+<text x="203" y="594" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">柱身</text>
+<text x="203" y="625" font-size="20" font-weight="400" text-anchor="start" fill="#a34126">约 2 410</text>
+<text x="203" y="699" font-size="20" font-weight="400" text-anchor="start" fill="#216b70">鼓形础</text>
+<line x1="196" y1="704" x2="181" y2="725" stroke="#216b70" stroke-width="2" stroke-dasharray="none"/>
+<text x="883" y="691" font-size="18" font-weight="400" text-anchor="middle" fill="#216b70">两级石阶</text>
+<text x="883" y="719" font-size="18" font-weight="400" text-anchor="middle" fill="#a34126">每级约 150</text>
+<text x="64" y="850" font-size="21" font-weight="400" text-anchor="start" fill="#183537">立面按不同深度分层示意，碑面放大，井圈和人物为便于读图省略。</text>
+<text x="64" y="892" font-size="20" font-weight="400" text-anchor="start" fill="#64706a">假设相机高度 1 600，地平线 y ≈ 1 184 px。柱底上抬 300，柱径 90 px。</text>
+<text x="64" y="925" font-size="20" font-weight="400" text-anchor="start" fill="#64706a">柱面比例约 3.13 mm/px，碑面约 1.99 mm/px。两面不可共用图尺。</text>
+<text x="1130" y="267" font-size="25" font-weight="700" text-anchor="start" fill="#216b70">02    一井四眼</text>
+<rect x="1140" y="352" width="364" height="16" fill="#ebe3d4" stroke="#183537" stroke-width="2"/>
+<polygon points="1203,352 1206,315 1220,315 1221,352" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<polygon points="1279,352 1276,315 1262,315 1261,352" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="1222" y="350" width="38" height="23" fill="#fffdf6" stroke="none" stroke-width="2"/>
+<polygon points="1365,352 1368,315 1382,315 1383,352" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<polygon points="1441,352 1438,315 1424,315 1423,352" fill="#e1efea" stroke="#183537" stroke-width="2"/>
+<rect x="1384" y="350" width="38" height="23" fill="#fffdf6" stroke="none" stroke-width="2"/>
+<line x1="1212" y1="370" x2="1195" y2="546" stroke="#a34126" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1195" y1="546" x2="1212" y2="711" stroke="#a34126" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1432" y1="370" x2="1449" y2="546" stroke="#a34126" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1449" y1="546" x2="1432" y2="711" stroke="#a34126" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1212" y1="711" x2="1432" y2="711" stroke="#a34126" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="1212" y1="416" x2="1432" y2="416" stroke="#a34126" stroke-width="1.25" stroke-dasharray="none"/>
+<line x1="1212" y1="404" x2="1212" y2="428" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="1206" y1="421" x2="1218" y2="411" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<line x1="1432" y1="404" x2="1432" y2="428" stroke="#a34126" stroke-width="1.4" stroke-dasharray="none"/>
+<line x1="1426" y1="421" x2="1438" y2="411" stroke="#a34126" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="1322.0" y="404" font-size="20" font-weight="700" text-anchor="middle" fill="#a34126">2 400</text>
+<text x="1322" y="502" font-size="20" font-weight="400" text-anchor="middle" fill="#a34126">中部略鼓</text>
+<text x="1322" y="544" font-size="21" font-weight="400" text-anchor="middle" fill="#a34126">砖砌单筒</text>
+<text x="1322" y="628" font-size="23" font-weight="700" text-anchor="middle" fill="#a34126">深 19 000</text>
+<text x="1322" y="666" font-size="17" font-weight="400" text-anchor="middle" fill="#a34126">竖向压缩</text>
+<text x="1130" y="773" font-size="19" font-weight="400" text-anchor="start" fill="#183537">JYH16 记载，测量时点未知。</text>
+<text x="1130" y="813" font-size="19" font-weight="400" text-anchor="start" fill="#183537">断面穿过两个口，另两口在剖外。</text>
+<text x="1130" y="853" font-size="19" font-weight="400" text-anchor="start" fill="#183537">未见盖梁构造、壁厚和水位。</text>
+<text x="1130" y="893" font-size="19" font-weight="400" text-anchor="start" fill="#183537">“口围”未换算成直径。</text>
+</g></svg>

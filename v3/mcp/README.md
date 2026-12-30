@@ -31,10 +31,12 @@ PY
 ## 传输与可追溯性
 
 - `client.py` 建立 stdio MCP 会话并调用 `initialize` 和 `list_tools`。每次操作均使用 `call_tool`。读取场景使用 `get_scene_info`，创建、编辑、检测、保存与渲染使用 `execute_blender_code`。
-- `endpoint.py` 启动安装的开源 MCP 服务器。云机无显示服务，命令行仅负责启动 Blender 并装载 `host.py`。启动时不传模型、建模脚本或渲染参数。服务器和插件使用一对私有 Unix 套接字，不开放网络监听。
+- `endpoint.py` 启动安装的开源 MCP 服务器。云机无显示服务，命令行仅负责启动 Blender 并装载 `host.py`。启动时不传模型、建模脚本或渲染参数。Linux 使用私有 Unix 套接字对。Windows 适配代码将本机套接字副本按子进程 PID 经匿名管道交予 Blender，尚待本机实测。无需开公网端口。
 - `host.py` 在 Blender 进程内加载同版本插件。无界面时没有窗口定时器，用同步主线程把消息交给插件的 `BlenderMCPServer.execute_command`。建模仍使用 Blender Python API。客户端不会连接或改动其他已打开的文件。
 - `work/v3/mcp/` 保存每个会话的工具调用日志和校验摘要。摘要包括协议版本、参数散列、耗时和应答片段。日志可能含本地文件路径，留在忽略目录中。
 - 只向客户端发送受信任的项目代码。它能在当前用户权限下执行 Blender Python，无需也不应向公网开放。
+
+[第三版主场景实读](../research/handoff/README.md) · [本地 GPU 探测](../local/README.md)
 
 ## 原场景基线
 

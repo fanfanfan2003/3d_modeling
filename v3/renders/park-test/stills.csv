@@ -1,0 +1,2 @@
+﻿frame,width,height,median_Y,dark_pct,black_clip_pct,white_clip_pct,geometry_pct,min_depth_m,near_center_pct,black_zone,white_zone,review
+park_read,3840,2560,0.16267,2.1271,0.3756,0.006,99.0173,1.2593,0.0,"[4794, 1395, 1496, 1538, 1588]","[37, 1959, 749, 1980, 754]",

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 510" width="1160" height="510">
+<title>人民路步行街截面与凳面节点推演</title>
+<rect width="1160" height="510" fill="#f5f1e8"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#193936">
+<text x="46" y="49" font-size="24" font-weight="700">人民路步行街　/　总宽有记录，内部划分为推定</text>
+<g transform="translate(55 92)" font-size="15">
+<path d="M0 0h1050M0 -8V152M1050 -8V152M525 3V155" fill="none" stroke="#254a4a" stroke-width="1.2"/>
+<rect x="472" y="-12" width="106" height="25" fill="#f5f1e8"/><text x="525" y="5" text-anchor="middle">35.00 m</text>
+<g id="half">
+<path d="M0 42h69v76H0z" fill="#b6ab99"/><rect x="70" y="61" width="312" height="57" fill="#d7d0bf"/>
+<path d="M69 61v57h15V61m149 0v57h7V61m123 0v57h3V61m7 0v57h12V61" fill="#68675d"/>
+<circle cx="275.7" cy="85" r="43" fill="#678459" opacity=".79"/><circle cx="275.7" cy="85" r="6" fill="#614936"/>
+<path d="M227 37h97v98h-97z" fill="none" stroke="#814529" stroke-width="8"/>
+<rect x="385" y="61" width="139" height="57" fill="#cdb4a1"/>
+<path d="M0 153H525M276 138v21M382 120v39" stroke="#426466" fill="none"/>
+</g>
+<use href="#half" transform="translate(1050 0) scale(-1 1)"/>
+<text x="130" y="142">9.19 m</text><text x="291" y="177">3.55 m</text><text x="503" y="177">9.52 m</text>
+<text x="672" y="177">3.55 m</text><text x="891" y="142">9.19 m</text>
+<text x="21" y="26">店前</text><text x="470" y="49">中央镶拼带</text><text x="949" y="28">店前</text>
+</g>
+<path d="M47 293h1066" stroke="#9dada4"/>
+<text x="48" y="329" font-size="17" font-weight="700">方形树池　/　坐凳横断面放大</text>
+<g transform="translate(93 351)" font-size="14">
+<rect x="0" y="5" width="31" height="10" rx="2" id="batten" fill="#8f5536"/>
+<use href="#batten" x="35"/><use href="#batten" x="70"/><use href="#batten" x="105"/>
+<use href="#batten" x="140"/><use href="#batten" x="175"/>
+<path d="M5 18H201M28 19V112H12M175 19V112H191" fill="none" stroke="#313936" stroke-width="7"/>
+<path d="M-27 116h410M214 90h115l12 26H215z" stroke="#554b40" fill="#9d8a6e"/>
+<path d="M-18 4v111M-23 4h10M-23 115h10" stroke="#515e51" fill="none"/>
+<text x="220" y="21">6 根条板　/　约 472 mm</text>
+<text x="219" y="50">坐高约 455 mm</text><text x="219" y="76">金属托架与树池围边分离</text>
+<text x="492" y="-21" font-weight="700">地面　/　拼接放大</text>
+<path d="M492 49V11H680L686 17V49M690 49V17L696 11H879V49" fill="#b6a492" stroke="#675a4c"/>
+<path d="M492 51h387v20H492z" fill="#7e796e"/>
+<text x="492" y="102">板宽约 600 mm　/　缝约 4–8 mm　/　边缘小倒角</text>
+</g>
+</g></svg>

@@ -1,0 +1,448 @@
+{
+ "clock_walk": {
+  "samples": 590,
+  "metres": 26.4855,
+  "head": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 590
+  },
+  "shoulder": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 590
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.5464,
+    "at_m": 14.794,
+    "surface": "C3 · 华联 · 商厦门前铺地与石阶",
+    "eye": [
+     70.2139,
+     -64.7685,
+     1.6864
+    ]
+   },
+   "far": {
+    "clearance_m": 1.6891,
+    "at_m": 15.559,
+    "surface": "C3 · 华联 · 商厦门前铺地与石阶",
+    "eye": [
+     70.9163,
+     -64.942,
+     1.9331
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": {
+    "clearance_m": 1.0436,
+    "at_m": 16.503,
+    "surface": "C3 · 华联 · 落地窗与自动门",
+    "eye": [
+     71.8441,
+     -65.0956,
+     1.9629
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 557
+  },
+  "camera_contacts": []
+ },
+ "fudi_walk": {
+  "samples": 355,
+  "metres": 15.9244,
+  "head": {
+   "near": {
+    "clearance_m": 0.575,
+    "at_m": 8.682,
+    "surface": "F3 · 人民路北沿西段 · 台阶与玻璃入口",
+    "eye": [
+     150.0786,
+     -34.6339,
+     2.0587
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 311
+  },
+  "shoulder": {
+   "near": {
+    "clearance_m": 0.575,
+    "at_m": 8.682,
+    "surface": "F3 · 人民路北沿西段 · 台阶与玻璃入口",
+    "eye": [
+     150.0786,
+     -34.6339,
+     2.0587
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 311
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.5508,
+    "at_m": 7.692,
+    "surface": "F3 · 人民路北沿西段 · 台阶与玻璃入口",
+    "eye": [
+     149.7389,
+     -35.5544,
+     2.0023
+    ]
+   },
+   "far": {
+    "clearance_m": 1.7086,
+    "at_m": 6.838,
+    "surface": "F3 · 人民路北沿西段 · 台阶与玻璃入口",
+    "eye": [
+     149.3157,
+     -36.2576,
+     1.7636
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": {
+    "clearance_m": 1.0285,
+    "at_m": 9.492,
+    "surface": "F3 · 人民路北沿西段 · 台阶与玻璃入口",
+    "eye": [
+     150.3365,
+     -33.8665,
+     2.0755
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 353
+  },
+  "camera_contacts": []
+ },
+ "park_passage": {
+  "samples": 411,
+  "metres": 18.448,
+  "head": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 411
+  },
+  "shoulder": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 411
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.606,
+    "at_m": 6.614,
+    "surface": "P3 · 南广场 · 台阶和石板铺地",
+    "eye": [
+     58.4549,
+     5.934,
+     2.118
+    ]
+   },
+   "far": {
+    "clearance_m": 1.6168,
+    "at_m": 9.224,
+    "surface": "P3 · 南广场 · 台阶和石板铺地",
+    "eye": [
+     58.9259,
+     8.5008,
+     2.118
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": {
+    "clearance_m": 1.232,
+    "at_m": 11.969,
+    "surface": "P3 · 仪门 · 柱联与竖匾",
+    "eye": [
+     59.4221,
+     11.2003,
+     2.118
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 406
+  },
+  "camera_contacts": []
+ },
+ "park_walk": {
+  "samples": 369,
+  "metres": 16.5399,
+  "head": {
+   "near": {
+    "clearance_m": 0.3925,
+    "at_m": 13.214,
+    "surface": "P3 · 仪门 · 外墙木窗与临街双门",
+    "eye": [
+     65.315,
+     10.6083,
+     2.3853
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 311
+  },
+  "shoulder": {
+   "near": {
+    "clearance_m": 0.3925,
+    "at_m": 13.214,
+    "surface": "P3 · 仪门 · 外墙木窗与临街双门",
+    "eye": [
+     65.315,
+     10.6083,
+     2.3853
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 311
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.576,
+    "at_m": 12.989,
+    "surface": "P3 · 仪门 · 外墙木窗与临街双门",
+    "eye": [
+     65.2837,
+     10.3923,
+     2.355
+    ]
+   },
+   "far": {
+    "clearance_m": 1.7715,
+    "at_m": 12.585,
+    "surface": "P3 · 南广场 · 台阶和石板铺地",
+    "eye": [
+     65.1784,
+     10.0102,
+     2.2742
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": {
+    "clearance_m": 0.8229,
+    "at_m": 13.169,
+    "surface": "P3 · 仪门 · 外墙木窗与临街双门",
+    "eye": [
+     65.3197,
+     10.5636,
+     2.3851
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 291
+  },
+  "camera_contacts": []
+ },
+ "people_walk": {
+  "samples": 348,
+  "metres": 15.6132,
+  "head": {
+   "near": {
+    "clearance_m": 0.9726,
+    "at_m": 5.264,
+    "surface": "C3 · 人民商场 · 入口钢门与街面",
+    "eye": [
+     -29.1596,
+     48.2676,
+     1.8432
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 338
+  },
+  "shoulder": {
+   "near": {
+    "clearance_m": 0.9726,
+    "at_m": 5.264,
+    "surface": "C3 · 人民商场 · 入口钢门与街面",
+    "eye": [
+     -29.1596,
+     48.2676,
+     1.8432
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 338
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.593,
+    "at_m": 4.095,
+    "surface": "C3 · 人民商场 · 入口钢门与街面",
+    "eye": [
+     -28.672,
+     47.209,
+     1.806
+    ]
+   },
+   "far": {
+    "clearance_m": 1.6854,
+    "at_m": 3.735,
+    "surface": "C3 · 人民商场 · 入口钢门与街面",
+    "eye": [
+     -28.4981,
+     46.9032,
+     1.7294
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": {
+    "clearance_m": 1.0053,
+    "at_m": 5.264,
+    "surface": "C3 · 人民商场 · 入口钢门与街面",
+    "eye": [
+     -29.1596,
+     48.2676,
+     1.8432
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 342
+  },
+  "camera_contacts": []
+ },
+ "shops_walk": {
+  "samples": 481,
+  "metres": 21.5739,
+  "head": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 481
+  },
+  "shoulder": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 481
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 1.6395,
+    "at_m": 15.371,
+    "surface": "M3 · 步行街 · 沿店侧道",
+    "eye": [
+     157.8075,
+     -43.1741,
+     1.67
+    ]
+   },
+   "far": {
+    "clearance_m": 1.6459,
+    "at_m": 17.169,
+    "surface": "M3 · 步行街 · 基层与收边",
+    "eye": [
+     159.3541,
+     -44.0797,
+     1.67
+    ]
+   },
+   "warnings": 0,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 481
+  },
+  "camera_contacts": []
+ },
+ "street_walk": {
+  "samples": 849,
+  "metres": 38.1389,
+  "head": {
+   "near": {
+    "clearance_m": 0.1716,
+    "at_m": 11.963,
+    "surface": "皓 · 上衣 · 衣身与袖笼",
+    "eye": [
+     135.5229,
+     -44.7269,
+     1.652
+    ]
+   },
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 766
+  },
+  "shoulder": {
+   "near": {
+    "clearance_m": 0.0113,
+    "at_m": 11.963,
+    "surface": "皓 · 上衣 · 衣身与袖笼",
+    "eye": [
+     135.5229,
+     -44.7269,
+     1.652
+    ]
+   },
+   "far": null,
+   "warnings": 11,
+   "no_surface_within_range": 763
+  },
+  "floor": {
+   "near": {
+    "clearance_m": 0.4185,
+    "at_m": 12.008,
+    "surface": "皓 · 上衣 · 衣身与袖笼",
+    "eye": [
+     135.5675,
+     -44.7328,
+     1.652
+    ]
+   },
+   "far": {
+    "clearance_m": 1.6279,
+    "at_m": 1.349,
+    "surface": "M3 · 步行街 · 基层与收边",
+    "eye": [
+     124.9959,
+     -43.3702,
+     1.652
+    ]
+   },
+   "warnings": 2,
+   "no_surface_within_range": 0
+  },
+  "ceiling": {
+   "near": null,
+   "far": null,
+   "warnings": 0,
+   "no_surface_within_range": 849
+  },
+  "camera_contacts": []
+ }
+}

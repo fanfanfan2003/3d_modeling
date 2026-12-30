@@ -1,0 +1,56 @@
+[
+ {
+  "frame": "shops",
+  "width": 1120,
+  "height": 691,
+  "median_Y": 0.47245,
+  "dark_pct": 3.2193,
+  "black_clip_pct": 0.6661,
+  "white_clip_pct": 0.0388,
+  "geometry_pct": 71.757,
+  "min_depth_m": 1.0319,
+  "near_center_pct": 0.0,
+  "black_zone": [
+   1046,
+   435,
+   400,
+   468,
+   447
+  ],
+  "white_zone": [
+   124,
+   868,
+   343,
+   909,
+   349
+  ],
+  "review": "黑位截断"
+ },
+ {
+  "frame": "street",
+  "width": 1120,
+  "height": 700,
+  "median_Y": 0.52332,
+  "dark_pct": 4.4889,
+  "black_clip_pct": 1.0503,
+  "white_clip_pct": 0.0339,
+  "geometry_pct": 77.6548,
+  "min_depth_m": 6.9586,
+  "near_center_pct": 0.0,
+  "black_zone": [
+   1241,
+   160,
+   348,
+   195,
+   405
+  ],
+  "white_zone": [
+   192,
+   643,
+   311,
+   695,
+   319
+  ],
+  "review": "黑位截断"
+ }
+]

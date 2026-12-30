@@ -1,5 +1,11 @@
 # 江阴老城 · 人民路步行街、澄江福地与中山公园
 
+**[第三版双年代 Blender 模型与本地交接](HANDOFF.md)**　[RTX 5060 本地操作](v3/local/README.md) · [分区、预览与重建](v3/README.md) · [合并场景校验](v3/research/handoff/README.md)
+
+![人民路步行街，2025 年场景过程预览](v3/renders/preview/2025/street.jpg)
+
+## 第二版存档
+
 **[第二版 · 2017 年 12 月与 2025 年 9 月](v2/README.md)**　[今昔对照](v2/compare.html)　·　[三维浏览](v2/viewer/index.html)　·　[资料与误差复核](v2/research/verification.md)
 
 模型覆盖约 0.405 平方公里。两期保留同一原点和 20 个机位，可对比西口广场、地铁口、华联商厦、学政署仪门及澄江福地。下方保留第一版的原始资料情况与建模假设。

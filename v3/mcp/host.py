@@ -6,10 +6,20 @@ Blender's main thread. Only the private descriptor inherited from the MCP server
 is used. No TCP listener, remote code endpoint, preferences or startup changes.
 """
 import importlib.util
+import base64
 import json
 import os
 import socket
 import sys
+
+
+def inherited_socket():
+    if os.name=='nt':
+        message = sys.stdin.buffer.readline(16384).strip()
+        if not message:
+            raise RuntimeError('MCP socket handoff was empty')
+        return socket.fromshare(base64.b64decode(message,validate=True))
+    return socket.socket(fileno=int(os.environ['JY_MCP_FD']))
 
 
 def serve():
@@ -19,7 +29,7 @@ def serve():
     sys.modules[spec.name] = module
     spec.loader.exec_module(module)
     addon = module.BlenderMCPServer()
-    with socket.socket(fileno=int(os.environ['JY_MCP_FD'])) as peer:
+    with inherited_socket() as peer:
         pending = bytearray()
         while True:
             block = peer.recv(65536)

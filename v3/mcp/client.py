@@ -20,15 +20,17 @@ async def session(actions):
     BASE.mkdir(exist_ok=True, parents=True)
     run = f'{time.time_ns()}-{os.getpid()}'
     log = BASE/(run+'.log')
-    env = {key: value for key, value in os.environ.items() if key in
+    env = {key: value for key, value in os.environ.items() if key.upper() in
            ('PATH','HOME','LANG','LC_ALL','LC_CTYPE','BLENDER_USER_RESOURCES','THREADS',
+            'SYSTEMROOT','WINDIR','PATHEXT','SYSTEMDRIVE','LOCALAPPDATA','APPDATA','PROGRAMFILES',
+            'TEMP','TMP','COMSPEC','PROCESSOR_ARCHITECTURE','USERPROFILE','JY_BLENDER',
             'JIANGYIN_YEAR','JIANGYIN_PEOPLE','OMIT_GROUND','JY_FAST','OPENBLAS_NUM_THREADS')}
     env.update(DISABLE_TELEMETRY='true', BLENDERMCP_NO_UPDATE_CHECK='1',
                PYTHONUNBUFFERED='1', PYTHONUTF8='1')
     params = StdioServerParameters(command=sys.executable,
                                    args=[str(Path(__file__).with_name('endpoint.py'))], env=env)
     print('Blender MCP session log', log.relative_to(ROOT), flush=True)
-    with log.open('w') as err, (BASE/(run+'.jsonl')).open('w') as journal:
+    with log.open('w',encoding='utf-8') as err, (BASE/(run+'.jsonl')).open('w',encoding='utf-8') as journal:
         async with stdio_client(params, errlog=err) as (r,w):
             async with ClientSession(r,w,read_timeout_seconds=datetime.timedelta(hours=5)) as client:
                 hello = await client.initialize()

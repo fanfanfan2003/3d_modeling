@@ -1,0 +1,25 @@
+﻿镜头,目标距离 m,中轴首次实体距离 m,构件组,材质
+fudi_spring,7.45,13.2136,F3 · 古泉 · 省级文保碑与石刻,stone
+fudi_rims,4.0,4.9172,F3 · 古泉 · 井台拼缝与折角石阶,granite
+fudi_stone,4.0,3.0469,F3 · 古泉 · 井台拼缝与折角石阶,granite
+fudi_court,16.1624,14.9313,F3 · 福地内街 · 原有连廊和街牌,stone
+fudi_store,6.5936,3.5308,F3 · 福地内院 · 美妆护理店内陈设推演,paint
+fudi_outlet,10.7548,7.4348,F3 · S-I8 · 京东奥莱红方牌与相邻 HLA,paint
+fudi_east,30.1382,24.9156,F3 · S-I8 · 京东奥莱红方牌与相邻 HLA,paint
+fudi_window,19.853,25.5414,F3 · 人民路北沿西段 · 橱窗精品陈列推演,bronze
+fudi_display,8.7402,13.1693,F3 · 北沿西段 · 服饰店内陈设推演,fabric
+fudi_fashion,9.6154,17.019,F3 · 北沿西段 · 服饰店内陈设推演,fabric
+fudi_jeweller,12.735,12.643,F3 · 人民路北沿中段 · 橱窗和沿街铺面,bronze
+fudi_jewel_case,2.3821,2.4734,F3 · 北沿中段 · 首饰店内陈设推演,fabric
+fudi_knit,1.6237,1.7425,F3 · 北沿西段 · 服饰店内陈设推演,fabric
+fudi_ring,1.1025,1.1187,F3 · 北沿中段 · 首饰店内陈设推演,fabric
+fudi_pull,1.5132,1.4972,F3 · 人民路北沿西段 · 台阶与玻璃入口,steel
+fudi_spring_marker,1.8905,1.8905,F3 · 古泉 · 省级文保碑与石刻,spring_granite
+walk_00,10.9161,9.3067,F3 · S-I8 · 京东奥莱红方牌与相邻 HLA,metal
+walk_01,6.634,12.1338,F3 · 人民路北沿西段 · 建筑基底和楼板推演,plaster
+walk_02,5.037,19.7327,F3 · 北沿西段 · 服饰店内陈设推演,wood
+walk_03,4.7496,17.6098,F3 · 北沿西段 · 服饰店内陈设推演,fabric
+walk_04,3.6601,13.1147,F3 · 北沿西段 · 服饰店内陈设推演,marble
+walk_05,3.3792,10.4246,F3 · 北沿西段 · 服饰店内陈设推演,wood
+walk_06,2.6206,5.9716,F3 · 北沿西段 · 服饰店内陈设推演,wood_y
+walk_07,2.9253,3.0745,F3 · 北沿西段 · 服饰店内陈设推演,wood

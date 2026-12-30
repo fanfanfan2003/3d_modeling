@@ -1,0 +1,3 @@
+﻿frame,width,height,median_Y,dark_pct,black_clip_pct,white_clip_pct,geometry_pct,min_depth_m,near_center_pct,black_zone,white_zone,review
+shops,1120,691,0.47245,3.2193,0.6661,0.0388,71.757,1.0319,0.0,"[1046, 435, 400, 468, 447]","[124, 868, 343, 909, 349]",黑位截断
+street,1120,700,0.52332,4.4889,1.0503,0.0339,77.6548,6.9586,0.0,"[1241, 160, 348, 195, 405]","[192, 643, 311, 695, 319]",黑位截断
