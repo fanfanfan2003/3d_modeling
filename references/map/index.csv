@@ -1,0 +1,18 @@
+file,type,source,author,published_or_survey_date,location,crs,bearing,confirmed_details,confidence,license,usage_restriction,note
+README.md,目录说明,本仓库,doubao-3d-modeling,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,范围/坐标系/缺口/许可说明,高,本仓库自有,—,首批已随 main 提交，分支自 main 继承
+coordinates.csv,坐标对照表,本仓库整理（OSM + 公开网页地址印证）,doubao-3d-modeling,2026-12-30,三地标及参照点,WGS84 (EPSG:4326),未知,"地标质心/边界、osm_id、地址、参照点、可信度与冲突记录",中,数据本身按 ODbL；网页内容各自归属,引用网页时保留原始链接,"city8 页面给出的百度 marker location=31.91231,120.28043 为 BD-09 且与 OSM 位置偏离约 1km，判为偏移/错误锚点，未采用"
+landmarks.geojson,GeoJSON 地标多边形,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30 (OSM base 2026-12-30T03:30:31Z),三地标,WGS84 (EPSG:4326),未知,"三地标 way 几何与 name/leisure/landuse/highway 标签",中,ODbL 1.0,署名 OSM 即可复用,已入库；坐标与 osm_id 见 coordinates.csv
+building.geojson,GeoJSON 建筑轮廓,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"仅 5 条建筑轮廓——OSM 该区域建筑覆盖稀疏",低,ODbL 1.0,署名 OSM,已入库；缺口：需以航拍/正射影像补齐建筑 footprint
+fetch_osm.py,数据抓取脚本,本仓库,doubao-3d-modeling,2026-12-30,研究 bbox,未知,未知,"Overpass 查询与 GeoJSON/XML 导出流程，可复现全部图层",高,本仓库自有代码,可随仓库复用,运行 python3 fetch_osm.py 重新生成 highway/parks_retail/water GeoJSON 与 OSM XML
+render_base_map.py,底图渲染脚本,本仓库,doubao-3d-modeling,2026-12-30,研究 bbox,未知,未知,"由 GeoJSON 生成 SVG 参考底图",高,本仓库自有代码,可随仓库复用,运行 python3 render_base_map.py 生成 base_map.svg
+overpass_query.ql,Overpass 查询语句,本仓库整理自 OSM,doubao-3d-modeling,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"道路/建筑/地块/水体查询条件与 bbox",高,ODbL 1.0,署名 OSM,可直接粘贴到 Overpass Playground 复现
+highway.geojson,GeoJSON 道路（未入库本体）,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30,研究 bbox 内 89 条道路,WGS84 (EPSG:4326),未知,"道路分级、名称、单行/车道等标签",中低,ODbL 1.0,署名 OSM,"首批受本地推送通道限制未入库；本地已生成，复现：python3 fetch_osm.py。部分小路名称可能缺失或有误"
+parks_retail.geojson,GeoJSON 地块（未入库本体）,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"公园/零售/商业/居住地块轮廓与名称",中低,ODbL 1.0,署名 OSM,"首批未入库；复现：python3 fetch_osm.py。注意：兴国园(way 744551024)、适园(way 749709354)为其他公园，不属于中山公园，勿混淆"
+water.geojson,GeoJSON 水体（未入库本体）,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"waterway/natural=water 要素（含东横河等，部分几何延伸出 bbox）",低,ODbL 1.0,署名 OSM,"首批未入库；复现：python3 fetch_osm.py。老城河道覆盖可能不全，需结合地方志与航拍复核"
+base_map.svg,矢量参考底图（未入库本体）,"本仓库 render_base_map.py 生成；轮廓数据 © OpenStreetMap contributors",doubao-3d-modeling 整理,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"道路分级、公园/零售地块、水体、三地标、指北针、100m 比例尺、四角坐标",中,ODbL 1.0（继承自 OSM 数据）,"首批未入库；复现：python3 render_base_map.py。示意底图，非测绘成果"
+jiangyin_core.osm.xml,OSM XML 原始导出（未入库本体）,"OpenStreetMap via Overpass API",OSM 贡献者,2026-12-30,研究 bbox,WGS84 (EPSG:4326),未知,"道路/建筑/公园/地块/水体节点与关系原始 XML",中低,ODbL 1.0,署名 ODbL,"首批未入库；复现：python3 fetch_osm.py 末段查询（见 overpass_query.ql）"
+https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x},卫星影像瓦片模板（未下载本体）,Esri World Imagery (Maxar/Earthstar Geographics 等),Esri / Maxar,未知（影像拍摄日期需在瓦片元数据/服务中核对）,研究 bbox 中心约 120.2687E,31.9085N；z16 tile x54662 y26633；z17 tile x109324 y53266,WGS84 / Web Mercator EPSG:3857（瓦片）,未知,"近期卫星影像参考；四角坐标见 coordinates.csv 与 README bbox",中,Esri 服务条款 / Maxar 版权,禁止批量下载、裁切重分发或作为素材入库；本仓库不存放瓦片本体,仅作定位与目视核对入口；正式建模需取得合规正射影像授权
+https://www.openstreetmap.org/copyright,数据许可与署名说明,OpenStreetMap,OSM 贡献者,2026-12-30,全球,未知,未知,ODbL 1.0 署名要求,高,ODbL 1.0,复用 OSM 数据须署名,—
+https://m.qyer.com/place/poi/V2cJYlFgBzBTZVI-Cmo/,地址与公园布局旁证,穷游网 POI,未知,2018-12-15,人民中路118号中山公园,未知,未知,"学政衙署在中山公园内；南至北中轴：开天文运牌坊—仪门—大堂—草坪—孙中山纪念塔；古紫藤、二侯祠书场等",中低,网页内容归穷游/原作者,仅作文字旁证，不转载整段,游记类内容，年代与现状需实地核对
+http://www.ourjiangsu.com/a/20230929/1695957060753.shtml,地址旁证,我苏网（江苏广电）,未知,2023-09-29,学政衙署遗址=人民中路118号中山公园,未知,未知,"官方媒体列出学政衙署遗址地址",中,网页内容归原站点,保留原始链接引用,—
+https://m.map.360.cn/site/k/,地址旁证,360地图,未知,未知,澄江福地=人民中路88号；3/2/10号楼位于寿山路南侧三元坊巷西,未知(360 地图坐标体系未标注，勿与 WGS84 混用),未知,"澄江福地门牌与楼栋相对位置",低,网页内容归原站点,坐标不可直接采用,门牌信息需实地核对

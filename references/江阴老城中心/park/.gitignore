@@ -1,0 +1,24 @@
+# 只跟踪经核验的开放影像和署名表。
+/_work/
+/images/*
+!/images/ATTRIBUTION.md
+!/images/P01_yimen_plaque_2016.jpg
+!/images/P02_yimen_south_2016.jpg
+!/images/P05_yimen_front_2017.jpg
+!/images/P06_yimen_side_2017.jpg
+!/images/P09_tiankaiwenyun_2016.jpg
+!/images/P14_datang_site_2016.jpg
+!/images/P16_yamen_model_front_2016.jpg
+!/images/P18_xiuzheng_stele_2016.jpg
+!/images/P20_datang_glass_2017.jpg
+!/images/P21_zengxiu_stele_2017.jpg
+!/images/P22_mohuaxie_2017.jpg
+!/images/P23_old_gate_2017.jpg
+!/images/P24_xuelang_lake_2017.jpg
+!/images/P25_sun_tower_2017.jpg
+!/images/P26_yimen_2024.jpg
+!/images/P27_wisteria_2024.jpg
+!/images/P28_wisteria_plaque_2024.jpg
+!/images/P30_wanshou_pavilion_2024.jpg
+!/images/P31_zhongbang_pavilion_2024.jpg
+!/images/P33_park_map_2024.jpg

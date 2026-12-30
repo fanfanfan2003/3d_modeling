@@ -1,0 +1,14 @@
+{
+  "dataset": "Overture Maps - buildings theme - building type",
+  "release": "2026-12-16.0",
+  "download_date": "2026-12-30",
+  "bbox_west_south_east_north": [120.260, 31.904, 120.276, 31.915],
+  "command": "overturemaps download --stac --bbox=120.260,31.904,120.276,31.915 -f geojson -t building -o overture_buildings.geojson",
+  "feature_count": 1253,
+  "source_breakdown": {
+    "east_asian_buildings_zenodo_8174931": 1247,
+    "openstreetmap": 6
+  },
+  "licenses": "1247 features CC-BY-4.0 (Shi et al., East Asian building footprints); 6 features ODbL-1.0 (OpenStreetMap). © OpenStreetMap contributors; Overture Maps Foundation.",
+  "note": "Raw download, not clipped; geometries can extend beyond the bbox. Overture's CLI printed an AWS S3/STAC index parsing message and then completed; the raw feature sources field records the actual per-feature source and license."
+}

@@ -1,0 +1,5 @@
+﻿id,start,end,from_m,to_m,length_m,azimuth_deg,left_view_deg,right_view_deg,source,license,note
+R1,P05,JX,0.0,144.44,144.44,110.01,20.01,200.01,https://www.openstreetmap.org/way/744523157,© OpenStreetMap contributors / ODbL 1.0,方位为计算值，左右为向东行进时的建议取景方向，实际机位与镜头方位未知
+R2,JX,S,144.44,355.92,211.48,108.27,18.27,198.27,https://www.openstreetmap.org/way/744523157,© OpenStreetMap contributors / ODbL 1.0,方位为计算值，左右为向东行进时的建议取景方向，实际机位与镜头方位未知
+R3,S,N,355.92,370.94,15.02,108.28,18.28,198.28,https://www.openstreetmap.org/way/744523157,© OpenStreetMap contributors / ODbL 1.0,方位为计算值，左右为向东行进时的建议取景方向，实际机位与镜头方位未知
+R4,N,P06,370.94,438.36,67.41,108.57,18.57,198.57,https://www.openstreetmap.org/way/744523157,© OpenStreetMap contributors / ODbL 1.0,方位为计算值，左右为向东行进时的建议取景方向，实际机位与镜头方位未知
