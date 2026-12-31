@@ -504,7 +504,7 @@ def ring(g,x,y,z,r,c):
     g.cyl(x,y,z+r+.002,.004,.006,'ceramic:#e4edf4',6,.006)
 
 
-def jewelry_case(g,w,rng,full=True):
+def jewelry_case(g,w,rng,full=True,stock=None):
     bevel(g,0,0,.075,w-.047,.529,.146,.012,CHAR)
     g.box(0,0,.429,w-.035,.584,.626,WALNUT)
     for j in range(13):
@@ -524,7 +524,9 @@ def jewelry_case(g,w,rng,full=True):
         for k in range(3):
             g.box(x,-.116+.127*k,.857,w*.227,.007,.009,'fabric:#6e574a')
             for q in (-1,1):
-                if full:
+                if stock:
+                    stock(g,x+w*q*.068,-.116+.127*k,.855,j,k,q,full)
+                elif full:
                     ring(g,x+w*q*.046,-.116+.127*k,.87,.012,BRIGHT)
                 else:
                     lathe(g,x+w*q*.046,-.116+.127*k,.875,
@@ -532,7 +534,7 @@ def jewelry_case(g,w,rng,full=True):
         g.box(x,-.252,.819,.102,.039,.033,'paper:#f9f0d9')
 
 
-def jewelry(g,w,d,rng,old):
+def jewelry(g,w,d,rng,old,display=necklace,stock=None):
     accent='wood_z:#663b32' if old else 'wood_z:#593735'
     for s in (-1,1):
         with g.at(s*(w/2-1.808),.506):
@@ -543,10 +545,10 @@ def jewelry(g,w,d,rng,old):
                 dz=.302-.078*abs(k-2)
                 g.box(xx,0,.757+dz/2,.396,.517,dz,VELVET)
                 with g.at(xx,0,.757+dz,a=k*.089-.16):
-                    necklace(g,VELVET if k%2 else 'fabric:#f1e0cd',k)
+                    display(g,VELVET if k%2 else 'fabric:#f1e0cd',k)
         for k in range(3):
             with g.at(s*(w/2-1.488),3.016+k*1.864,a=-s*pi/2):
-                jewelry_case(g,1.833,rng,k==0)
+                jewelry_case(g,1.833,rng,k==0,stock)
         for k in range(4):
             y=2.082+k*1.856
             with g.at(s*(w/2-.129),y,a=-s*pi/2):
@@ -554,7 +556,7 @@ def jewelry(g,w,d,rng,old):
                 g.box(0,-.041,1.826,1.499,.038,1.596,'marble:#dfccb0')
                 for j in range(3):
                     with g.at((j-1)*.42,-.183,1.239):
-                        necklace(g,VELVET if j%2 else DARK,j)
+                        display(g,VELVET if j%2 else DARK,j)
                 g.box(0,-.151,1.192,1.605,.294,.085,GOLD)
                 g.box(0,-.157,2.63,1.605,.297,.081,WALNUT)
                 g.box(0,-.193,2.586,1.529,.047,.021,LIGHT)
@@ -615,7 +617,7 @@ def footwear(g,w,d,rng):
     with g.at(-.343,d-2.168):counter(g,2.479,OAK,CHAR)
 
 
-def cafe(g,w,d,rng):
+def cafe(g,w,d,rng,full_chair=False,menu=None):
     with g.at(-.841,d-2.654):
         counter(g,4.821,OAK,WOOD)
         for i in range(8):
@@ -626,6 +628,9 @@ def cafe(g,w,d,rng):
     for i in range(3):
         x=.112+(i-1)*1.348
         g.box(x,d-.168,2.441,1.278,.127,.909,CHAR)
+        if menu:
+            menu(g,x,d-.238,2.441,i)
+            continue
         for j in range(6):
             g.box(x-.119,d-.237,2.677-.096*j,.771,.025,.017,PALE)
             g.box(x+.445,d-.237,2.677-.096*j,.153,.025,.017,PALE)
@@ -640,7 +645,12 @@ def cafe(g,w,d,rng):
             for j in (-1,1):
                 g.cyl(j*.688,0,.437,.223,.076,'leather:#936246',16)
                 for k in (-1,1):
-                    g.beam((j*.688,.169*k,.391),(j*.688,.191*k,.022),.033,WOOD,8)
+                    if full_chair:
+                        for s in (-1,1):
+                            g.beam((j*.688+s*.131,.12*k,.412),(j*.688+s*.158,.151*k,.008),.024,WOOD,9)
+                        g.beam((j*.811,.12*k,.401),(j*.922,.128*k,.593),.019,WOOD,8)
+                    else:
+                        g.beam((j*.688,.169*k,.391),(j*.688,.191*k,.022),.033,WOOD,8)
                 g.box(j*.922,0,.651,.047,.383,.388,WOOD)
             g.cyl(0,0,3.031,.008,1.662,BLACK,8)
             lathe(g,0,0,2.171,[(.0,.224),(.08,.169),(.143,.082),(.181,.04)],CHAR,18)

@@ -101,10 +101,20 @@ def outside(g,w,d,front,kind):
                         g.box(k,-.277,2.063+.074*l,p-.503,.061,.041,'metal:#363839')
                     g.box(k,-.274,1.042,.05,.08,1.802,JAMB)
                 else:
-                    g.box(k,-.114,1.756,p-.161,.139,2.568,DARK)
+                    # A screened spandrel, not an entrance. The old 139 mm
+                    # thick black infill intersected the back of the pane by
+                    # 2 mm. Back skin and pane now have 125 mm of air.
+                    backing=('paint:#a29c8b','paint:#b5b2a6','paint:#948f86')[j%3]
+                    g.box(k,-.041,1.756,p-.161,.031,2.568,backing)
+                    for s in (-1,1):
+                        g.box(k+s*(p/2-.106),-.121,1.756,.051,.158,2.568,DARK)
+                        g.box(k,-.121,1.756+1.258*s,p-.264,.158,.052,DARK)
+                        g.box(k+s*(p/2-.126),-.197,1.756,.016,.026,2.492,STEELBLUE)
+                    for i in range(8+4*(j%4)):
+                        g.box(k,-.102,2.89-i*.097,p-.294,.055,.079,'metal:#a2a6a1')
                     g.box(k,-.187,1.755,p-.264,.011,2.461,GLAZE)
-                    g.box(k,-.2,2.451,p-.161,.041,.051,STEELBLUE)
-                    g.box(k,-.21,1.423,.067,.066,1.911,STEELBLUE)
+                    g.box(k,-.223,2.451,p-.161,.058,.051,STEELBLUE)
+                    g.box(k,-.226,1.444,.067,.064,1.958,STEELBLUE)
             for k in range(1,5):
                 g.box(0,-.159,3.221+.131*k,length,.057,.029,STEELBLUE)
             for s in (-1,1):
@@ -400,13 +410,18 @@ def gold(g,w,d,old):
 CREAMSTONE='stone:#e0dbce'
 
 
-def shop(g,w,d,kind,old):
+def shell(g,w,d,kind):
     z,front,entry={'court':(.128,2.328,.063),'outlet':(.452,.293,-1.47),
                    'gold':(.184,.264,-1.594)}[kind]
     g.group('F3 · '+NORTH[kind]+' · 建筑基底和楼板推演')
     plinth(g,w,d,entry,z,front)
     outside(g,w,d,front,kind)
     roof(g,w,d,front,kind)
+    return z,front
+
+
+def shop(g,w,d,kind,old):
+    z,front=shell(g,w,d,kind)
     lines,doors={'court':court,'outlet':outlet,'gold':gold}[kind](g,w,d,old)
     depth={'court':10.62,'outlet':17.22,'gold':10.32}[kind]
     with g.at(0,front,z):

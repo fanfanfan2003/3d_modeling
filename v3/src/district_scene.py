@@ -9,7 +9,7 @@ from daylight import daylight
 
 ROOT = Path('v3/model')
 BASE = Path('v2/model')
-DEFAULTS = ['terrain','paving','canopy','park','fudi','mall','clock','traffic']
+DEFAULTS = ['terrain','paving','canopy','park','fudi','mall','clock','traffic','south']
 
 # Only remove legacy groups after the child collection has loaded.
 OLD = {'terrain':['01 ·','02 ·'], 'station':['11 · S1'],

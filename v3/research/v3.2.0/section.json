@@ -1,0 +1,189 @@
+[
+ {
+  "blender": "5.3.1",
+  "model": "south-2025.blend",
+  "requested": "OPTIX",
+  "scene": "江阴老城 · 2025-09",
+  "cameras": 11,
+  "missing_assets": [],
+  "libraries": 0,
+  "batch": false,
+  "reused_scene": true,
+  "available": [
+   {
+    "type": "CUDA",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   },
+   {
+    "type": "CPU",
+    "name": "Intel Core i7-14650HX"
+   },
+   {
+    "type": "OPTIX",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   }
+  ],
+  "chosen": "OPTIX",
+  "active_cards": [
+   "NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "cycles_device": "GPU",
+  "camera": "south_cutaway",
+  "width": 1440,
+  "height": 993,
+  "denoise": true,
+  "samples": 48,
+  "tile": 512,
+  "exposure": 0.36000001430511475,
+  "transform": "AgX",
+  "render_seconds": 8.15,
+  "file": "south_cutaway.png",
+  "size_bytes": 4902305,
+  "section_added": [
+   "S3 · 南侧西段 · 02 · 首层壳体与踏步"
+  ],
+  "section_excludes": "upper floors, ceiling, back rooms, district and adjoining bays",
+  "png_sha256": "d85a8f8039ffd15720e086917b99b4f232d5e1897de48e2a6a02f9d84dcb2edb"
+ },
+ {
+  "blender": "5.3.1",
+  "model": "south-2025.blend",
+  "requested": "OPTIX",
+  "scene": "江阴老城 · 2025-09",
+  "cameras": 11,
+  "missing_assets": [],
+  "libraries": 0,
+  "batch": false,
+  "reused_scene": true,
+  "available": [
+   {
+    "type": "CUDA",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   },
+   {
+    "type": "CPU",
+    "name": "Intel Core i7-14650HX"
+   },
+   {
+    "type": "OPTIX",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   }
+  ],
+  "chosen": "OPTIX",
+  "active_cards": [
+   "NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "cycles_device": "GPU",
+  "camera": "south_cutaway",
+  "width": 1440,
+  "height": 993,
+  "denoise": true,
+  "samples": 48,
+  "tile": 512,
+  "exposure": 0.36000001430511475,
+  "transform": "AgX",
+  "render_seconds": 6.89,
+  "file": "south_cutaway.png",
+  "size_bytes": 5041384,
+  "section_added": [
+   "S3 · 南侧西段 · 02 · 铺内推演 · 金饰",
+   "S3 · 南侧西段 · 02 · 丝绒颈托与珠链 · 光顺"
+  ],
+  "section_excludes": "upper floors, ceiling, back rooms, district and adjoining bays",
+  "png_sha256": "f0eacc14c80dd359ce99f7c407f91c3fa715e21b24ace1300861f077644108ba"
+ },
+ {
+  "blender": "5.3.1",
+  "model": "south-2025.blend",
+  "requested": "OPTIX",
+  "scene": "江阴老城 · 2025-09",
+  "cameras": 11,
+  "missing_assets": [],
+  "libraries": 0,
+  "batch": false,
+  "reused_scene": true,
+  "available": [
+   {
+    "type": "CUDA",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   },
+   {
+    "type": "CPU",
+    "name": "Intel Core i7-14650HX"
+   },
+   {
+    "type": "OPTIX",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   }
+  ],
+  "chosen": "OPTIX",
+  "active_cards": [
+   "NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "cycles_device": "GPU",
+  "camera": "south_cutaway",
+  "width": 1440,
+  "height": 993,
+  "denoise": true,
+  "samples": 48,
+  "tile": 512,
+  "exposure": 0.36000001430511475,
+  "transform": "AgX",
+  "render_seconds": 6.84,
+  "file": "south_cutaway.png",
+  "size_bytes": 5215009,
+  "section_added": [
+   "S3 · 南侧西段 · 02 · 二次陈设推演"
+  ],
+  "section_excludes": "upper floors, ceiling, back rooms, district and adjoining bays",
+  "png_sha256": "54951f01d33a9c6bd96c0e79f827d7f682ba1d3a170fa03ee935ca9a1a28a9f0"
+ },
+ {
+  "blender": "5.3.1",
+  "model": "south-2025.blend",
+  "requested": "OPTIX",
+  "scene": "江阴老城 · 2025-09",
+  "cameras": 11,
+  "missing_assets": [],
+  "libraries": 0,
+  "batch": false,
+  "reused_scene": true,
+  "available": [
+   {
+    "type": "CUDA",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   },
+   {
+    "type": "CPU",
+    "name": "Intel Core i7-14650HX"
+   },
+   {
+    "type": "OPTIX",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+   }
+  ],
+  "chosen": "OPTIX",
+  "active_cards": [
+   "NVIDIA GeForce RTX 5060 Laptop GPU"
+  ],
+  "cycles_device": "GPU",
+  "camera": "south_cutaway",
+  "width": 1440,
+  "height": 993,
+  "denoise": true,
+  "samples": 48,
+  "tile": 512,
+  "exposure": 0.36000001430511475,
+  "transform": "AgX",
+  "render_seconds": 7.18,
+  "file": "south_cutaway.png",
+  "size_bytes": 5282045,
+  "section_added": [
+   "S3 · 2025 · 品类示意字 · 非历史店名",
+   "S3 · 南侧西段 · 02 · 分格玻璃与双扇门",
+   "S3 · 南侧西段 · 02 · 雨棚及招牌底板"
+  ],
+  "section_excludes": "upper floors, ceiling, back rooms, district and adjoining bays",
+  "png_sha256": "14140110669485f28a5a594271dfd5471e75194f18de9b30aa460a613192650b"
+ }
+]

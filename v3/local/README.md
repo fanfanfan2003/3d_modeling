@@ -23,7 +23,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py v3/local/render.py --edition v3 --year 2025 --level probe --device OPTIX
 ```
 
-`verify.py` 比对发布的 29 个文件。若显示文件已改动，先确认本地是否有未提交的修改。`--record` 仅用于发布新模型，不能用来绕过校验。`probe` 通过 MCP 加载场景并探测设备，不渲染图像。在输出所指的 `work/v3/local/<日期时间>-2025-street-probe` 里检查两份文件。
+`verify.py` 比对当前版本的全部清单文件。v3.0.0 有 29 个，v3.2.0 新增 2 个 south 库。若显示文件已改动，先确认本地是否有未提交的修改。`--record` 仅用于发布新模型，不能用来绕过校验。`probe` 通过 MCP 加载场景并探测设备，不渲染图像。在输出所指的 `work/v3/local/<日期时间>-2025-street-probe` 里检查两份文件。
 
 - `request.json` 记录 Blender 路径和请求参数。如果找得到 `nvidia-smi`，还会记录驱动版本及当时的可用显存和总显存，单位 MiB。探测时的空闲值无法代替渲染峰值。
 - `blender.json` 应显示 `chosen=OPTIX`、`cycles_device=GPU`、`active_cards` 包含目标显卡、`missing_assets=[]`，并列出相机。两期主文件分别应有 12 和 15 个相对链接库。
@@ -79,3 +79,13 @@ $env:IMAGEIO_FFMPEG_EXE = (& $py -c "import imageio_ffmpeg as f; print(f.get_ffm
 ```
 
 附加 OPTIX 参数会要求 Cycles 启用 GPU，在 Blender 内使用 CPU OIDN。检查程序依据同目录的 device.json 跳过二次降噪，保留多层 EXR 检查。旧 Linux CPU 流程仍需 Python oidn。避免复用旧批次文件夹。分镜使用系统微软雅黑。发布前人工回看 index.jpg 及被标记的原帧，保留相机表、阈值和发现。Windows 上按需设置 JY_TILE_DIR 指向草稿目录的 tiles 子目录，分块 save 会写到那里，总装的目标目录另传。
+
+## 同光照机位连拍与拆分检查
+
+单机位可按上文冷启动。对同一年、同一光照的连续静帧，可将相机名用英文逗号连成字符串，复用同一个已打开的场景。每张图仍重建 Cycles 数据。不要把古泉参考阴天机位与街区日照混在一批。本机完整 2025 模型在其他程序占用较多显存时速度波动大，可分成单相机运行。不存在自动回落到 CPU 的成功记录，遇到问题要查看 blender.json 中的 issue 和实际启用设备。
+
+```powershell
+& $py v3/mcp/client.py v3/local/cycles_job.py v3/model/jiangyin-2017.blend work/batch OPTIX "fudi_spring,fudi_rims" 1440 48 512 denoise
+```
+
+[南侧分区](../research/v3.2.0/README.md)记录了按组替换、老版本机位复核、门槛净距、分层剖视和暗部反查的调用方法。

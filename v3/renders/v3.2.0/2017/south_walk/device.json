@@ -1,0 +1,26 @@
+{
+ "model": "jiangyin-2017.blend",
+ "month": "2017-12",
+ "blender": "5.3.1",
+ "width": 512,
+ "samples": 8,
+ "denoise": "OpenImageDenoise CPU",
+ "available": [
+  {
+   "type": "CUDA",
+   "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  {
+   "type": "CPU",
+   "name": "Intel Core i7-14650HX"
+  },
+  {
+   "type": "OPTIX",
+   "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+ ],
+ "chosen": "OPTIX",
+ "active_cards": [
+  "NVIDIA GeForce RTX 5060 Laptop GPU"
+ ]
+}

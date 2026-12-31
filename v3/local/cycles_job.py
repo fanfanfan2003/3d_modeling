@@ -32,17 +32,45 @@ def configure(scene, requested, info):
     info.update(chosen=requested,active_cards=[d.name for d in devices if d.use])
 
 
+def is_overcast(view):
+    return view.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west'))
+
+
 def main(args):
+    source,out,device,view,width,spp,tile,quality=args
+    if ',' not in view:
+        return render(args)
+    # Reuse the same loaded geometry only inside a fixed lighting regime.
+    # A single shot or device probe still uses the cold-load pathway.
+    views=view.split(',')
+    year=Path(source).stem.rsplit('-',1)[-1]
+    if (not int(width) or len(set(views))!=len(views) or year not in ('2017','2025')
+            or any(not v or not v.replace('_','').isalnum() for v in views)):
+        raise ValueError('Use distinct named cameras and a numbered master for a batch')
+    if len(set(map(is_overcast,views)))!=1:
+        raise ValueError('Separate the overcast reference views from the district daylight')
+    for i,name in enumerate(views):
+        folder=Path(out)/(year+'-'+name)
+        render((source,folder,device,name,width,spp,tile,quality),batch=True,reuse=bool(i))
+        status=json.loads((folder/'blender.json').read_text(encoding='utf-8'))
+        if status.get('issue') or not status.get('file'):
+            raise RuntimeError(status.get('issue','Render did not complete'))
+
+
+def render(args,batch=False,reuse=False):
     source,out,device,view,width,spp,tile,quality = args
     folder=Path(out)
     folder.mkdir(exist_ok=True,parents=True)
     path=Path(source).resolve()
-    bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
+    if not reuse:
+        bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
+    elif Path(bpy.data.filepath).resolve()!=path:
+        raise RuntimeError('Batch scene changed between views')
     s=bpy.context.scene
     s.render.engine='CYCLES'
     info=dict(blender=bpy.app.version_string,model=path.name,requested=device,
               scene=s.name,cameras=sorted(o.name for o in s.objects if o.type=='CAMERA'),
-              missing_assets=[],libraries=len(bpy.data.libraries))
+              missing_assets=[],libraries=len(bpy.data.libraries),batch=batch,reused_scene=reuse)
     def persist():
         (folder/'blender.json').write_text(json.dumps(info,ensure_ascii=False,indent=1)+'\n',
                                           encoding='utf-8')
@@ -71,6 +99,8 @@ def main(args):
     s.render.resolution_percentage=100
     s.render.resolution_x=int(width)
     s.render.resolution_y=round(int(width)/s.camera.get('width_height_ratio',1.5))
+    # Keep the file resident for consecutive shots but free per-camera
+    # Cycles data. Competing WDDM allocations can otherwise stall a batch.
     s.render.use_persistent_data=False
     s.cycles.samples=int(spp)
     s.cycles.use_adaptive_sampling=True
@@ -86,7 +116,7 @@ def main(args):
             s.cycles.denoising_use_gpu=False
         if hasattr(s.cycles,'denoising_input_passes'):
             s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL'
-    if view.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west')):
+    if is_overcast(view) and not reuse:
         from look import reference_sky,overcast
         reference_sky(s)
         overcast(s)
@@ -101,7 +131,9 @@ def main(args):
     persist()
     started=time.monotonic()
     try:
-        bpy.ops.render.render(write_still=True)
+        result=bpy.ops.render.render(write_still=True)
+        if 'FINISHED' not in result:
+            raise RuntimeError(f'Render failed for {view} with status {result}')
     except Exception as exc:
         info['issue']=str(exc)
         persist()
