@@ -1,8 +1,18 @@
 # 笔记本接手与单帧渲染
 
-本机复核始于 [v3.1.0](../research/v3.1.0/README.md)。Windows 11 上已用 4.5.18 LTS 保存、5.3.1 读回与 OptiX 渲染，4.5.18 本身只做了量块测试、GPU 探测和建模保存。下述首批数据来自 v3.0.0 交接时，后续新增分区时以当前 SHA256SUMS 与对应版本读回报告为准。
+本机复核始于 [v3.1.0](../research/v3.1.0/README.md)。Windows 11 上已用 4.5.18 LTS 保存、5.3.1 读回与 OptiX 渲染，v3.4.0 已另在 4.5.18 LTS 核对两个年代的链接与默认视图。下述首批数据来自 v3.0.0 交接时，后续新增分区时以当前 SHA256SUMS 与对应版本读回报告为准。
 
-这里按 Windows 11、PowerShell、Python 3.12 和 RTX 5060 Laptop 编写。用户提供了 GPU、i7-14650HX 和 32 GB 内存，操作系统与显存尚待本机确认。建议使用支持该显卡的官方 Blender 4.5 LTS 和匹配的 NVIDIA Studio 驱动。最初的 v3.0.0 文件由 Linux Blender 4.3.2 写出。云端没有 NVIDIA 设备，尚未实测 Windows 的进程通信、OptiX、显存占用或耗时。
+交接时按 Windows 11、PowerShell、Python 3.12 和 RTX 5060 Laptop 编写。本机已核对 i7-14650HX、约 32 GB 内存和 8151 MiB 独显显存。建议使用支持该显卡的官方 Blender 4.5 LTS 和匹配的 NVIDIA Studio 驱动。最初的 v3.0.0 文件由 Linux Blender 4.3.2 写出。当时的云端没有 NVIDIA 设备，首轮 Windows 实测数据见上方 v3.1.0 链接。
+
+## 直接查看两期模型
+
+本地已备齐文件时，直接用 Blender 的“文件 → 打开”载入 `v3/model/jiangyin-2017.blend` 或 `v3/model/jiangyin-2025.blend`。保留同级 `tiles` 与 `people`。v3.4.0 包含 2 个主场景、20 个分区和 10 个人物库。无需 Python 环境即可浏览。建议一次只打开一个年代。
+
+保持“加载界面”启用。默认从斜上方看向街道，采用实体着色和顶点色。鼠标置于三维视图区，拖中键旋转，Shift 加中键平移，滚轮缩放。小键盘 0 切换主相机和自由视角，2017 指向西口，2025 指向步行街。自由视角中 Shift 加反引号可进入导航，W A S D 移动，鼠标控制方向，左键确认，Esc 取消。以上按 Blender 默认键位。专用镜头光照只在渲染脚本中按名称应用，实体视图和从主文件直接渲染的天空会与脚本出图有差别。
+
+可在按下文准备好环境后，用 `& $py v3/mcp/client.py v3/local/check_open.py v3/model work/open-v34.json` 复核启动布局、镜头、顶点色及相对链接。结果见 [5.3.1](../research/v3.4.0/startup.json) 和 [4.5.18 LTS](../research/v3.4.0/startup-lts.json)。
+
+在 Windows 上若直接打开仅有控制台闪过，可先等高显存任务结束。此机已成功打开 2025 场景的快捷方式指向安装目录中的 `blender-launcher.exe`，参数是 `--factory-startup --gpu-backend opengl "主文件完整路径"`。这只指定此次启动的配置与视口后端，可能再次出现快捷设置界面。正常打开时无需更改全局设置或文件关联。最初的无窗口退出未确定根因。
 
 ## 先保留完整目录
 
@@ -23,10 +33,10 @@ $py = ".\.venv\Scripts\python.exe"
 & $py v3/local/render.py --edition v3 --year 2025 --level probe --device OPTIX
 ```
 
-`verify.py` 比对当前版本的全部清单文件。v3.0.0 有 29 个，v3.2.0 新增 2 个 south 库。若显示文件已改动，先确认本地是否有未提交的修改。`--record` 仅用于发布新模型，不能用来绕过校验。`probe` 通过 MCP 加载场景并探测设备，不渲染图像。在输出所指的 `work/v3/local/<日期时间>-2025-street-probe` 里检查两份文件。
+`verify.py` 比对当前版本的全部清单文件。v3.0.0 有 29 个，v3.2.0 新增 2 个 south 库，v3.4.0 新增 1 个 west 库。若显示文件已改动，先确认本地是否有未提交的修改。`--record` 仅用于发布新模型，不能用来绕过校验。`probe` 通过 MCP 加载场景并探测设备，不渲染图像。在输出所指的 `work/v3/local/<日期时间>-2025-street-probe` 里检查两份文件。
 
 - `request.json` 记录 Blender 路径和请求参数。如果找得到 `nvidia-smi`，还会记录驱动版本及当时的可用显存和总显存，单位 MiB。探测时的空闲值无法代替渲染峰值。
-- `blender.json` 应显示 `chosen=OPTIX`、`cycles_device=GPU`、`active_cards` 包含目标显卡、`missing_assets=[]`，并列出相机。两期主文件分别应有 12 和 15 个相对链接库。
+- `blender.json` 应显示 `chosen=OPTIX`、`cycles_device=GPU`、`active_cards` 包含目标显卡、`missing_assets=[]`，并列出相机。v3.0.0 两期主文件分别有 12 和 15 个相对链接库。v3.4.0 对应 14 和 16 个。
 
 ## 试拍通过再提高采样
 

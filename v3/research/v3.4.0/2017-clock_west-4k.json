@@ -1,0 +1,57 @@
+{
+ "blender": "5.3.1",
+ "model": "jiangyin-2017.blend",
+ "requested": "OPTIX",
+ "scene": "江阴老城 · 2017-12",
+ "cameras": 123,
+ "missing_assets": [],
+ "libraries": 14,
+ "batch": false,
+ "reused_scene": false,
+ "available": [
+  {
+   "type": "CUDA",
+   "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  {
+   "type": "CPU",
+   "name": "Intel Core i7-14650HX"
+  },
+  {
+   "type": "OPTIX",
+   "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+ ],
+ "chosen": "OPTIX",
+ "active_cards": [
+  "NVIDIA GeForce RTX 5060 Laptop GPU"
+ ],
+ "cycles_device": "GPU",
+ "lighting": "E17",
+ "sun": {
+  "altitude": 28.277018698559505,
+  "azimuth": 210.28672656161606,
+  "energy": 3.8399999141693115,
+  "angle": 0.09099999815225601
+ },
+ "camera": "clock_west",
+ "width": 3840,
+ "height": 2880,
+ "denoise": true,
+ "samples": 128,
+ "tile": 512,
+ "exposure": 0.01600000075995922,
+ "transform": "AgX",
+ "render_seconds": 328.27,
+ "file": "clock_west.png",
+ "size_bytes": 39895688,
+ "png_sha256": "6bdd82ea4769db6b466a4c8206a1c03e30112b502c5697034c30f237bee61492",
+ "black_clip_pct": 2.1361,
+ "white_clip_pct": 0.0043,
+ "board": {
+  "samples": 664,
+  "start_used_MiB": 5557,
+  "max_used_MiB": 7645,
+  "max_utilization_pct": 99
+ }
+}

@@ -1,6 +1,6 @@
 # 江阴老城 V3 工程说明
 
-[v3.3.0 · 古泉碑刻、檐椽和井台](research/v3.3.0/README.md) · [v3.2.0 · 南侧店面和北沿侧窗](research/v3.2.0/README.md) · [v3.1.0 · Windows 实机与步行街前后复拍](research/v3.1.0/README.md)
+[v3.4.0 · 人民路西口、钟楼与轮胎接地](research/v3.4.0/README.md) · [v3.3.0 · 古泉碑刻、檐椽和井台](research/v3.3.0/README.md) · [v3.2.0 · 南侧店面和北沿侧窗](research/v3.2.0/README.md) · [v3.1.0 · Windows 实机与步行街前后复拍](research/v3.1.0/README.md)
 
 [交接与本地提示词](../HANDOFF.md) · [RTX 笔记本操作步骤](local/README.md) · [MCP 架构](mcp/README.md) · [主场景检查](research/handoff/README.md)
 
@@ -12,10 +12,10 @@
 
 ## 文件与定位
 
-- `model/jiangyin-2017.blend` 与 `model/jiangyin-2025.blend` 是两个入口。主文件含基础街区及相机，按相对路径链接分区和人物。只要保留整个 `v3/model` 即可加载，首次查看不需运行建模脚本。V2 的网页和 GLB 仍展示旧版。
-- `src/district_scene.py` 从 V2 保留外围建筑并按分区的替换清单更新。`terrain`、`paving`、`canopy`、`mall` 表示地形道路、附加铺地、树冠实例和步行街设施。`park`、`fudi`、`clock`、`traffic` 表示公园与书房、福地和北沿店面、钟楼商业街角、交通。`south` 表示人民路南侧三段店面。`station` 仅 2025 年使用。两个年代使用相同的 ENU 米制坐标，原点为 WGS84 120.266511° E，31.9082347° N。X 向东、Y 向北、Z 向上，零高程为建模基准。范围沿用 V2，约 0.405 km²。
+- `model/jiangyin-2017.blend` 与 `model/jiangyin-2025.blend` 是两个入口。主文件含基础街区及相机，按相对路径链接分区和人物。保留整个 `v3/model` 即可加载，首次查看不需运行建模脚本。打开默认自由旋转，小键盘 0 切到当期主镜头。见[浏览操作](local/README.md)和[启动读回](research/v3.4.0/startup.json)。V2 的网页和 GLB 仍展示旧版。
+- `src/district_scene.py` 从 V2 保留外围建筑并按分区的替换清单更新。`terrain`、`paving`、`canopy`、`mall` 表示地形道路、附加铺地、树冠实例和步行街设施。`park`、`fudi`、`clock`、`traffic` 表示公园与书房、福地和北沿店面、钟楼商业街角、交通。`south` 表示人民路南侧三段店面。`west` 的宣传亭、右侧商业立面、两轮车与补植冬冠仅在 2017 年引入。`station` 仅 2025 年使用。两个年代使用相同的 ENU 米制坐标，原点为 WGS84 120.266511° E，31.9082347° N。X 向东、Y 向北、Z 向上，零高程为建模基准。范围沿用 V2，约 0.405 km²。
 - `src/finishes.py` 定义材质与表面细节，`src/daylight.py` 设置方向光、天空和间接光，`src/look.py` 包含相机、分区保存及阴天对照。2017 冬季阳光由照片估计。2025 采用 9 月 17 日约 09:08 的示例太阳方位，气象与曝光仍需实景标定。
-- `data/people-*.json` 由 `src/pedestrian_sites.py` 生成，`src/casting.py` 实例化。四个冬装原型用于 24 个位置，六个暖季原型用于 31 个位置。近景仍看得出重复和衣发细节不足。`model/people` 内的 .blend 已打包所用眼睛和皮肤遮罩。
+- `data/people-*.json` 由 `src/pedestrian_sites.py` 生成，`src/casting.py` 实例化。四个冬装原型用于 32 个位置，六个暖季原型用于 31 个位置。近景仍看得出重复和衣发细节不足。`model/people` 内的 .blend 已打包所用眼睛和皮肤遮罩。
 - [人民路路网和截面](research/street/README.md) · [北沿及福地](research/fudi/verification.md) · [广济古泉铜像](research/sculpture/README.md) · [南侧证据](research/south/HANDOFF.md) · [公园和书房](research/park/README.md) · [站口](research/station/README.md) · [钟楼](research/clock/README.md) · [车辆](research/traffic/HANDOFF.md)。各页记录原始证据、测算、假设和授权。初始底图及历史资料见 [V2 资料核查](../v2/research/verification.md)。地图含 © OpenStreetMap contributors，[ODbL](https://www.openstreetmap.org/copyright)。
 
 ## 复现与修改

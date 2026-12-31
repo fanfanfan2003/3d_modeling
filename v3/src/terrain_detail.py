@@ -105,9 +105,9 @@ def lanes(g, year):
                     g.box(0,side*(w/2-.43),0,4.997,.138,.003,paint)
     for x,y,a,w in [(-4,19,0,20),(-10,-16,-.12,20),(-13.15,.94,1.425,16),
                      (434,-150,1.18,16),(421,-126,-.42,12),(402,-155,.81,14),(-18,300,-.06,18)]:
-        with g.at(x,y,ASPHALT+.003,a):
+        with g.at(x,y,ASPHALT+.0006,a):
             for j in range(-w//2+1,w//2):
-                g.box(j,0,0,.55,5.4,.003,paint)
+                g.box(j,0,0,.55,5.4,.0012,paint)
     delineate(g,year)
 
 
@@ -128,7 +128,19 @@ def build(g,year):
     envelope = road.buffer(2.18).intersection(frame)
     g.paving(envelope.difference(holes),-.077,'concrete:#bcb8ae')
     g.paving(road.difference(holes),ASPHALT,'asphalt:#575653')
-    g.paving(district.ped.difference(holes),-.014,'granite:#887b6a')
+    # At the west flare the coarse pedestrian envelope overlaps both
+    # active lanes. Trim only that crossing, keeping the dated apron above.
+    cut = road.intersection(box(-26,-26,10,20))
+    walk = district.ped.difference(cut).difference(holes)
+    g.paving(walk,-.014,'granite:#887b6a')
+    lip = walk.boundary.intersection(cut.boundary)
+    for seg in getattr(lip,'geoms',[lip]):
+        if seg.geom_type != 'LineString':
+            continue
+        for a,b in zip(seg.coords,seg.coords[1:]):
+            if hypot(a[0]-b[0],a[1]-b[1])>.0004:
+                g.face([(*a,ASPHALT),(*b,ASPHALT),(*b,-.014),(*a,-.014)],
+                       'stone:#877968')
     verge(g,road.difference(holes),-.077,ASPHALT,'stone:#887f74')
     g.group('D3 · 道路标线及信号灯')
     lanes(g,year)

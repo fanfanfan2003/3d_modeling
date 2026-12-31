@@ -46,6 +46,14 @@ def district(year):
                              (211.36,-17.43,.026,1.465),(213.87,-17.17,.026,4.114)]):
         cast = ['yu','ning','lin','qi','wu','fei'] if modern else ['li','qin','hao','jiang','li','qin']
         add(cast[j],*site,'广济古泉后街')
+    if not modern:
+        # Approximate winter queue and passers-by, on different pavement levels.
+        for role,x,y,yaw in [('jiang',8.910,4.392,1.048),('hao',10.288,3.532,-1.723),
+                             ('qin',11.701,2.783,2.910),('li',10.232,1.602,2.411)]:
+            add(role,x,y,.030,yaw,'西口北沿')
+        for role,x,y,yaw in [('jiang',3.771,-26.823,3.772),('li',4.624,-28.342,1.751),
+                             ('hao',4.116,-29.547,-1.479),('qin',12.453,-24.552,1.771)]:
+            add(role,x,y,.0297,yaw,'西口南沿')
     return people
 
 

@@ -1,0 +1,954 @@
+[
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_west",
+   "width": 1440,
+   "height": 1080,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "before": {
+   "libraries": 13,
+   "render_seconds": 14.36,
+   "black_clip_pct": 0.4921,
+   "white_clip_pct": 0.0035,
+   "median_rgb": [
+    154,
+    170,
+    198
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 14.66,
+   "black_clip_pct": 1.5254,
+   "white_clip_pct": 0.003,
+   "median_rgb": [
+    179,
+    180,
+    180
+   ],
+   "reused_scene": false,
+   "batch": true,
+   "png_sha256": "a20bbdec1b428171f9ac6252221b27e1c579bfbcd2eab03a4ff9f25664196cee",
+   "lighting": "E17",
+   "sun": {
+    "altitude": 28.277018698559505,
+    "azimuth": 210.28672656161606,
+    "energy": 3.8399999141693115,
+    "angle": 0.09099999815225601
+   }
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_dial",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 15.08,
+   "black_clip_pct": 0.0007,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    171,
+    166,
+    159
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "0dce5cdc5182ead8bdc3faef0da8921b7737484073c0caa3b39a734bf728b2dd",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_cornice",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 27.47,
+   "black_clip_pct": 0.0048,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    143,
+    137,
+    128
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "f38c80a8339bc2fd98b68edafa80c42ff1caa26921aa8c49b53076facfe08571",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_kiosk",
+   "width": 1440,
+   "height": 900,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 17.34,
+   "black_clip_pct": 1.6162,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    175,
+    164,
+    159
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "8268ab92b721180121ebd40ca60dc7e6f09f51f360f0f3cc83b6ca26542409f9",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_rail",
+   "width": 1440,
+   "height": 900,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 24.99,
+   "black_clip_pct": 0.4458,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    157,
+    148,
+    142
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "0c7509a5a9f1eb9d137cba1f319ab5fee00c4dc3d0f7f4f322c0bb05b0dd7165",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_wagon",
+   "width": 1440,
+   "height": 900,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 16.02,
+   "black_clip_pct": 3.7234,
+   "white_clip_pct": 0.0043,
+   "median_rgb": [
+    100,
+    96,
+    92
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "0b2ec75d8a47f53e3b7c2e975fc591461f7b5f60888a92359720ccb9ac025773",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_canopy",
+   "width": 1440,
+   "height": 929,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 44.92,
+   "black_clip_pct": 2.7704,
+   "white_clip_pct": 0.0127,
+   "median_rgb": [
+    99,
+    94,
+    93
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "61e38be8d1e463316bf1432ef688526aa205b073968b6843936c977902d4bf49",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_cycles",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 16.79,
+   "black_clip_pct": 1.5168,
+   "white_clip_pct": 0.0007,
+   "median_rgb": [
+    143,
+    127,
+    121
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "76acf0f00e3d3cf697c85e29a67be0b0579b117e9102b6115473d4b85aa305f1",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_signal",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 18.54,
+   "black_clip_pct": 1.6317,
+   "white_clip_pct": 0.0003,
+   "median_rgb": [
+    118,
+    107,
+    102
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "d79e41364e653198168644278af0150a423f68e81dbf1df538aec2ca6e600f50",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_signbox",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 18.07,
+   "black_clip_pct": 1.4572,
+   "white_clip_pct": 0.0003,
+   "median_rgb": [
+    108,
+    94,
+    90
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "ba44e9f91c7b98a31a22f4719c34459042f9087534b2050e13e82a9ef96c5589",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_entry",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 26.89,
+   "black_clip_pct": 2.1236,
+   "white_clip_pct": 0.0005,
+   "median_rgb": [
+    75,
+    78,
+    79
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "11b3dc2203061c37cef8d64703b510043dae512ecc4f1395e63889f90e28b424",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_screen",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 23.14,
+   "black_clip_pct": 2.0246,
+   "white_clip_pct": 0.0001,
+   "median_rgb": [
+    69,
+    71,
+    73
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "bf7c01e4fe28b4aa28d31dbe14589326125c89a66dc701e71a5a848b1ed1754a",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_flag",
+   "width": 1440,
+   "height": 900,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 22.46,
+   "black_clip_pct": 0.5998,
+   "white_clip_pct": 0.0363,
+   "median_rgb": [
+    182,
+    187,
+    191
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "4f9d12a7e4c721fc9fc153ac9e42214c28a00a2487ac812d2dd6a1714145ad5b",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "west_corner",
+   "width": 1440,
+   "height": 900,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 24.61,
+   "black_clip_pct": 6.3723,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    121,
+    109,
+    102
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "8106ead65a4cb06e16453d0e53001aa1a49bce6499b6baf2eb4df12fe75f8978",
+   "lighting": "E17"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_taxi",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "before": {
+   "libraries": 13,
+   "render_seconds": 13.61,
+   "black_clip_pct": 1.2598,
+   "white_clip_pct": 0.0022,
+   "median_rgb": [
+    118,
+    108,
+    102
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 25.28,
+   "black_clip_pct": 2.9721,
+   "white_clip_pct": 0.0022,
+   "median_rgb": [
+    120,
+    109,
+    103
+   ],
+   "reused_scene": false,
+   "batch": true,
+   "png_sha256": "499aa4055673caab7365db43e2552a60b41fff111890050fa03799ab70cd1947",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_tire",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "before": {
+   "libraries": 13,
+   "render_seconds": 14.59,
+   "black_clip_pct": 8.1571,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    52,
+    56,
+    47
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 15.39,
+   "black_clip_pct": 8.3217,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    51,
+    55,
+    45
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "183f1d53442337cdd63bcb3ee8d17441099939db4aafc27ee9f537f2462b8e77",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_face",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "before": {
+   "libraries": 13,
+   "render_seconds": 12.42,
+   "black_clip_pct": 0.0057,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    149,
+    148,
+    145
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 14.98,
+   "black_clip_pct": 0.0052,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    148,
+    147,
+    145
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "d8b7dd4a7f8dadbbdb0f85c015c8ee93c3bde6f9ba19cf2ff2671a97cb24ed26",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_corner",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "before": {
+   "libraries": 13,
+   "render_seconds": 14.88,
+   "black_clip_pct": 0.3622,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    91,
+    90,
+    88
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 16.64,
+   "black_clip_pct": 0.3819,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    91,
+    90,
+    89
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "cb1d8122903af9228e353323933bc0f66a69d1275fe6c091086907ae318a8bdb",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_face",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": -0.09300000220537186
+  },
+  "before": {
+   "libraries": 16,
+   "render_seconds": 24.6,
+   "black_clip_pct": 0.0086,
+   "white_clip_pct": 0.0376,
+   "median_rgb": [
+    134,
+    132,
+    128
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 16,
+   "render_seconds": 15.47,
+   "black_clip_pct": 0.0082,
+   "white_clip_pct": 0.0376,
+   "median_rgb": [
+    134,
+    132,
+    128
+   ],
+   "reused_scene": false,
+   "batch": true,
+   "png_sha256": "8e2eeffa8ac8b01dda4235b36fd85cfea531f28493cea999f5e86de8f18d0dad",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_west",
+   "width": 1440,
+   "height": 1080,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": -0.09300000220537186
+  },
+  "before": {
+   "libraries": 16,
+   "render_seconds": 29.19,
+   "black_clip_pct": 0.6863,
+   "white_clip_pct": 0.0014,
+   "median_rgb": [
+    184,
+    193,
+    210
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 16,
+   "render_seconds": 14.15,
+   "black_clip_pct": 0.6208,
+   "white_clip_pct": 0.0014,
+   "median_rgb": [
+    181,
+    192,
+    210
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "22c18a3a6f3eb78e5843f9f705e08b0c5e993b320e6049b5b2bec76efca51e8b",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_taxi",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": -0.09300000220537186
+  },
+  "before": {
+   "libraries": 16,
+   "render_seconds": 28.43,
+   "black_clip_pct": 0.4994,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    153,
+    151,
+    150
+   ],
+   "lighting": "district"
+  },
+  "after": {
+   "libraries": 16,
+   "render_seconds": 14.27,
+   "black_clip_pct": 0.3473,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    153,
+    151,
+    149
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "dd03fa234cc72b1d0a7fbd6e925e6cf198f098ab0fdff667355ad190de91da2b",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_driver",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 27.4,
+   "black_clip_pct": 46.2604,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    7,
+    7,
+    6
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "12c23bf45bd9f250232215b7f72dd4885c9edca86b8b0b0cf2e29e29d14acd97",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_steelrim",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": 0.01600000075995922
+  },
+  "after": {
+   "libraries": 14,
+   "render_seconds": 25.11,
+   "black_clip_pct": 6.7235,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    72,
+    68,
+    65
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "ac64f800d71c116ff7e010e6651eca5027ea1451b9ee0a101639d90d20dfb72a",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "traffic_tire",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": -0.09300000220537186
+  },
+  "after": {
+   "libraries": 16,
+   "render_seconds": 14.07,
+   "black_clip_pct": 0.3904,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    146,
+    145,
+    145
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "66a3964c81799805276f83cefe0051c840d1ae5f517018fd5f44f65f70698583",
+   "lighting": "district"
+  }
+ },
+ {
+  "settings": {
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "clock_corner",
+   "width": 1440,
+   "height": 960,
+   "samples": 48,
+   "tile": 512,
+   "denoise": true,
+   "transform": "AgX",
+   "exposure": -0.09300000220537186
+  },
+  "after": {
+   "libraries": 16,
+   "render_seconds": 17.93,
+   "black_clip_pct": 0.5731,
+   "white_clip_pct": 0.0,
+   "median_rgb": [
+    83,
+    79,
+    73
+   ],
+   "reused_scene": true,
+   "batch": true,
+   "png_sha256": "faa9f8912586d496e8584a6a80f3f90698f58126c9857aec5d44428615462c09",
+   "lighting": "district"
+  }
+ }
+]

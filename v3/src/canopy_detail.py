@@ -93,7 +93,7 @@ def treetop(g,key,rnd,palette,leaves,coarse=False,needle=False,deciduous=False):
                 g.geom(vertices,faces,'leaf:'+rgb)
 
 
-def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needle=False):
+def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needle=False,washed=True):
     rnd = Random(seed)
     g.group(key+' · 枝干 · 光顺')
     col = rnd.choice(BARK)
@@ -104,13 +104,13 @@ def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needl
     radii = np.array([1.645,1.354,1.094,1.018,1.006,1.,.94,.916,.77])*trunk
     n = 11 if coarse else 22
     if paint:
-        tube(g,foot[:5],radii[:5],n,'bark:#d2cfbe')
+        tube(g,foot[:5],radii[:5],n,'bark:#d2cfbe' if washed else col)
         tube(g,foot[4:],radii[4:],n,col)
         for j in range(n):
             a=tau*j/n
             p = foot[4]+vec(a,radii[4]*.997)
             h = rnd.uniform(.022,.124)
-            g.face([p-vec(a+pi/2,.042),p+vec(a+pi/2,.042),p+vec(a,.001,h)],'bark:#cbc8b8')
+            g.face([p-vec(a+pi/2,.042),p+vec(a+pi/2,.042),p+vec(a,.001,h)],'bark:#cbc8b8' if washed else 'bark:#564537')
     else:
         tube(g,foot,radii,n,col)
     if not coarse:
@@ -119,7 +119,7 @@ def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needl
             p = base+vec(a,trunk*.47,.54)
             tip = base+vec(a,rnd.uniform(2.54,4.166)*trunk,-.024)
             tube(g,[p,base+vec(a,trunk*1.121,.164),tip],[trunk*.51,trunk*.515,.033],8,
-                 'bark:#bfbdb1' if paint else col)
+                 'bark:#bfbdb1' if paint and washed else col)
         # Shallow knots and healed pruning scars, growing from the trunk.
         for k in range(8):
             a=rnd.uniform(0,tau)
@@ -177,7 +177,7 @@ def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needl
 
 def build(g,year):
     winter = year=='2017'
-    tree(g,'樟王',433,JADE,1.243,paint=True)
+    tree(g,'樟王',433,JADE,1.243,paint=True,washed=not winter)
     tree(g,'行道甲',700,GREEN,1.02,paint=True)
     tree(g,'行道乙',507,JADE,.963,paint=True)
     tree(g,'公园甲',11,GREEN,1.09,coarse=True)

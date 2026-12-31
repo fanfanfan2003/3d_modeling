@@ -95,19 +95,24 @@ def routes(s):
 
 @contextmanager
 def weather(s, request):
-    lamps = [(o.data,o.data.energy,o.data.angle,tuple(o.data.color)) for o in s.objects
+    lamps = [(o,o.data.energy,o.data.angle,tuple(o.data.color),o.rotation_euler.copy()) for o in s.objects
              if o.type=='LIGHT' and o.data.type=='SUN']
     bg = s.world.node_tree.nodes['Background'].inputs[1]
     world,light,exposure = s.world,bg.default_value,s.view_settings.exposure
-    if request.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west')):
-        overcast(s)
     try:
+        if request.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west')):
+            overcast(s)
+        if s.get('targetMonth')=='2017-12' and (
+                request in ('clock_west','traffic_west') or request.startswith('west_')):
+            from west_light import winter_sky
+            winter_sky(s)
         yield
     finally:
         s.world = world
         bg.default_value,s.view_settings.exposure = light,exposure
-        for lamp,power,angle,color in lamps:
-            lamp.energy,lamp.angle,lamp.color = power,angle,color
+        for obj,power,angle,color,rot in lamps:
+            obj.data.energy,obj.data.angle,obj.data.color = power,angle,color
+            obj.rotation_euler=rot
 
 
 def main(argv):

@@ -238,5 +238,85 @@
   ],
   "yaw": 4.114,
   "location": "广济古泉后街"
+ },
+ {
+  "person": "jiang",
+  "position": [
+   8.91,
+   4.392,
+   0.03
+  ],
+  "yaw": 1.048,
+  "location": "西口北沿"
+ },
+ {
+  "person": "hao",
+  "position": [
+   10.288,
+   3.532,
+   0.03
+  ],
+  "yaw": -1.723,
+  "location": "西口北沿"
+ },
+ {
+  "person": "qin",
+  "position": [
+   11.701,
+   2.783,
+   0.03
+  ],
+  "yaw": 2.91,
+  "location": "西口北沿"
+ },
+ {
+  "person": "li",
+  "position": [
+   10.232,
+   1.602,
+   0.03
+  ],
+  "yaw": 2.411,
+  "location": "西口北沿"
+ },
+ {
+  "person": "jiang",
+  "position": [
+   3.771,
+   -26.823,
+   0.0297
+  ],
+  "yaw": 3.772,
+  "location": "西口南沿"
+ },
+ {
+  "person": "li",
+  "position": [
+   4.624,
+   -28.342,
+   0.0297
+  ],
+  "yaw": 1.751,
+  "location": "西口南沿"
+ },
+ {
+  "person": "hao",
+  "position": [
+   4.116,
+   -29.547,
+   0.0297
+  ],
+  "yaw": -1.479,
+  "location": "西口南沿"
+ },
+ {
+  "person": "qin",
+  "position": [
+   12.453,
+   -24.552,
+   0.0297
+  ],
+  "yaw": 1.771,
+  "location": "西口南沿"
  }
 ]

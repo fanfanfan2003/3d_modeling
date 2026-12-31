@@ -1,0 +1,80 @@
+[
+ {
+  "file": "jiangyin-2017.blend",
+  "month": "2017-12",
+  "blender": "5.3.1",
+  "scene_camera": "clock_west",
+  "screen": "Layout",
+  "mode": "PERSP",
+  "shading": "SOLID",
+  "colour": "VERTEX",
+  "eye": [
+   -50.0,
+   12.0,
+   34.0
+  ],
+  "target": [
+   28.0,
+   -28.0,
+   7.0
+  ],
+  "camera_error_m": 3.5e-05,
+  "local_libraries": [
+   "people/hao.blend",
+   "people/jiang.blend",
+   "people/li.blend",
+   "people/qin.blend",
+   "tiles/canopy-2017.blend",
+   "tiles/clock-2017.blend",
+   "tiles/fudi-2017.blend",
+   "tiles/mall-2017.blend",
+   "tiles/park-2017.blend",
+   "tiles/paving-2017.blend",
+   "tiles/south-2017.blend",
+   "tiles/terrain-2017.blend",
+   "tiles/traffic-2017.blend",
+   "tiles/west-2017.blend"
+  ],
+  "scene_objects": 2047
+ },
+ {
+  "file": "jiangyin-2025.blend",
+  "month": "2025-09",
+  "blender": "5.3.1",
+  "scene_camera": "street",
+  "screen": "Layout",
+  "mode": "PERSP",
+  "shading": "SOLID",
+  "colour": "VERTEX",
+  "eye": [
+   85.0,
+   -13.0,
+   34.0
+  ],
+  "target": [
+   164.0,
+   -43.0,
+   6.0
+  ],
+  "camera_error_m": 1.7e-05,
+  "local_libraries": [
+   "people/fei.blend",
+   "people/lin.blend",
+   "people/ning.blend",
+   "people/qi.blend",
+   "people/wu.blend",
+   "people/yu.blend",
+   "tiles/canopy-2025.blend",
+   "tiles/clock-2025.blend",
+   "tiles/fudi-2025.blend",
+   "tiles/mall-2025.blend",
+   "tiles/park-2025.blend",
+   "tiles/paving-2025.blend",
+   "tiles/south-2025.blend",
+   "tiles/station-2025.blend",
+   "tiles/terrain-2025.blend",
+   "tiles/traffic-2025.blend"
+  ],
+  "scene_objects": 2125
+ }
+]

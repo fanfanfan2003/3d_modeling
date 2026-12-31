@@ -1,4 +1,4 @@
-"""MCP readback of the three changed street positions and evaluated shoe soles."""
+"""MCP readback of the street and west entrance positions and evaluated shoe soles."""
 from pathlib import Path
 import json
 import sys
@@ -23,11 +23,13 @@ def check(file):
         assert (o.location-Vector(want['position'])).length<.00003 and abs(o.rotation_euler.z-want['yaw'])<.00001
         assert Path(o.instance_collection.library.filepath.removeprefix('//').replace('\\','/')).stem==want['person']
     graph = bpy.context.evaluated_depsgraph_get()
-    layers = [o for o in s.objects if o.name.startswith('M3 · 步行街 · ') and o.type=='MESH']
+    layers = [o for o in s.objects if o.type=='MESH' and (o.name.startswith('W3 · 西南侧铺装') or
+              (o.library and o.library.name.startswith('paving-')))]
     assert layers and all(o.matrix_world.is_identity for o in layers)
     paving = [(o.name,BVHTree.FromObject(o,graph)) for o in layers]
     results = []
-    for i in ([0,4] if year=='2025' else [0]):
+    extra = [i for i,q in enumerate(layout) if q['location'].startswith('西口')]
+    for i in ([0,4] if year=='2025' else [0]+extra):
         actor = people[i]
         feet = {}
         for obj in actor.instance_collection.all_objects:
@@ -47,7 +49,7 @@ def check(file):
                     continue
                 ground = [(p.z,name) for name,tree in paving
                           if (p:=tree.ray_cast((v.x,v.y,.19),(0,0,-1),.22)[0]) is not None]
-                assert ground
+                assert ground,(actor.name,v[:])
                 z,name = max(ground)
                 gaps.append((v.z-z,name))
             narrow,name = min(gaps)

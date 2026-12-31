@@ -1,5 +1,6 @@
 """Clock tower observed from the west plaza in 2017 and beyond S1 exit 3 in 2025."""
 from clock_shared import *
+from clock_finish import ornate_hands, casement, weather, flood_mounts
 
 W=14.232
 H=42.536
@@ -14,7 +15,7 @@ DIAL='ceramic:#eae7d6'
 FADE='ceramic:#b7b5ad'
 BRZ='metal:#4a332e'
 
-def dial(g,side):
+def dial(g,side,year):
     """Two hands read independently on the two visible faces. Neither gives EXIF time."""
     g.box(0,.045,0,5.20,.09,4.97,BRICK)
     g.box(0,-.012,0,5.06,.038,4.84,LIME)
@@ -32,11 +33,11 @@ def dial(g,side):
         for j in (-1,1):
             p,q=x-1.13*cos(a),z-1.13*sin(a)
             span(g,(x+.295*j,z-.295*j),(p+.58*j,q-.58*j),-.074,.052,.041,CAP)
-    disc(g,0,-.073,0,2.344,.092,PATINA,64)
-    disc(g,0,-.132,0,2.30,.048,DIAL,80)
-    ring_xz(g,0,-.16,0,2.26,2.291,.021,BRZ,72)
-    disc(g,0,-.162,0,1.586,.048,FADE,72)
-    ring_xz(g,0,-.187,0,1.558,1.597,.038,PATINA,72)
+    disc(g,0,-.073,0,2.344,.092,PATINA,144)
+    disc(g,0,-.132,0,2.30,.048,DIAL,144)
+    ring_xz(g,0,-.16,0,2.26,2.291,.021,BRZ,144)
+    disc(g,0,-.162,0,1.586,.048,FADE,144)
+    ring_xz(g,0,-.187,0,1.558,1.597,.038,PATINA,144)
     # Clockwise numerals. The text baseline follows the local tangent.
     for i,s in enumerate(['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI']):
         a=i*pi/6
@@ -69,18 +70,11 @@ def dial(g,side):
         s,c=sin(a),cos(a)
         span(g,(1.46*s,1.46*c),(1.535*s,1.535*c),-.192,
              .023 if k%5 else .038,.018,GROUT)
-    for i,(a,l,b,y,c) in enumerate([
-        ((-1.38 if side%2==0 else -1.023),1.498,.119,-.244,INK),
-        ((.37 if side%2==0 else 1.165),1.98,.069,-.302,'metal:#763f34')]):
-        shape=[(-b*.43,-.675),(-b*1.08,-.441),(-b*.39,-.228),(-b*.53,.345),
-                (-b,.6),(-b*.672,l-.301),(0,l),(b*.672,l-.301),(b,.6),(b*.53,.345),
-                (b*.39,-.228),(b*1.08,-.441),(b*.43,-.675)]
-        prism(g,[(x*cos(a)+z*sin(a),-x*sin(a)+z*cos(a)) for x,z in shape],y,.045,c)
-        g.beam((.61*sin(a),y-.03,.61*cos(a)),((l-.275)*sin(a),y-.03,(l-.275)*cos(a)),
-               .011,BRASS,5)
+    ornate_hands(g,side,year)
     disc(g,0,-.313,0,.203,.119,BRZ,24)
     disc(g,0,-.38,0,.119,.035,BRASS,24)
     disc(g,0,-.401,0,.062,.018,INK,12)
+    casement(g,side)
 
 def pediment(g):
     # Cream half-disc with five keystones above the dial.
@@ -120,14 +114,14 @@ def pediment(g):
                               (.538,49.127),(.481,49.181),(.456,55.189),
                               (.481,55.231),(.484,55.31),(.449,55.338),
                               (.501,55.421),(.537,55.51),(.539,55.593),
-                              (.585,55.656),(.608,55.796)],LIME,20)
+                              (.585,55.656),(.608,55.796)],LIME,48)
             for zz,rr in [(49.001,.559),(49.127,.557),(55.293,.498),(55.581,.567)]:
-                g.cyl(u,-.236,zz,rr,.046,CAP,20)
+                g.cyl(u,-.236,zz,rr,.046,CAP,48)
             g.box(u,-.236,55.943,1.269,1.292,.299,LITE)
         g.box(4.664*side,.023,56.13,3.39,1.84,.206,CAP)
         g.box(4.664*side,.022,56.25,3.526,1.933,.07,LITE)
 
-def shaft(g):
+def shaft(g,year):
     # Slit windows are visible high on the west face. North faces show horizontal ribbons.
     for j in range(4):
         with g.at(0,0,0,j*pi/2):
@@ -172,7 +166,7 @@ def shaft(g):
         (44.055,W+.46,.193,PATINA),(44.214,W+.71,.14,CAP),
         (44.344,W+.93,.141,LIME),(44.485,W+1.162,.135,CAP),
         (44.616,W+1.335,.12,LIME),(44.733,W+.365,.153,PATINA),
-        (45.649,W+.144,1.68,'stone:#9a9180'),(46.557,W+.308,.183,CAP),
+        (46.557,W+.308,.183,CAP),
         (46.733,W+.557,.16,PATINA),(46.913,W+.682,.206,CAP),
         (47.188,W+.806,.376,LIME),(47.479,W+1.005,.213,CAP),
         (47.671,W+1.33,.18,LITE),(47.874,W+1.52,.236,CAP),(48.095,W+1.721,.215,PATINA),
@@ -180,27 +174,26 @@ def shaft(g):
         g.box(0,0,z,w,w,h,c)
     g.box(0,0,52.78,T,T,8.362,STONE[2])
     g.box(0,0,57.191,T+.682,T+.682,.48,CAP)
-    rng=Random(783)
     for j in range(4):
         with g.at(0,0,0,j*pi/2):
-            for i in range(14):
-                x=(i-6.5)*.941+rng.uniform(-.17,.18)
-                h0=rng.uniform(.21,1.51)
-                g.face([(x-.118,-W/2-.081,46.48),(x+.06,-W/2-.081,46.48),
-                        (x-.01,-W/2-.081,46.48-h0)],'stone:#a99e8b')
-            for x in (-5.88,-2.11,2.11,5.88):flood(g,x,-7.527,44.675,.837)
-            for x in (-5.3,-2.22,0,2.22,5.3):flood(g,x,-7.086,48.414,.97)
+            weather(g,j,year)
+            for points,y,z,k in [((-5.88,-2.11,2.11,5.88),-7.527,44.675,.837),
+                                 ((-5.3,-2.22,0,2.22,5.3),-7.086,48.414,.97)]:
+                for x in points:
+                    flood(g,x,y,z,k)
+                    flood_mounts(g,x,y,z,k)
+
 
 def tower(g,year):
     g.group('C3 · 华联 · 钟楼条窗与石檐')
-    shaft(g)
+    shaft(g,year)
     for side in range(4):
         with g.at(0,0,0,side*pi/2):
             g.group('C3 · 华联 · 双柱与半圆山花')
             with g.at(0,-T/2):
                 pediment(g)
             g.group('C3 · 华联 · 四面罗马字钟盘')
-            with g.at(0,-T/2-.189,52.42):dial(g,side)
+            with g.at(0,-T/2-.189,52.42):dial(g,side,year)
     g.group('C3 · 华联 · 钟楼脊顶和天线')
     # A short hipped cap connects the four gable crests. Its centre is hidden from below.
     loft(g,[[(s*r,t*r,z) for s,t in ((-1,-1),(1,-1),(1,1),(-1,1))]

@@ -47,7 +47,7 @@ def assemble(year,destination,requested='',mode='sun',people=True):
     s = bpy.context.scene
     original = list(bpy.data.objects)
     prefix = list(HIDE)
-    tiles = (requested.split(',') if requested else DEFAULTS+(['station'] if year=='2025' else []))
+    tiles = (requested.split(',') if requested else DEFAULTS+(['station'] if year=='2025' else ['west']))
     if requested:
         for tile,extra in EMPTY.items():
             if tile not in tiles:
@@ -83,7 +83,11 @@ def assemble(year,destination,requested='',mode='sun',people=True):
     s.unit_settings.system = 'METRIC'
     s.unit_settings.length_unit = 'METERS'
     s.unit_settings.scale_length = 1.
-    s.camera = s.objects.get('street') or s.objects['street_eye']
+    start = 'clock_west' if year=='2017' and 'west' in tiles else 'street'
+    s.camera = s.objects.get(start) or s.objects['street_eye']
+    # Start free to orbit. Numpad zero switches to the chosen street image.
+    s['opening_eye'] = (-50.,12.,34.) if year=='2017' else (85.,-13.,34.)
+    s['opening_focus'] = (28.,-28.,7.) if year=='2017' else (164.,-43.,6.)
     s.render.resolution_x=3840
     s.render.resolution_y=round(3840/s.camera['width_height_ratio'])
     if mode!='base':

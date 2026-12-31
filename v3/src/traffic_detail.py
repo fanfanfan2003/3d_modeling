@@ -54,15 +54,20 @@ CAMERAS={
 }
 
 @lru_cache(maxsize=18)
-def prototype(kind,level,design):
+def prototype(kind,level,design,near_estate=False):
     from traffic_body import Coach
     from traffic_cabin import Cabin
     from traffic_wheels import wheels
     from traffic_taxi import livery
     c=Coach(kind,PAINT,level,design)
     m=Mesh()
+    if near_estate:
+        from traffic_estate import RearQuarter
+        glasshouse=RearQuarter(c)
+    else:
+        glasshouse=Cabin(c)
     c.shell(m)
-    Cabin(c).build(m)
+    glasshouse.build(m)
     wheels(m,c.cab,c.wagon,level,design)
     if c.cab:livery(m,c)
     v=np.array(m.v)[:,[0,2,1]]*[1.,-1.,1.]
@@ -70,7 +75,8 @@ def prototype(kind,level,design):
     return v,m.f,m.c
 
 def vehicle(g,spec):
-    p,faces,colors=prototype(spec.kind,spec.detail,spec.design)
+    p,faces,colors=prototype(spec.kind,spec.detail,spec.design,
+                              spec.label=='08 · 前景白色旅行车')
     sx,sy,sz,r=spec.dimensions()
     v=p*np.array([sx,sy,sx])
     v[:,2]+=np.maximum(0.,p[:,2]-r)*(sz-sx)

@@ -136,6 +136,16 @@ def finish(kind):
     if kind in ('spring_granite','bush_hammered'):
         mineral_stone(t, bs, color, kind=='spring_granite')
         return mat
+    if kind=='outdoor_led':
+        # Recessed diode array in a black grille, with a matte front face.
+        t.link(t.mix(.058,(.002,.002,.002,1),color,-376,551),bs.inputs['Base Color'])
+        bs.inputs['Specular IOR Level'].default_value=.048
+        bs.inputs['Emission Strength'].default_value=.914
+        bs.inputs['Roughness'].default_value=.397
+        t.link(color,bs.inputs['Emission Color'])
+        if hasattr(mat,'cycles'):
+            mat.cycles.emission_sampling='NONE'
+        return mat
     if kind in ('screen', 'light', 'opal', 'backlit'):
         bs.inputs['Emission Strength'].default_value = {
             'screen':1.67,'light':5.8,'opal':2.28,'backlit':.244}[kind]
@@ -144,12 +154,13 @@ def finish(kind):
         if hasattr(mat, 'cycles'):
             mat.cycles.emission_sampling = 'NONE'
         return mat
-    if kind in ('glass', 'smoked'):
+    if kind in ('glass', 'smoked', 'estate_glass'):
         # Thin paired panes. Preserve transmitted shadows through multiple glazed doors.
         v = t.make('NewGeometry', -1320, -200).outputs['Position']
         smudge = t.noise(v, 7.1, -1050, -200, 3)
         t.link(t.remap(smudge, .33, .72, .022, .126, -650, -340), bs.inputs['Roughness'])
-        tint = t.mix(.065 if kind == 'glass' else .29, (1,1,1,1), color, -620, 620)
+        privacy = kind=='estate_glass'
+        tint = t.mix(.892 if privacy else .065 if kind == 'glass' else .29, (1,1,1,1), color, -620, 620)
         clear = t.make('BsdfTransparent', 70, 590)
         t.link(tint, clear.inputs[0])
         # Non-refracting parallel sheet. A dielectric Fresnel node would see
@@ -167,9 +178,9 @@ def finish(kind):
         power = t.make('Math', -952,-605, operation='POWER')
         power.inputs[1].default_value = 5.
         t.link(oblique.outputs[0],power.inputs[0])
-        ratio = t.remap(power.outputs[0],0,1,.03746 if kind=='glass' else .092,1.,-371,232)
+        ratio = t.remap(power.outputs[0],0,1,.046 if privacy else .03746 if kind=='glass' else .092,1.,-371,232)
         bs.inputs['Metallic'].default_value = .966
-        t.link(t.mix(.084,(1.,1.,1.,1.),color,-359,507),bs.inputs['Base Color'])
+        t.link(t.mix(.533 if privacy else .084,(1.,1.,1.,1.),color,-359,507),bs.inputs['Base Color'])
         mix = t.make('MixShader', 440, 380)
         t.link(ratio, mix.inputs[0])
         t.link(clear.outputs[0], mix.inputs[1])

@@ -158,6 +158,20 @@ def viewport(s):
         p.region_3d.view_distance = 665
         p.region_3d.view_location = (227,48,5)
         p.region_3d.view_perspective = 'CAMERA'
+        if 'opening_eye' in s and 'opening_focus' in s:
+            focus=Vector(s['opening_focus'])
+            offset=focus-Vector(s['opening_eye'])
+            r=p.region_3d
+            r.view_perspective='PERSP'
+            r.view_rotation=offset.to_track_quat('-Z','Y')
+            r.view_distance=offset.length
+            r.view_location=focus
+            p.lens=49.
+            p.clip_start=.047
+            p.lock_camera=False
+            p.shading.type='SOLID'
+            p.shading.light='STUDIO'
+            p.shading.show_object_outline=False
         p.shading.color_type = 'VERTEX'
         p.shading.show_cavity = True
         p.shading.cavity_type = 'WORLD'

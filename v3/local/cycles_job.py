@@ -36,6 +36,14 @@ def is_overcast(view):
     return view.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west'))
 
 
+def regime(year,view):
+    if is_overcast(view):
+        return 'spring'
+    if year=='2017' and (view in ('clock_west','traffic_west') or view.startswith('west_')):
+        return 'E17'
+    return 'district'
+
+
 def main(args):
     source,out,device,view,width,spp,tile,quality=args
     if ',' not in view:
@@ -47,8 +55,8 @@ def main(args):
     if (not int(width) or len(set(views))!=len(views) or year not in ('2017','2025')
             or any(not v or not v.replace('_','').isalnum() for v in views)):
         raise ValueError('Use distinct named cameras and a numbered master for a batch')
-    if len(set(map(is_overcast,views)))!=1:
-        raise ValueError('Separate the overcast reference views from the district daylight')
+    if len({regime(year,v) for v in views})!=1:
+        raise ValueError('Keep each batch within one lighting regime')
     for i,name in enumerate(views):
         folder=Path(out)/(year+'-'+name)
         render((source,folder,device,name,width,spp,tile,quality),batch=True,reuse=bool(i))
@@ -116,9 +124,13 @@ def render(args,batch=False,reuse=False):
             s.cycles.denoising_use_gpu=False
         if hasattr(s.cycles,'denoising_input_passes'):
             s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL'
-    if is_overcast(view) and not reuse:
+    info['lighting']=regime(str(s.get('targetMonth',''))[:4],view)
+    if not reuse and info['lighting']=='spring':
         from look import overcast
         overcast(s)
+    if not reuse and info['lighting']=='E17':
+        from west_light import winter_sky
+        info['sun']=winter_sky(s)
     s.render.image_settings.file_format='PNG'
     s.render.image_settings.color_mode='RGB'
     s.render.image_settings.color_depth='16'
