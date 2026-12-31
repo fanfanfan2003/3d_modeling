@@ -2,6 +2,7 @@
 Noto Serif CJK SC, under SIL OFL 1.1, not scans of inscriptions."""
 from random import Random
 from math import cos, sin, tau, pi
+import os
 from pathlib import Path
 from functools import lru_cache
 from fontTools.ttLib import TTFont
@@ -13,20 +14,22 @@ from mesh import Pen, triangles
 from fudi_forms import strip
 
 GREEN='paint:#153e21'
-FONT=Path('/usr/share/fonts/opentype/noto')
+FONT=Path(os.environ.get('CJK_FONT_DIR','/usr/share/fonts/opentype/noto'))
 ROWS=(
-    ('江苏省文物保护单位',1.429,1.055,.089,'Bold'),
+    ('江苏省文物保护单位',1.429,1.055,.089,'Regular'),
     ('广济古泉',1.209,.729,.105,'Bold'),
-    ('时代   宋代',1.048,.358,.061,'Bold'),
-    ('江苏省人民政府二〇一一年十二月公布',.931,1.122,.061,'Bold'),
-    ('江阴市人民政府二〇一三年三月立',.827,1.089,.061,'Bold'),
+    ('时代   宋代',1.048,.341,.058,'Regular'),
+    ('江苏省人民政府二〇一一年十二月公布',.931,1.122,.059,'Regular'),
+    # W at native 3568 px. The second 二 is legible before 年.
+    ('江阴市人民政府二〇一二年 三 月 立',.827,1.112,.059,'Regular'),
 )
 
 
 @lru_cache(None)
 def typeface(weight):
     path=FONT/('NotoSerifCJK-'+weight+'.ttc')
-    if not path.exists():path=FONT/'NotoSansCJK-Bold.ttc'
+    if not path.exists():path=FONT/'NotoSerifCJK-Bold.ttc'
+    if not path.exists():path=Path(os.environ.get('CJK_FONT',str(FONT/'NotoSansCJK-Bold.ttc')))
     ft=TTFont(str(path),fontNumber=2)
     return ft.getGlyphSet(),ft.getBestCmap()
 
@@ -152,7 +155,7 @@ def carved_panel(g,stone):
                   'paint:#203c2a')
     rng=Random(201303)
     chips(g,slab,1.337,.881,1.151,.143,10500,rng)
-    chips(g,None,1.408,.319,.392,.24,4375,rng)
+    chips(g,None,1.408,.392,.359,.24,5240,rng)
     chips(g,None,1.57,.052,.666,.327,712,rng)
     chips(g,None,1.59,.064,.072,.471,640,rng)
 

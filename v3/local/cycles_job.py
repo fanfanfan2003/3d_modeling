@@ -117,8 +117,7 @@ def render(args,batch=False,reuse=False):
         if hasattr(s.cycles,'denoising_input_passes'):
             s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL'
     if is_overcast(view) and not reuse:
-        from look import reference_sky,overcast
-        reference_sky(s)
+        from look import overcast
         overcast(s)
     s.render.image_settings.file_format='PNG'
     s.render.image_settings.color_mode='RGB'

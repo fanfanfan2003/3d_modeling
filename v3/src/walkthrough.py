@@ -11,7 +11,7 @@ import time
 import json
 from mathutils import Vector, Quaternion
 from pathlib import Path
-from look import camera, overcast, reference_sky
+from look import camera, overcast
 
 
 def sample_route(keys, count):
@@ -100,7 +100,6 @@ def weather(s, request):
     bg = s.world.node_tree.nodes['Background'].inputs[1]
     world,light,exposure = s.world,bg.default_value,s.view_settings.exposure
     if request.startswith(('fudi_spring','fudi_rims','fudi_stone','fudi_west')):
-        reference_sky(s)
         overcast(s)
     try:
         yield

@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from finishes import Nodes, add_geometry
 
 
-def reference_sky(s):
+def reference_sky(s,study=False):
     s.world = bpy.data.worlds.new('江南天光')
     s.world.use_nodes = True
     s.world.cycles.sampling_method = 'NONE'
@@ -26,11 +26,20 @@ def reference_sky(s):
     cloud = t.noise(normal, 5., -1314, -200, 6, .177)
     fog = t.remap(cloud, .464, .75, 0, .93, -1023, -119)
     sky = t.mix(fog, grad, (1.73,1.795,1.81,1), -581, 214)
+    # A diffuse October sky used only in the W study. The sun vector,
+    # date-specific district environment and display exposure stay separate.
     ray = t.make('LightPath', -1107, 783)
+    if study:
+        # Higher luminance towards the eastern horizon. Glazing reflects
+        # adjacent buildings and the darker western half of the cloud cover.
+        east = t.remap(xyz.outputs[0], -.58, -.947, 0, 1, -778, -342)
+        pale = t.mix(elevation, (4.46,4.56,4.78,1), (2.78,3.22,4.1,1), -575, -177)
+        sky = t.mix(east,sky,pale,-350,194)
     light = t.make('Math', -729, 679, operation='MAXIMUM')
     t.link(ray.outputs['Is Camera Ray'], light.inputs[0])
     t.link(ray.outputs['Is Glossy Ray'], light.inputs[1])
-    env = t.mix(light.outputs[0], (.79,.882,1.,1), sky, -299, 361)
+    indirect = (.839,.882,.967,1) if study else (.79,.882,1.,1)
+    env = t.mix(light.outputs[0], indirect, sky, -299, 361)
     t.link(env, bg.inputs[0])
     bg.inputs[1].default_value = 1.08
     bg.location = (27, 356)
@@ -78,7 +87,8 @@ def overcast(s):
         if obj.type == 'LIGHT' and obj.data.type == 'SUN':
             obj.data.energy, obj.data.angle = 1.01, .86
             obj.data.color = (1., .967, .916)
-    s.world.node_tree.nodes['Background'].inputs[1].default_value = 1.259
+    reference_sky(s,study=True)
+    s.world.node_tree.nodes['Background'].inputs[1].default_value = 1.534
     s.view_settings.exposure = .244
 
 

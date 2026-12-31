@@ -9,7 +9,7 @@ from fudi_sculpture import figures
 from fudi_backdrop import backdrop
 from fudi_stone import carved_panel,weather
 
-GOLD='metal:#977947'
+GOLD='metal:#aa8d5a'
 STEEL='steel:#c6c1b5'
 CEDAR='wood:#9d502a'
 ROSE='spring_granite:#a18a7c'
@@ -133,6 +133,20 @@ def apron(g):
                 g.face([(a0+.001,lo,.021),(b0-.001,lo,.021),
                         (b1-.001,hi,.021),(a1+.001,hi,.021)],'stone:#81786e')
     weather(g)
+    # Scattered dark spots on the outer granite apron, kept off the joints.
+    rr=Random(566)
+    for i in range(152):
+        x,y=rr.uniform(-6.16,-3.87),rr.uniform(-4.23,4.23)
+        if (abs((x+9.569)%.452-.226)>.187 or
+                abs((y+8.24)%.313-.1565)>.118): continue
+        u=rr.uniform(.004,.023)
+        pts=[]
+        for j in range(9):
+            a=tau*j/9
+            r=rr.uniform(.61,1.08)*u
+            pts.append((x+r*cos(a),y+.79*r*sin(a),.01939))
+        g.face(pts,rr.choice(('stone:#837b72','stone:#958b7f','stone:#887d72')))
+
 
 
 def worn_collar(g,idx):
@@ -259,9 +273,9 @@ def marker(g):
     """West protection marker. Back lettering is left as line rhythm, not invented text."""
     g.group('F3 · 古泉 · 省级文保碑与石刻')
     with g.at(-2.59,.09,0,-pi/2):
-        for z,w,d,h,r in [(.072,1.618,.942,.092,.006),(.138,1.612,.811,.04,.009),
-                  (.182,1.58,.616,.06,.02),(.217,1.491,.539,.017,.004),
-                  (.392,1.425,.48,.334,.003),(.569,1.488,.535,.029,.007),
+        for z,w,d,h,r in [(.072,1.618,.942,.092,.006),(.126,1.487,.59,.016,.003),
+                  (.139,1.451,.517,.010,.003),
+                  (.34925,1.425,.48,.4105,.003),(.569,1.488,.535,.029,.007),
                   (.605,1.555,.619,.05,.014),(.666,1.599,.654,.076,.006),
                   ]:
             bevel(g,0,0,z,w,d,h,r,PLINTH)
@@ -318,19 +332,14 @@ def lamp(g):
         g.cyl(-.011,.083,.517,.044,1.,GOLD,32)
         g.beam((-.27,.193,4.008),(.622,-.658,4.047),.047,GOLD,32)
         g.cyl(.514,-.566,3.843,.019,.382,GOLD,24)
-        lathe(g,.514,-.566,3.11,[(0,.139),(.005,.154),(.017,.156),(.528,.156),
-                          (.546,.152),(.548,.136)],GOLD,64)
-        g.cyl(.514,-.566,3.107,.143,.009,IRON,36)
-        g.cyl(.514,-.566,3.103,.081,.006,'ceramic:#d1cebd',32)
+        from lantern_housing import housing
         g.group('F3 · 古泉 · 灯罩钣金与磨损')
-        for i in range(10):
-            with g.at(.514,-.566,a=i*tau/10):
-                g.box(0,-.154,3.325,.049,.01,.099,'metal:#735b3e')
-                g.box(0,-.159,3.325,.044,.005,.092,'ceramic:#d0cbc4')
-        for i in range(4):
-            with g.at(.514,-.566,a=pi/2*i):
-                g.box(0,-.156,3.633,.011,.002,.043,'metal:#806047')
-                g.cyl(0,-.157,3.605,.004,.011,'metal:#755134',8)
+        with g.at(.514,-.566,3.11):
+            housing(g)
+        # Base ferrule and cover to the second offset service tube.
+        for x,y,r,z in [(0,0,.059,.102),(-.011,.083,.049,.043)]:
+            g.cyl(x,y,z,r,.018,'bronze:#876b47',32)
+        g.cyl(-.011,.083,1.017,.045,.009,'metal:#b29968',24)
 
 
 def offset(path,d):
@@ -437,14 +446,55 @@ def cover(g,p,rnd):
                 v1=(*q[i+1],3.174)
                 g.beam(v0,v1,.083,'wood:#98603f',16)
                 lightline(g,shift(v0,.081,-.029),shift(v1,.043,-.031))
+            if i==2 and s==-1:
+                # Three shorter timbers disappear behind the diagonal hips in W.
+                # End against the side of the hip, never across the other roof.
+                for side,px,tx in [(1,1438,1391),(1,1477,1438),(-1,2118,2128)]:
+                    corner=2 if side==1 else 3
+                    x,y,z=shift(ridge[corner],-.282)
+                    top=(x,(1784-px)*(7.45+x)*36/(24*3568),z)
+                    ex,ey=q[corner]
+                    foot=(ex,(1784-tx)*(7.45+ex)*36/(24*3568),3.215)
+                    gap0=side*(y-top[1])
+                    gap1=side*(ey-foot[1])
+                    k=(gap0-.094)/(gap0-gap1)
+                    assert .06<k<.95
+                    g.beam(top,between(top,foot,k),.059,'wood:#d4976a',24)
+                # Loose service loops under the front strip. Only the fittings
+                # are visible. The route of concealed wiring is unknown.
+                for y in (.95,-.286):
+                    cx=4.613
+                    polyline(g,[(cx+.049,y,3.201),(cx,y+.013,3.185),
+                                (cx-.015,y+.025,3.149),(cx-.008,y-.017,3.133),
+                                (cx+.009,y-.069,3.135),(cx+.02,y-.025,3.19)],
+                             .004,'plastic:#dcd6cd',6)
             count=13 if i==2 else round(length/.249)
             for j in range(count):
                 t=(j+.5)/count
                 start=shift(between(a,b,t),-.282)
                 end=(*between(q[i],q[i+1],t),3.215)
-                g.beam(start,end,.059,rnd.choice(
-                    ['wood:#da9b79','wood:#d4865e','wood:#d6956f']),20)
-                g.beam(between(start,end,.992),end,.0594,'wood:#884221',16)
+                # W 2016. The 13 exposed ends and their points at the head
+                # beam differ by only ~40 px at the left end. Project the
+                # two rows separately instead of fanning out at the ridge.
+                if i==2 and s==-1:
+                    heads=(1518,1562,1611,1656,1704,1748,1797,1843,1888,1936,1981,2027,2073)
+                    tips=(1481,1531,1581,1632,1683,1736,1788,1839,1890,1939,1987,2031,2077)
+                    def sight(p,px):
+                        return (p[0],(1784-px)*(7.45+p[0])*36/(24*3568),p[2])
+                    start=sight(start,heads[j])
+                    end=sight(end,tips[j])
+                tone=rnd.choice(['wood:#efb88d','wood:#e09b68','wood:#e9ae80'])
+                g.beam(start,end,.059,tone,24)
+                g.beam(between(start,end,.992),end,.0594,'wood:#854521',24)
+                if s==-1:
+                    # End-grain plug, narrow ferrule and exposed fixing under
+                    # each rafter. Keep the exposed face circular.
+                    v=between(start,end,.963)
+                    g.beam(between(start,end,.961),v,.0602,'bronze:#b99164',20)
+                    g.cyl(v[0],v[1],v[2]-.051,.011,.028,'steel:#a89f95',9)
+                    if j%3==1:
+                        g.beam(between(start,end,1.00001),between(start,end,1.0006),
+                               .007,'steel:#946d4d',8)
                 if j%4==0:
                     x,y=between(u,v,t)
                     g.cyl(x,y,3.205,.027,.107,'steel:#aa9d87',8)
@@ -466,7 +516,7 @@ def cover(g,p,rnd):
                 y=between(u,v,min(start+.993*step,1))
                 if (x[0]-y[0])**2+(x[1]-y[1])**2>1e-4:
                     span(g,x,y,.36+k*.078,.205,.072,
-                         rnd.choice(['brick:#675f59','brick:#534c48','brick:#665e55'] if i<2 else
+                         rnd.choice(['brick:#756e68','brick:#625c56','brick:#6b6259'] if i<2 else
                          ['brick:#4f4947','brick:#403739','brick:#564e49']))
                 start+=step
     for j in (0,5):
@@ -495,6 +545,12 @@ def arcade(g):
                             between(a1,d1,high)],z-.043,z,rnd.choice([ASH,'granite:#afaaa2','granite:#c0bdb3']))
             span(g,a,b,z-.014,.015,.028,'granite:#d1cbc1')
     for j,v in enumerate((offset(p,-.927),offset(p,.927))):
+        if not j:
+            # W: second inner supports at about (735,1458) and (2826,1464).
+            # Bring the beam elbows, cap blocks and stone bases together.
+            # The first, measured pair of posts and all roof stations stay fixed.
+            v[1]=(1.71,4.04)
+            v[4]=(1.73,-4.025)
         for i in range(5):
             span(g,v[i],v[i+1],3.099,.192,.225,CEDAR)
             span(g,v[i],v[i+1],2.991,.197,.02,'wood:#733e27')
@@ -506,7 +562,7 @@ def arcade(g):
                       (.181,.209),(.201,.182),(.212,.171),(.22,.179)],
                   'spring_granite:#84705c' if y>0 else 'spring_granite:#917b6f',32)
             lathe(g,x,y,0,[(.541,.138),(.547,.14),(3.007,.14),(3.014,.137)],
-                  'metal:#b09154' if y>0 else 'metal:#a68b52',56)
+                  'metal:#ba9a63' if y>0 else 'metal:#af925b',56)
             for z in (.546,2.994):g.cyl(x,y,z,.144,.019,GOLD,32)
             g.group('F3 · 古泉 · 折廊与照明')
             bevel(g,x,y,3.122,.297,.297,.238,.01,CEDAR)

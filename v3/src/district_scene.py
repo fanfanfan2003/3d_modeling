@@ -72,6 +72,9 @@ def assemble(year,destination,requested='',mode='sun',people=True):
     for label,cam in CAMERAS.items():
         if label not in s.objects:
             camera(s.collection,label,*cam)
+    if 'fudi' in tiles:
+        from spring_views import install
+        install(s)
     if people:
         from casting import populate
         populate(s,year,folder)

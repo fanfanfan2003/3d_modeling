@@ -14,7 +14,19 @@ def lantern(g,x,y,z,s=1.):
     lathe(g,x,y,z,[(-.219*s,.079*s),(-.181*s,.152*s),(-.1*s,.213*s),(0,.236*s),
                    (.107*s,.211*s),(.188*s,.145*s),(.22*s,.075*s)],'fabric:#dc221b',16)
     for k in (-1,1):g.cyl(x,y,z+.222*s*k,.081*s,.037*s,GOLD,10)
-    g.cyl(x,y,z-.311*s,.018*s,.151*s,'fabric:#dcc277',8,.034*s)
+    # Seam ribs, separate caps and short bundled tassel. W shows the
+    # lanterns hanging from the existing wires, not glowing in daylight.
+    for i in range(12):
+        angle=i*tau/12
+        polyline(g,[(x+s*r*cos(angle),y+s*r*sin(angle),z+s*h) for h,r in
+                    [(-.212,.088),(-.181,.155),(-.1,.216),(0,.239),
+                     (.107,.214),(.188,.148),(.214,.083)]],
+                 .0045*s,'fabric:#ad211d',5)
+    g.cyl(x,y,z-.277*s,.025*s,.085*s,'fabric:#dab351',8,.017*s)
+    for j in range(6):
+        a=j*tau/6
+        g.beam((x,y,z-.303*s),(x+.029*s*cos(a),y+.029*s*sin(a),z-.406*s),
+               .007*s,'fabric:#c83423',5)
 
 
 def cycad(g,rnd):
@@ -46,7 +58,8 @@ def cycad(g,rnd):
 
 
 def vertical_garden(g,rnd):
-    g.box(0,0,1.47,4.068,.18,2.922,'leaf:#25351d')
+    foliage=Random(13320)
+    g.box(0,0,1.47,4.068,.18,2.922,'leaf:#324927')
     for j in range(20):
         for k in range(16):
             x=(j-9.5)*.197
@@ -54,11 +67,24 @@ def vertical_garden(g,rnd):
             for l in range(6):
                 with g.at(x+rnd.uniform(-.08,.08),-.108-rnd.random()*.11,z+rnd.uniform(-.09,.09),
                           rnd.uniform(-.94,.94)):
-                    c=rnd.choice(('leaf:#2c4625','leaf:#3e5a26','leaf:#182e13','leaf:#758848','leaf:#486734'))
+                    c=rnd.choice(('leaf:#385930','leaf:#4c6b2c','leaf:#213616','leaf:#758848','leaf:#486734'))
                     d=rnd.uniform(.05,.097)
                     for s in (-1,1):
                         g.face([(0,0,0),(d*s,-.061,-.035),(.045*s,-.091,-.081),
                                 (0,-.108,-.151)],c)
+                    # Break the regular curtains of leaves with later shoots
+                    # pitched at different angles to the support.
+                    with g.at(0,-.067,-.014,foliage.uniform(-1.31,1.31)):
+                        w=d*foliage.uniform(.29,.64)
+                        length=foliage.uniform(.063,.158)
+                        dz=foliage.uniform(-.121,.072)
+                        mid=(0,-.59*length,dz*.52+.012)
+                        tip=(0,-length,dz)
+                        tint=foliage.choice(('leaf:#648440','leaf:#4a7534','leaf:#87a951',
+                                             'leaf:#3e652d','leaf:#639241'))
+                        g.geom([(0,0,0),(-w,-.41*length,dz*.36),(-w*.64,-.73*length,dz*.74),
+                                tip,(w*.81,-.69*length,dz*.61),(w,-.36*length,dz*.24),mid],
+                               [(6,k,(k+1)%6) for k in range(6)],tint)
 
 
 def high_windows(g):
@@ -69,14 +95,25 @@ def high_windows(g):
         if any(abs(x-u)<1.18 for u in (-2.55,2.336)):
             spans=[(3.733,6.161),(10.124,11.306)]
         for a,b in spans:
-            g.box(x,-.075,(b+a)/2,.113,.152,b-a,'wood_z:#b49558' if i%4 else 'wood_z:#bc9e61')
-        for z in (3.906,10.147):
-            g.beam((x,-.146,z),(x,-.154,z),.012,'steel:#8f7954',6)
+            # Board ends, plugged screw lines and a recessed joint. Retain
+            # clear jambs at both openings. Scale follows the timber in W.
+            joints=[z for z in (6.186,8.086,9.057,10.117) if a+.11<z<b-.11]
+            for low,high in zip([a]+joints,joints+[b]):
+                g.box(x,-.075,(low+high)/2,.113,.152,high-low-.007,
+                      'wood_z:#c1a059' if i%4 else 'wood_z:#c8aa6c')
+            for z in joints:
+                g.box(x,-.137,z,.107,.012,.009,'wood:#805c39')
+            for z in (3.906,6.106,7.972,8.474,9.621,10.185):
+                if a<z<b:
+                    g.beam((x,-.146,z),(x,-.154,z),.012,'steel:#87603a',8)
     for i in range(6):
         g.box(-1.92+i*.13,-.154,8.002,.002,.01,3.68,'metal:#9b8155')
     for x in (-2.55,2.336):
-        g.box(x,-.111,8.072,2.30,.013,3.76,'paint:#8f9888')
-        g.box(x,-.04,8.072,2.30,.126,3.79,'smoked:#849796')
+        g.box(x,.341,8.072,2.30,.043,3.76,'paint:#9f987a')
+        for j in range(11):
+            g.box(x+(j-5)*.205,.232,8.072,.185,.021,3.71,
+                  'fabric:#999c85' if j%3 else 'fabric:#a09a7d')
+        g.box(x,-.047,8.072,2.30,.012,3.79,'glass:#9b9475')
         for d in (-1.109,0,1.109):
             g.box(x+d,-.111,8.072,.113,.119,3.812,BLACK)
         for z in (6.21,7.604,8.255,10.055):
@@ -119,13 +156,32 @@ def eastern_wing(g,old):
                     g.box(0,-.089,3.626+k*.064,width,.106,.026,'metal:#393d3f')
                 g.box(0,-.143,3.172,width,.157,.849,'rubber:#07080a')
                 g.box(0,-.242,2.774,width,.029,.038,'metal:#c5beb6' if not j else 'metal:#b31814')
-                bay(g,width,2.769,door_w=1.826,door_h=2.599,opened=False,offset=-1.64 if not j else .421)
+                bay(g,width,2.769,door_w=1.826,door_h=2.599,opened=False,offset=-1.82 if not j else .421)
                 for k in range(5):
                     g.box((k-2)*.944,.7,2.649,.773,.056,.047,LED)
                 if not j:
-                    g.box(0,.171,1.333,width-.034,.031,2.641,'paint:#1b1115')
-                    g.box(0,-.009,1.351,width-.037,.004,2.653,'rubber:#130707')
-                    g.box(-1.632,-.044,1.251,.661,.013,.088,'paint:#a12b21')
+                    # In W, folds can be seen beyond the closed door. Clear the
+                    # opaque black sheet from the face of the glass, leave an
+                    # opening in the curtains and keep the inner counter.
+                    for side in (-1,1):
+                        with g.at(-1.82,.287):
+                            for ix in range(30):
+                                a,b=ix/30,(ix+1)/30
+                                def drape(u,h):
+                                    t=1-h/2.561
+                                    edge=.293+.337*sin(t*3.21)
+                                    reach=1.032 if side<0 else 1.104
+                                    x=side*(edge+(reach-edge)*u)
+                                    y=.046*cos(u*10*pi)+.043*t*sin(u*7+side)
+                                    return x,y,h+.046
+                                for r in range(9):
+                                    z0,z1=2.561*r/9,2.561*(r+1)/9
+                                    g.face([drape(a,z0),drape(b,z0),drape(b,z1),drape(a,z1)],
+                                           'fabric:#885548' if old else 'fabric:#71665d')
+                    g.box(1.076,.361,1.333,width*.591,.031,2.641,'paint:#423438')
+                    # The rear of this shallow shop is in shade behind the counter.
+                    g.box(-1.58,1.836,1.72,2.71,.028,2.137,'wood_z:#54372d')
+                    g.box(-1.82,-.044,1.251,1.644,.013,.088,'paint:#a12b21')
                     g.box(-.128,-.13,1.533,.653,.066,1.138,'paper:#c68a78')
                     for k in range(4):
                         g.box(-.18,-.166,1.084+.166*k,.486,.017,.097,
@@ -135,7 +191,7 @@ def eastern_wing(g,old):
                 g.box(0,1.42,1.523,width*.777,.575,.059,'stone:#b49b7e')
                 if old:
                     if not j:
-                        lettering(g,'特色海鲜',-.991,-.226,3.174,2.115,.467,'metal:#daa30a')
+                        lettering(g,'特色海鲜',-.991,-.259,3.174,2.115,.467,'paint:#ffc832')
                         g.box(-.061,-.126,2.345,.302,.059,.213,'metal:#204584')
                         g.text('120',-.061,-.158,2.353,.228,.127,CREAM)
                     else:
@@ -228,7 +284,7 @@ def grey_wing(g,old):
                     for z in (2.478,2.654,2.814,2.912):
                         g.box(-.663,-.611,z,.025,.57,.045,'paint:#dedbcb')
         with g.at(-.261,-3.84,0,-pi/2):
-            g.box(0,0,1.623,5.392,.236,2.591,'paint:#dab3a3' if old else WALL)
+            g.box(0,0,1.623,5.392,.236,2.591,'paint:#e3c2c0' if old else WALL)
             g.box(0,0,.221,5.44,.344,.431,'granite:#4e4944')
             if old:
                 # Text is unreadable in W. Suggest brush density only, without inventing content.
@@ -476,3 +532,11 @@ def backdrop(g,old):
                 y=-.853-j*1.17
                 g.cyl(x,y,3.419,.012,.412,GOLD,6)
                 lantern(g,x,y,3.044,.891)
+        # Three lower, short strings that are visible between the trees in W.
+        # Confined to the old temporary set; no ornaments copied into September.
+        for x in (11.82,15.09,18.36):
+            g.beam((x,-2.33,3.01),(x,-5.482,3.01),.006,BLACK,5)
+            for j in range(4):
+                y=-2.504-.856*j
+                g.cyl(x,y,2.862,.007,.296,GOLD,6)
+                lantern(g,x,y,2.571,.704)
