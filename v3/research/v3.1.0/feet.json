@@ -1,0 +1,80 @@
+[
+ {
+  "month": "2017-12",
+  "verified_sites": 24,
+  "moved": [
+   {
+    "actor": "步行 000 · hao · 人民路",
+    "position_m": [
+     136.54067993164062,
+     -41.666648864746094,
+     0.029999999329447746
+    ],
+    "soles": {
+     "left": {
+      "samples": 706,
+      "lowest_z_m": 0.0489,
+      "min_gap_mm": 18.703,
+      "paving": "M3 · 步行街 · 树阵净区"
+     },
+     "right": {
+      "samples": 228,
+      "lowest_z_m": 0.03,
+      "min_gap_mm": -0.121,
+      "paving": "M3 · 步行街 · 树阵净区"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "month": "2025-09",
+  "verified_sites": 31,
+  "moved": [
+   {
+    "actor": "步行 000 · ning · 人民路",
+    "position_m": [
+     134.6304473876953,
+     -42.50978088378906,
+     0.029999999329447746
+    ],
+    "soles": {
+     "left": {
+      "samples": 276,
+      "lowest_z_m": 0.03,
+      "min_gap_mm": 0.294,
+      "paving": "M3 · 步行街 · 树阵净区"
+     },
+     "right": {
+      "samples": 844,
+      "lowest_z_m": 0.048527,
+      "min_gap_mm": 19.195,
+      "paving": "M3 · 步行街 · 树阵净区"
+     }
+    }
+   },
+   {
+    "actor": "步行 004 · fei · 人民路",
+    "position_m": [
+     156.2713165283203,
+     -55.20867156982422,
+     0.029999999329447746
+    ],
+    "soles": {
+     "left": {
+      "samples": 972,
+      "lowest_z_m": 0.041872,
+      "min_gap_mm": 12.469,
+      "paving": "M3 · 步行街 · 主路石板"
+     },
+     "right": {
+      "samples": 308,
+      "lowest_z_m": 0.03,
+      "min_gap_mm": 0.372,
+      "paving": "M3 · 步行街 · 主路石板"
+     }
+    }
+   }
+  ]
+ }
+]

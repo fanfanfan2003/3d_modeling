@@ -1,5 +1,7 @@
 # 江阴市中心交接 · v3.0.0
 
+> 后续进度见 [v3.1.0 本机复核与步行街](v3/research/v3.1.0/README.md)。下文保留原始交接状态。开发请以建模分支最新 VERSION 为准。
+
 用户决定转到本地会话，云端在此版本收尾。正式开发分支为 `modeling/jiangyin`，交接标签为 `v3.0.0`。原始调查资料保留在仓库。新会话先读 [AGENTS.md](AGENTS.md)，再看 [笔记本操作步骤](v3/local/README.md)、[核验与未解决项](v3/research/handoff/README.md) 和 [工程说明](v3/README.md)。
 
 ## 可直接交给本地会话的提示词

@@ -10,7 +10,6 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import oidn
 import OpenEXR
 from PIL import Image
 from scipy.ndimage import gaussian_filter, label, find_objects, map_coordinates
@@ -30,6 +29,8 @@ def linear(a):
 
 class Cleaner:
     def __init__(self):
+        global oidn
+        import oidn
         self.dev = oidn.NewDevice()
         oidn.CommitDevice(self.dev)
 
@@ -71,6 +72,9 @@ def read_frame(folder, key, cleaner, target, guide=True):
     channels = exr.channels()
     prefix = next(k[:-len('Depth.Z')] for k in channels if k.endswith('.Depth.Z'))
     def get(name):
+        # Cycles changed the names of the diffuse passes in recent EXRs.
+        if prefix+name not in channels:
+            name = {'DiffDir':'Diffuse Direct','DiffCol':'Diffuse Color'}[name]
         return channels[prefix+name].pixels
     def vec(name):
         return np.stack([get(name+'.'+c) for c in 'XYZ'],axis=-1)
@@ -80,7 +84,10 @@ def read_frame(folder, key, cleaner, target, guide=True):
     albedo = get('Denoising Albedo')
     if not all(np.isfinite(a).all() for a in (get('Combined'), normal, albedo)):
         raise ValueError('Invalid frame channels '+key)
-    if guide:
+    if cleaner is None:
+        # The OptiX walkthrough already used Blender OIDN before display conversion.
+        img = rgb
+    elif guide:
         img = cleaner.clean(rgb, np.ascontiguousarray(albedo,dtype='f'),vec('Denoising Normal'))
     else:
         img = cleaner.clean(rgb)
@@ -175,7 +182,9 @@ def report(src, target, keys=None, guide=True):
         assert len(cameras)>=2
     else:
         cameras = [dict(key=k) for k in keys]
-    cleaner = Cleaner()
+    device = src/'device.json'
+    precleaned = device.exists() and json.loads(device.read_text(encoding='utf-8')).get('denoise')=='OpenImageDenoise CPU'
+    cleaner = None if precleaned else Cleaner()
     records = []
     last = None
     for camera in cameras:
@@ -190,14 +199,15 @@ def report(src, target, keys=None, guide=True):
         stats['review'] = '、'.join(warnings(stats))
         print(stats['frame'],stats['median_Y'],stats['review'],flush=True)
         records.append(stats)
-    cleaner.close()
+    if cleaner is not None:
+        cleaner.close()
     name = 'frames' if keys is None else 'stills'
     previous = target/(name+'.json')
     if keys and previous.exists():
-        updated = {r['frame']: r for r in json.loads(previous.read_text())}
+        updated = {r['frame']: r for r in json.loads(previous.read_text(encoding='utf-8'))}
         updated.update({r['frame']: r for r in records})
         records = [updated[k] for k in sorted(updated)]
-    (target/(name+'.json')).write_text(json.dumps(records,ensure_ascii=False,indent=1)+'\n')
+    (target/(name+'.json')).write_text(json.dumps(records,ensure_ascii=False,indent=1)+'\n',encoding='utf-8',newline='\n')
     keys = list(dict.fromkeys(k for r in records for k in r))
     with (target/(name+'.csv')).open('w',newline='',encoding='utf-8-sig') as f:
         writer = csv.DictWriter(f,fieldnames=keys)

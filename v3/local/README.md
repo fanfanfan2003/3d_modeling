@@ -1,6 +1,8 @@
 # 笔记本接手与单帧渲染
 
-这里按 Windows 11、PowerShell、Python 3.12 和 RTX 5060 Laptop 编写。用户提供了 GPU、i7-14650HX 和 32 GB 内存，操作系统与显存尚待本机确认。建议使用支持该显卡的官方 Blender 4.5 LTS 和匹配的 NVIDIA Studio 驱动。交付文件由 Linux Blender 4.3.2 写出。云端没有 NVIDIA 设备，尚未实测 Windows 的进程通信、OptiX、显存占用或耗时。
+本机复核始于 [v3.1.0](../research/v3.1.0/README.md)。Windows 11 上已用 4.5.18 LTS 保存、5.3.1 读回与 OptiX 渲染，4.5.18 本身只做了量块测试、GPU 探测和建模保存。下述首批数据来自 v3.0.0 交接时，后续新增分区时以当前 SHA256SUMS 与对应版本读回报告为准。
+
+这里按 Windows 11、PowerShell、Python 3.12 和 RTX 5060 Laptop 编写。用户提供了 GPU、i7-14650HX 和 32 GB 内存，操作系统与显存尚待本机确认。建议使用支持该显卡的官方 Blender 4.5 LTS 和匹配的 NVIDIA Studio 驱动。最初的 v3.0.0 文件由 Linux Blender 4.3.2 写出。云端没有 NVIDIA 设备，尚未实测 Windows 的进程通信、OptiX、显存占用或耗时。
 
 ## 先保留完整目录
 
@@ -57,3 +59,23 @@ $py = ".\.venv\Scripts\python.exe"
 - 若 OptiX 不可用，程序会报错并退出。检查驱动、Blender 版本和设备列表。可以明确试 `--device CUDA` 或 `--device CPU --raw`，并在评审记录中保留实际后端。GPU 主要缩短等待，模型的尺度和光影问题仍要调整。
 - 显存不足时，先关闭占用独显的其他程序，单次只跑一个场景，试 `--tile 256`、降低输出宽度。分块只减轻部分缓冲区压力。若几何和纹理本身超出预算，需按机位裁减不可见分区或改用 CPU。
 - `work` 为本地缓存。MCP 插件有执行 Python 的权限，只发送可信项目脚本。图像序列检查和分区重建另见 [工程说明](../README.md)。
+
+## Windows 连续帧和灰度检查
+
+在仓库根目录操作。以下同时演示检查已保存场景与导出连续帧。将路径改为本机实际值，先确认输出目录为空。单帧入口仍只依赖 requirements.txt。
+
+```powershell
+$env:JY_BLENDER = "D:\application\Blender\blender.exe"
+$env:PYTHONUTF8 = "1"
+$env:THREADS = "18"
+& $py -m pip install -r v3/local/review-requirements.txt
+$env:IMAGEIO_FFMPEG_EXE = (& $py -c "import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())")
+& $py v3/mcp/client.py v3/src/check_walkers.py v3/model work/check/feet.json
+& $py v3/mcp/client.py v3/src/inspect_scene.py work/check v3/model/jiangyin-2017.blend v3/model/jiangyin-2025.blend
+& $py v3/mcp/client.py v3/src/clearance.py v3/model/jiangyin-2025.blend work/check/route-2025.json
+& $py v3/mcp/client.py v3/src/walkthrough.py v3/model/jiangyin-2025.blend work/seq25 street_walk 45 512 8 OPTIX
+& $py v3/src/review.py work/seq25/street_walk work/review25
+& $py v3/src/contact.py work/review25 work/seq25/street_walk 45
+```
+
+附加 OPTIX 参数会要求 Cycles 启用 GPU，在 Blender 内使用 CPU OIDN。检查程序依据同目录的 device.json 跳过二次降噪，保留多层 EXR 检查。旧 Linux CPU 流程仍需 Python oidn。避免复用旧批次文件夹。分镜使用系统微软雅黑。发布前人工回看 index.jpg 及被标记的原帧，保留相机表、阈值和发现。Windows 上按需设置 JY_TILE_DIR 指向草稿目录的 tiles 子目录，分块 save 会写到那里，总装的目标目录另传。

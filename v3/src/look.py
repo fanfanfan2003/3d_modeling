@@ -182,7 +182,7 @@ def main():
     folder = Path('work/v3')/tile
     add_package(s, folder/(year+'.npz'))
     if view == 'save':
-        save(s, Path('v3/model/tiles')/(tile+'-'+year+'.blend'))
+        save(s, Path(os.environ.get('JY_TILE_DIR','v3/model/tiles'))/(tile+'-'+year+'.blend'))
     else:
         if tile in ('fudi','sculpture') and view.startswith(('fudi_spring','fudi_rims','fudi_stone','sculpture')):
             overcast(s)

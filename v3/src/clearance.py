@@ -108,7 +108,7 @@ def main(args):
     reports = scan(s,requested)
     dest = Path(out)
     dest.parent.mkdir(parents=True,exist_ok=True)
-    dest.write_text(json.dumps(reports,ensure_ascii=False,indent=1)+'\n')
+    dest.write_text(json.dumps(reports,ensure_ascii=False,indent=1)+'\n',encoding='utf-8',newline='\n')
 
 
 if __name__=='__main__':

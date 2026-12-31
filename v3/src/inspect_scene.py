@@ -140,7 +140,7 @@ def main(args):
         path = Path(item)
         result = inspect(path)
         print(item,result['totals'],[l for l in result['lights'] if l['type']=='SUN'])
-        (dest/(path.stem+'.json')).write_text(json.dumps(result, ensure_ascii=False,indent=1)+'\n')
+        (dest/(path.stem+'.json')).write_text(json.dumps(result, ensure_ascii=False,indent=1)+'\n',encoding='utf-8',newline='\n')
 
 
 if __name__=='__main__':

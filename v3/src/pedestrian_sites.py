@@ -16,9 +16,9 @@ def district(year):
         add(actor,x,y,LEVEL,a+pi/2+radians(heading),'人民路')
     if modern:
         for entry in [
-            (141.14,4.199,197,'ning'),(142.25,-2.194,3.1,'lin'),
+            (141.14,6.135,197,'ning'),(142.25,-2.194,3.1,'lin'),
             (158.11,3.984,178,'wu'),(155.81,15.966,88,'yu'),
-            (165.755,1.872,6,'fei'),(151.218,-6.721,-29,'qi'),
+            (165.755,0.962,6,'fei'),(151.218,-6.721,-29,'qi'),
             (192.833,4.892,159,'lin'),(176.312,10.971,184,'ning'),
             (222.467,2.883,4,'wu'),(199.213,13.054,71,'yu'),
             (218.756,-4.34,171,'qi'),(186.554,-2.745,138,'fei'),
@@ -31,7 +31,7 @@ def district(year):
             (37.872,-3.965,86,'yu')]:
             street(*entry)
     else:
-        for entry in [(142.669,4.633,188,'hao'),(146.421,-3.512,24,'li'),
+        for entry in [(142.669,7.581,188,'hao'),(146.421,-3.512,24,'li'),
                       (164.591,2.846,13,'jiang'),(173.884,1.168,77,'qin'),
                       (203.44,-5.591,168,'li'),(229.623,3.21,7,'hao'),
                       (247.268,-2.277,117,'qin'),(261.781,8.733,76,'jiang'),
@@ -53,4 +53,4 @@ if __name__=='__main__':
     for year in ('2017','2025'):
         dest=Path('v3/data')/('people-'+year+'.json')
         dest.parent.mkdir(parents=True,exist_ok=True)
-        dest.write_text(json.dumps(district(year),ensure_ascii=False,indent=1)+'\n')
+        dest.write_text(json.dumps(district(year),ensure_ascii=False,indent=1)+'\n',encoding='utf-8',newline='\n')

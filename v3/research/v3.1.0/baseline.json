@@ -1,0 +1,369 @@
+{
+ "hardware": [
+  {
+   "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "driver": "591.91",
+   "total_MiB": 8151,
+   "free_MiB": 6665
+  }
+ ],
+ "baseline": [
+  {
+   "phase": "probe",
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2025-09",
+   "cameras": 109,
+   "missing_assets": [],
+   "libraries": 15,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU"
+  },
+  {
+   "phase": "probe",
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2017-12",
+   "cameras": 96,
+   "missing_assets": [],
+   "libraries": 12,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU"
+  },
+  {
+   "phase": "smoke",
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2025-09",
+   "cameras": 109,
+   "missing_assets": [],
+   "libraries": 15,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "street",
+   "width": 416,
+   "height": 260,
+   "denoise": true,
+   "samples": 2,
+   "tile": 512,
+   "exposure": -0.09300000220537186,
+   "transform": "AgX",
+   "render_seconds": 5.78,
+   "file": "street.png",
+   "size_bytes": 509436,
+   "png_sha256": "ed22cfa8f97a9470476f745acace654d48183d0e433ee1e725003b4ccacc44b2"
+  },
+  {
+   "phase": "smoke",
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2017-12",
+   "cameras": 96,
+   "missing_assets": [],
+   "libraries": 12,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "fudi_spring",
+   "width": 416,
+   "height": 276,
+   "denoise": true,
+   "samples": 2,
+   "tile": 512,
+   "exposure": 0.24400000274181366,
+   "transform": "AgX",
+   "render_seconds": 2.9,
+   "file": "fudi_spring.png",
+   "size_bytes": 589427,
+   "png_sha256": "ee99db5b48f631cd6c31dc781955b9facf2abe831edb8c87475952704fb354f8"
+  },
+  {
+   "phase": "preview",
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2025-09",
+   "cameras": 109,
+   "missing_assets": [],
+   "libraries": 15,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "street",
+   "width": 1440,
+   "height": 900,
+   "denoise": true,
+   "samples": 48,
+   "tile": 512,
+   "exposure": -0.09300000220537186,
+   "transform": "AgX",
+   "render_seconds": 13.46,
+   "file": "street.png",
+   "size_bytes": 5695189,
+   "png_sha256": "f0393ec6645a4cce9e3e15baf6c1c5ac00e07685de26f314aa67effb2da6c754"
+  },
+  {
+   "phase": "preview",
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2017-12",
+   "cameras": 96,
+   "missing_assets": [],
+   "libraries": 12,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "fudi_spring",
+   "width": 1440,
+   "height": 956,
+   "denoise": true,
+   "samples": 48,
+   "tile": 512,
+   "exposure": 0.24400000274181366,
+   "transform": "AgX",
+   "render_seconds": 13.53,
+   "file": "fudi_spring.png",
+   "size_bytes": 6931001,
+   "png_sha256": "8ff7bfd01f85dee323cf729de3afd74fc7468a180c5926c6a73d19a7a48563b6"
+  },
+  {
+   "phase": "preview",
+   "blender": "5.3.1",
+   "model": "jiangyin-2025.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2025-09",
+   "cameras": 109,
+   "missing_assets": [],
+   "libraries": 15,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "shops",
+   "width": 1440,
+   "height": 889,
+   "denoise": true,
+   "samples": 48,
+   "tile": 512,
+   "exposure": -0.09300000220537186,
+   "transform": "AgX",
+   "render_seconds": 16.4,
+   "file": "shops.png",
+   "size_bytes": 5376512,
+   "png_sha256": "fea7a8ebcc597d8719c01066de8f8fb13c4d0bcb40bb89c4317123759540a4a5"
+  },
+  {
+   "phase": "preview",
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2017-12",
+   "cameras": 96,
+   "missing_assets": [],
+   "libraries": 12,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "street",
+   "width": 1440,
+   "height": 900,
+   "denoise": true,
+   "samples": 48,
+   "tile": 512,
+   "exposure": 0.01600000075995922,
+   "transform": "AgX",
+   "render_seconds": 12.47,
+   "file": "street.png",
+   "size_bytes": 5814785,
+   "png_sha256": "b4666084e495a1beb1f6d0b7b3df0dc2050d09393a991986c6a5d6c54a7d63cb"
+  },
+  {
+   "phase": "preview",
+   "blender": "5.3.1",
+   "model": "jiangyin-2017.blend",
+   "requested": "OPTIX",
+   "scene": "江阴老城 · 2017-12",
+   "cameras": 96,
+   "missing_assets": [],
+   "libraries": 12,
+   "available": [
+    {
+     "type": "CUDA",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+     "type": "CPU",
+     "name": "Intel Core i7-14650HX"
+    },
+    {
+     "type": "OPTIX",
+     "name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+   ],
+   "chosen": "OPTIX",
+   "active_cards": [
+    "NVIDIA GeForce RTX 5060 Laptop GPU"
+   ],
+   "cycles_device": "GPU",
+   "camera": "shops",
+   "width": 1440,
+   "height": 889,
+   "denoise": true,
+   "samples": 48,
+   "tile": 512,
+   "exposure": 0.01600000075995922,
+   "transform": "AgX",
+   "render_seconds": 12.41,
+   "file": "shops.png",
+   "size_bytes": 5613177,
+   "png_sha256": "c529f19d89e037168427a90771414b6daf3dd7cf49c6d6291f168c7a2db7ada0"
+  }
+ ],
+ "smoke": {
+  "samples": 46,
+  "start_used_MiB": 1238,
+  "max_used_MiB": 3683,
+  "max_utilization_pct": 49
+ },
+ "preview": {
+  "samples": 233,
+  "start_used_MiB": 1468,
+  "max_used_MiB": 6028,
+  "max_utilization_pct": 99
+ }
+}

@@ -61,19 +61,24 @@ def daylight(s,year,mode='sun'):
         normal = ng.make('TexCoord',-2836,-1154).outputs['Normal']
         splitter = ng.make('SeparateXYZ',-2644,-831)
         ng.link(normal,splitter.inputs[0])
-        altitude = ng.remap(splitter.outputs[2],0.,-.815,0.,1.,-2377,-731)
-        atmosphere = ng.mix(altitude,(1.612,1.727,1.957,1),(.189,.381,.775,1),-2139,-732)
+        altitude = ng.remap(splitter.outputs[2],0.,-.427,0.,1.,-2377,-731)
+        atmosphere = ng.mix(altitude,(1.338,1.612,2.114,1),(.122,.363,.874,1),-2139,-732)
         scatter = ng.make('VectorMath',-2588,-1253,operation='DOT_PRODUCT')
         ng.link(normal,scatter.inputs[0])
         scatter.inputs[1].default_value = -axis
-        proximity = ng.remap(scatter.outputs[1],.325,1.,0.,1.,-2274,-1244)
-        haze = ng.mix(proximity,atmosphere,(2.146,2.026,1.935,1),-1750,-729)
+        proximity = ng.remap(scatter.outputs[1],.69,1.,0.,1.,-2274,-1244)
+        # Limit the warm solar aureole to the disk neighbourhood. A linear
+        # mix over most of the eastern sky obscured the low-angle gradient.
+        glow = ng.make('Math',-1985,-1180,operation='POWER')
+        ng.link(proximity,glow.inputs[0])
+        glow.inputs[1].default_value = 4.5
+        haze = ng.mix(glow.outputs[0],atmosphere,(2.79,2.42,2.088,1),-1750,-729)
         # Broader and flatter cloud layers near the horizon.
         warp = ng.make('VectorMath',-2460,-1656,operation='MULTIPLY')
         ng.link(normal,warp.inputs[0])
-        warp.inputs[1].default_value = (2.7,3.68,7.1)
+        warp.inputs[1].default_value = (3.85,5.43,10.27)
         density = ng.noise(warp.outputs[0],.944,-2021,-1624,7.32,.175)
-        cloud = ng.remap(density,.494,.743,0.,.868,-1661,-1431)
+        cloud = ng.remap(density,.491,.657,0.,.782,-1661,-1431)
         sky = ng.mix(cloud,haze,(2.095,2.121,2.298,1),-1417,-837)
         geom = ng.make('LightPath', -1342,-1710)
         eye = ng.make('Math',-999,-1447,operation='MAXIMUM')
@@ -81,15 +86,18 @@ def daylight(s,year,mode='sun'):
         ng.link(geom.outputs['Is Glossy Ray'],eye.inputs[1])
         # Ground aluminium and plaster receive a cool hemisphere, warm sun
         # and colour bleeding from nearby surfaces, with no extra shadow lights.
-        ratio = .297 if mode=='sun' else (.501 if mode=='soft' else .246)
-        body = ng.mix(1.,sky,(ratio,ratio*1.026,ratio*1.09,1.),-1015,-1095,'MULTIPLY')
+        ratio = .83 if old else (.501 if mode=='soft' else .646)
+        # Overhead skylight is integrated over clouds, remaining cooler
+        # than the sun. Retain a direction-dependent blue occlusion fill.
+        fill = ng.mix(.61,sky,(1.041,1.125,1.204,1.),-1260,-1066)
+        body = ng.mix(1.,fill,(ratio,ratio,ratio,1.),-1015,-1095,'MULTIPLY')
         rays = ng.mix(eye.outputs[0],body,sky,-687,-811)
         ng.link(rays,bg.inputs[0])
         bg.inputs[1].default_value = 1.112
         s.view_settings.exposure = .016 if mode=='sun' else .142 if mode=='soft' else -.093
-    s.cycles.max_bounces=5
-    s.cycles.diffuse_bounces=3
-    s.cycles.glossy_bounces=2
+    s.cycles.max_bounces=6
+    s.cycles.diffuse_bounces=4
+    s.cycles.glossy_bounces=3
     s.cycles.transparent_max_bounces=20
     s.cycles.sample_clamp_indirect = 3.5
     print('Daylight',mode,s['solar_elevation'],s['solar_azimuth'])

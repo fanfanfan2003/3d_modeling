@@ -1,5 +1,7 @@
 # 江阴老城 V3 工程说明
 
+[v3.1.0 · Windows 实机与步行街前后复拍](research/v3.1.0/README.md)
+
 [交接与本地提示词](../HANDOFF.md) · [RTX 笔记本操作步骤](local/README.md) · [MCP 架构](mcp/README.md) · [主场景检查](research/handoff/README.md)
 
 | 2025 年 9 月人民路 | 2017 年 12 月澄江福地 |

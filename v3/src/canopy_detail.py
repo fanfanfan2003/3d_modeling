@@ -9,8 +9,8 @@ from mesh import ring
 from mall_layout import trees
 import numpy as np
 
-GREEN = ('#263f22','#304920','#38551e','#455d24','#546e2c','#657e35','#748c41','#879457')
-JADE = ('#1f3d30','#213f28','#2f4727','#3a542d','#496729','#5f7532','#74904b','#849753')
+GREEN = ('#3e592b','#47622f','#526c2f','#5a7634','#698338','#799341','#8fa44f','#9eaf60')
+JADE = ('#34563c','#3c5b34','#436435','#517338','#628536','#738b46','#83a14f','#94aa60')
 OCHRE = ('#52442d','#665338','#836428','#957138','#a78632','#bd9037','#cd9d43','#d4b25a')
 PINE = ('#18362a','#1d3f2b','#274531','#275039','#385937','#4a6339','#607444','#6d8557')
 BARK = ['bark:#544337','bark:#604f3e','bark:#63503d','bark:#565042','bark:#615645']
@@ -52,7 +52,11 @@ def fork(g,rnd,p,q,r0,r1,col,n=6,depth=.14):
 def treetop(g,key,rnd,palette,leaves,coarse=False,needle=False,deciduous=False):
     # One folded leaf comprises a central keel and four angled edges.
     g.group(key+' · 叶片')
+    # Keep branch placement independent of foliage thinning. Vary leaf
+    # retention by shoot, leaving small sky gaps inside the street crowns.
+    thinning = Random('renmin-'+key)
     for origin,destination,phase,brightness in leaves:
+        retain = thinning.uniform(.53,1.) if key.startswith('行道') else 1.
         q = destination-origin
         total = 13 if coarse else 22
         if needle:
@@ -85,7 +89,8 @@ def treetop(g,key,rnd,palette,leaves,coarse=False,needle=False,deciduous=False):
                           top,p+.702*end-side*.858+up*.66,p+.332*end-side+up,
                           p+.312*end,p+.663*end-up*.18]
                 faces=[(0,6,1),(6,7,2,1),(7,3,2),(0,5,6),(6,5,4,7),(7,4,3)]
-            g.geom(vertices,faces,'leaf:'+rgb)
+            if thinning.random() < retain:
+                g.geom(vertices,faces,'leaf:'+rgb)
 
 
 def tree(g,key,seed,palette,width,coarse=False,paint=False,deciduous=False,needle=False):

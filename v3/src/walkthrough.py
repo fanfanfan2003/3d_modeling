@@ -7,6 +7,7 @@ import bpy
 from contextlib import contextmanager
 import numpy as np
 import sys
+import time
 import json
 from mathutils import Vector, Quaternion
 from pathlib import Path
@@ -50,10 +51,14 @@ def shoot(s, out, key):
     out.mkdir(parents=True,exist_ok=True)
     s.render.filepath = str((out/(key+'.exr')).resolve())
     ims = s.render.image_settings
+    if hasattr(ims,'media_type'):
+        ims.media_type = 'MULTI_LAYER_IMAGE'
     ims.file_format = 'OPEN_EXR_MULTILAYER'
     ims.color_depth = '32'
     ims.exr_codec = 'ZIP'
     bpy.ops.render.render(write_still=True)
+    if hasattr(ims,'media_type'):
+        ims.media_type = 'IMAGE'
     ims.file_format = 'PNG'
     ims.color_depth = '8'
     ims.color_mode = 'RGB'
@@ -72,7 +77,9 @@ def run(s, out, name, keys, count):
         frame = dict(key=key,metres=walk,matrix=[list(row) for row in cam.matrix_world],
                      f_px=s.render.resolution_x*cam.data.lens/cam.data.sensor_width,
                      exposure=s.view_settings.exposure,layer=s.view_layers[0].name)
+        start = time.monotonic()
         shoot(s,out,key)
+        frame['seconds'] = round(time.monotonic()-start,3)
         frames.append(frame)
         (out/'cameras.json').write_text(json.dumps(frames,indent=1))
     bpy.data.objects.remove(cam, do_unlink=True)
@@ -105,12 +112,32 @@ def weather(s, request):
 
 
 def main(argv):
-    file, folder, request, count, width, samples = argv
+    file, folder, request, count, width, samples, *backend = argv
     path = Path(file)
     bpy.ops.wm.open_mainfile(filepath=str(path.resolve()),load_ui=False)
     s = bpy.context.scene
     paths = routes(s)
     passes(s)
+    device = None
+    if backend:
+        if backend != ['OPTIX']:
+            raise ValueError('Expected OPTIX or no extra argument')
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'local'))
+        from cycles_job import configure
+        device = dict(model=path.name,month=s.get('targetMonth'),blender=bpy.app.version_string,
+                      width=int(width),samples=int(samples),denoise='OpenImageDenoise CPU')
+        configure(s,'OPTIX',device)
+        if device.get('issue') or device.get('chosen')!='OPTIX' or s.cycles.device!='GPU':
+            raise RuntimeError(device)
+        s.cycles.use_denoising = True
+        s.cycles.denoiser = 'OPENIMAGEDENOISE'
+        if hasattr(s.cycles,'denoising_use_gpu'):
+            s.cycles.denoising_use_gpu = False
+        s.cycles.denoising_input_passes = 'RGB_ALBEDO_NORMAL'
+        s.cycles.adaptive_threshold = .024
+        Path(folder).mkdir(exist_ok=True,parents=True)
+        (Path(folder)/'device.json').write_text(json.dumps(device,indent=1)+'\n',encoding='utf-8')
+        print(device)
     s.render.resolution_x = int(width)
     s.cycles.samples = int(samples)
     print('Available routes',list(paths))
@@ -124,7 +151,11 @@ def main(argv):
         s.render.resolution_y = round(int(width)*9/16)
         for name in request.split(','):
             with weather(s,name):
-                run(s,Path(folder)/name,name,paths[name],int(count))
+                target = Path(folder)/name
+                if device:
+                    target.mkdir(exist_ok=True,parents=True)
+                    (target/'device.json').write_text(json.dumps(device,indent=1)+'\n',encoding='utf-8')
+                run(s,target,name,paths[name],int(count))
 
 
 if __name__=='__main__':

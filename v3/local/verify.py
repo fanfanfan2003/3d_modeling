@@ -22,7 +22,7 @@ def main():
             if ROOT/f'v3/model/jiangyin-{year}.blend' not in files:
                 raise SystemExit('Missing master for '+year)
         MANIFEST.write_text(''.join(f'{digest(p)}  {p.relative_to(ROOT).as_posix()}\n' for p in files),
-                            encoding='utf-8')
+                            encoding='utf-8',newline='\n')
         print('Recorded',len(files),'files')
         return
     if sys.argv[1:]:

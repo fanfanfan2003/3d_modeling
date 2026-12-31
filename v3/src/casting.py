@@ -8,7 +8,7 @@ from look import camera
 
 def populate(s,year,folder):
     from district_scene import collection
-    sites=json.loads(Path(f'v3/data/people-{year}.json').read_text())
+    sites=json.loads(Path(f'v3/data/people-{year}.json').read_text(encoding='utf-8'))
     official=Path('v3/model')
     coll=bpy.data.collections.new('人行空间 · '+year)
     s.collection.children.link(coll)
@@ -16,7 +16,9 @@ def populate(s,year,folder):
     n=0
     for i,site in enumerate(sites):
         key=site['person']
-        actor=official/'people'/(key+'.blend')
+        actor=folder/'people'/(key+'.blend')
+        if not actor.exists():
+            actor=official/'people'/(key+'.blend')
         if not actor.exists() and folder!=official:
             continue
         if key not in masters:
